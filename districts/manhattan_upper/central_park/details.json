@@ -11,5 +11,9 @@
  "signs": 0,
  "garland": null,
  "wall": [],
- "business": []
+ "business": [],
+ "theme": [
+  10
+ ],
+ "shed": 0
 }
