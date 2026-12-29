@@ -1,0 +1,27 @@
+{
+ "houses": [
+  0,
+  0,
+  2
+ ],
+ "look": 0.8,
+ "escape": 0.65,
+ "stoop": 0,
+ "flags": 0,
+ "old_lamps": 0,
+ "cobble": 0,
+ "trees": 0.6,
+ "cafes": 0.4,
+ "signs": 0.3,
+ "garland": {
+  "kind": "flags",
+  "colors": [
+   "009246",
+   "ffffff",
+   "ce2b37"
+  ],
+  "every": 22,
+  "share": 0.8
+ },
+ "wall": []
+}

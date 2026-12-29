@@ -1,0 +1,13 @@
+{
+ "id": "west_village",
+ "part": "manhattan_lower",
+ "en": "West Village",
+ "ru": "Вест-Виллидж",
+ "v": 1,
+ "size": 3729695,
+ "sha": "d9bd82ee6de81fce8d671e0900b17672c208996c2c2d7b16214f8a2309ad22ff",
+ "at": [
+  -248,
+  3091
+ ]
+}

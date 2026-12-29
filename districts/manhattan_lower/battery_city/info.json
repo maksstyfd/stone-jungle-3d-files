@@ -1,0 +1,13 @@
+{
+ "id": "battery_city",
+ "part": "manhattan_lower",
+ "en": "Battery Park City",
+ "ru": "Бэттери-Парк-Сити",
+ "v": 1,
+ "size": 406242,
+ "sha": "f46aaffa00e588303c3e10101c8b245f1ed855eebfd3e414df5589b961cdd14e",
+ "at": [
+  199,
+  5829
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "id": "sugar_hill",
+ "part": "manhattan_upper",
+ "en": "Sugar Hill",
+ "ru": "Шугар-Хилл",
+ "v": 1,
+ "size": 525786,
+ "sha": "fe0bafb4a791d90b47359d53062f921dff637d957b402ff10834d7e53be42497",
+ "at": [
+  -625,
+  -8458
+ ]
+}

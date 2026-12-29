@@ -1,0 +1,13 @@
+{
+ "id": "east_village",
+ "part": "manhattan_lower",
+ "en": "East Village",
+ "ru": "Ист-Виллидж",
+ "v": 1,
+ "size": 2529150,
+ "sha": "e5be84ecb730fb797847df42f92d381a6dc411dea151bd9c8e3078b15e56c0a9",
+ "at": [
+  1611,
+  3251
+ ]
+}

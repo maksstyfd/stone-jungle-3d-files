@@ -1,0 +1,13 @@
+{
+ "id": "union_sq",
+ "part": "manhattan_middle",
+ "en": "Union Square",
+ "ru": "Юнион-сквер",
+ "v": 1,
+ "size": 186688,
+ "sha": "ad3681747f05398accbeb6c51e862b83eecb7de268b5d71afc87ae515e0bb6c4",
+ "at": [
+  865,
+  2360
+ ]
+}

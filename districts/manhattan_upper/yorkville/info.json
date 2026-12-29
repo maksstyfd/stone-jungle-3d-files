@@ -1,0 +1,13 @@
+{
+ "id": "yorkville",
+ "part": "manhattan_upper",
+ "en": "Yorkville",
+ "ru": "Йорквилл",
+ "v": 1,
+ "size": 2348603,
+ "sha": "b49736dda0073a2620b62edd406b3f91c436bf979c073bbc1d4035651393e6af",
+ "at": [
+  1747,
+  -3407
+ ]
+}

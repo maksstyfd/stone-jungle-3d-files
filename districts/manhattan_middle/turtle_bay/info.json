@@ -1,0 +1,13 @@
+{
+ "id": "turtle_bay",
+ "part": "manhattan_middle",
+ "en": "Turtle Bay",
+ "ru": "Тёртл-Бей",
+ "v": 1,
+ "size": 1020308,
+ "sha": "46312a0ee81297607b07fcc3ab244f16e1f62b5ae58f6fb06da3ffa909e56e07",
+ "at": [
+  1558,
+  -88
+ ]
+}

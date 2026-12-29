@@ -1,0 +1,13 @@
+{
+ "id": "garment",
+ "part": "manhattan_middle",
+ "en": "Garment District",
+ "ru": "Швейный квартал",
+ "v": 1,
+ "size": 835233,
+ "sha": "518b953fa70b26d60907db1a9fbc9abb9baff49abeb30f5d17a6133d927a3fae",
+ "at": [
+  12,
+  676
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "houses": [
+  1,
+  4,
+  3
+ ],
+ "look": 0.8,
+ "escape": 0,
+ "stoop": 0,
+ "flags": 0.15,
+ "old_lamps": 0,
+ "cobble": 0,
+ "trees": 1.0,
+ "cafes": 0,
+ "signs": 0.6,
+ "garland": {
+  "kind": "bulbs",
+  "colors": [
+   "ffd27a"
+  ],
+  "every": 28,
+  "share": 0.3
+ },
+ "wall": []
+}

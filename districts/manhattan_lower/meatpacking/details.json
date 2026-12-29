@@ -1,0 +1,18 @@
+{
+ "houses": [
+  4,
+  2,
+  2
+ ],
+ "look": 0.8,
+ "escape": 0,
+ "stoop": 0,
+ "flags": 0,
+ "old_lamps": 1,
+ "cobble": 1,
+ "trees": 0.5,
+ "cafes": 0.35,
+ "signs": 0.16,
+ "garland": null,
+ "wall": []
+}

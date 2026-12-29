@@ -1,0 +1,13 @@
+{
+ "id": "two_bridges",
+ "part": "manhattan_lower",
+ "en": "Two Bridges",
+ "ru": "Ту-Бриджес",
+ "v": 1,
+ "size": 1098621,
+ "sha": "96093bcac8272052adcb23d69843289ece98c54d55ff557cd60ab231af102845",
+ "at": [
+  2144,
+  4826
+ ]
+}

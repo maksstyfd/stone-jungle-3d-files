@@ -1,0 +1,13 @@
+{
+ "id": "harlem",
+ "part": "manhattan_upper",
+ "en": "Harlem",
+ "ru": "Гарлем",
+ "v": 1,
+ "size": 8466999,
+ "sha": "b01725f31145bef269fd52a151140dc491f99cfe6bdbb3b34847ac3a4123384c",
+ "at": [
+  -15,
+  -6711
+ ]
+}

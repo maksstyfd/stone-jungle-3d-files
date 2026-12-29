@@ -1,0 +1,13 @@
+{
+ "id": "fort_george",
+ "part": "manhattan_upper",
+ "en": "Fort George",
+ "ru": "Форт-Джордж",
+ "v": 1,
+ "size": 1110285,
+ "sha": "09bf3a8b3562c63e4e7e352cd8fae30455db83fc35d9505072e6d23abd9d82cc",
+ "at": [
+  -855,
+  -11732
+ ]
+}

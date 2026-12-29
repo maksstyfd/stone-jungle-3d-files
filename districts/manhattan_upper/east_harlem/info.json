@@ -1,0 +1,13 @@
+{
+ "id": "east_harlem",
+ "part": "manhattan_upper",
+ "en": "East Harlem",
+ "ru": "Восточный Гарлем",
+ "v": 1,
+ "size": 6343853,
+ "sha": "19cb512f74338948372afe3f0beb1aa91f29117193457d1e40f63b0d61101f63",
+ "at": [
+  1358,
+  -6057
+ ]
+}

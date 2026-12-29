@@ -1,0 +1,13 @@
+{
+ "id": "meatpacking",
+ "part": "manhattan_lower",
+ "en": "Meatpacking District",
+ "ru": "Митпэкинг",
+ "v": 1,
+ "size": 123334,
+ "sha": "375e3be8c6453778ea0e409c6d9ab8288ebedc8b3c460cd75ba7ab87fcbad7d0",
+ "at": [
+  -736,
+  2662
+ ]
+}

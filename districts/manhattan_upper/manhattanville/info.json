@@ -1,0 +1,13 @@
+{
+ "id": "manhattanville",
+ "part": "manhattan_upper",
+ "en": "Manhattanville",
+ "ru": "Манхэттенвилл",
+ "v": 1,
+ "size": 1089320,
+ "sha": "6dad48c4b306f335b632bbae1d47b8458c505da7dd4c6b036812a006417b4ee2",
+ "at": [
+  -1093,
+  -6712
+ ]
+}

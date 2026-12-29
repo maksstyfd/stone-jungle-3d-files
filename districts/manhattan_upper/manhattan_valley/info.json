@@ -1,0 +1,13 @@
+{
+ "id": "manhattan_valley",
+ "part": "manhattan_upper",
+ "en": "Manhattan Valley",
+ "ru": "Манхэттен-Вэлли",
+ "v": 1,
+ "size": 2419952,
+ "sha": "9913a2e606a9498c8779518ad6c888622450afee8d44469226571c67a2a861b0",
+ "at": [
+  -924,
+  -4576
+ ]
+}

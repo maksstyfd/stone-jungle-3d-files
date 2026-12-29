@@ -1,0 +1,13 @@
+{
+ "id": "fidi",
+ "part": "manhattan_lower",
+ "en": "Financial District",
+ "ru": "Финансовый квартал",
+ "v": 1,
+ "size": 1855009,
+ "sha": "01c850cce9042affbfb996b6fae982d3c93dfe1a8534d893b1bef7959aab184a",
+ "at": [
+  966,
+  5979
+ ]
+}

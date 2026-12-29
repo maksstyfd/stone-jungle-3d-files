@@ -1,0 +1,13 @@
+{
+ "id": "hamilton",
+ "part": "manhattan_upper",
+ "en": "Hamilton Heights",
+ "ru": "Гамильтон-Хайтс",
+ "v": 1,
+ "size": 2151439,
+ "sha": "949a9c8efee35b7eb7a2c2801bafd1fc919f0c55a7387d669911a48a5b3ef948",
+ "at": [
+  -1080,
+  -8055
+ ]
+}

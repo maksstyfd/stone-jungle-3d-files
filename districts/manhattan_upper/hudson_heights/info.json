@@ -1,0 +1,13 @@
+{
+ "id": "hudson_heights",
+ "part": "manhattan_upper",
+ "en": "Hudson Heights",
+ "ru": "Гудзон-Хайтс",
+ "v": 1,
+ "size": 2052451,
+ "sha": "d49871f28b4aafc5447994b2c4ef6dec9535d6bb4fe9ee200136a9d8c9d3cf7a",
+ "at": [
+  -1687,
+  -11437
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "id": "hudson_yards",
+ "part": "manhattan_middle",
+ "en": "Hudson Yards",
+ "ru": "Хадсон-Ярдс",
+ "v": 1,
+ "size": 579918,
+ "sha": "7b113c3a02bac3e23b56a29805222390999df9f659087bc09570fd852724244a",
+ "at": [
+  -1022,
+  752
+ ]
+}

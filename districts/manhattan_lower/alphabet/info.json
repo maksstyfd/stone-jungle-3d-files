@@ -1,0 +1,13 @@
+{
+ "id": "alphabet",
+ "part": "manhattan_lower",
+ "en": "Alphabet City",
+ "ru": "Алфабет-Сити",
+ "v": 1,
+ "size": 1617499,
+ "sha": "9b6ec8f107ad474a9c666b576af6963bf482134a65985dd45c33a2c90bdfb1ef",
+ "at": [
+  2479,
+  3031
+ ]
+}

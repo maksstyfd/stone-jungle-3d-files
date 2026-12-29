@@ -1,0 +1,13 @@
+{
+ "id": "wash_heights",
+ "part": "manhattan_upper",
+ "en": "Washington Heights",
+ "ru": "Вашингтон-Хайтс",
+ "v": 1,
+ "size": 5088644,
+ "sha": "963e36244598aac457ba594e63440867b952d19e77eee9a782554e13947cb0a4",
+ "at": [
+  -931,
+  -10897
+ ]
+}

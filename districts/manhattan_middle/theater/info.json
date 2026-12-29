@@ -1,0 +1,13 @@
+{
+ "id": "theater",
+ "part": "manhattan_middle",
+ "en": "Theater District",
+ "ru": "Театральный квартал",
+ "v": 1,
+ "size": 237502,
+ "sha": "e6b882e0a0185326a014e7b18319b61f5e29bb929574275333ba7976432acc86",
+ "at": [
+  -244,
+  35
+ ]
+}

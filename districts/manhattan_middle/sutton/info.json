@@ -1,0 +1,13 @@
+{
+ "id": "sutton",
+ "part": "manhattan_middle",
+ "en": "Sutton Place",
+ "ru": "Саттон-Плейс",
+ "v": 1,
+ "size": 499007,
+ "sha": "a1539ba522efa2164bbeb829bb4cb922a9337748618bc1976cff8dfde287ca1e",
+ "at": [
+  1602,
+  -903
+ ]
+}

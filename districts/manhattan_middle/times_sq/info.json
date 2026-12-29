@@ -1,0 +1,13 @@
+{
+ "id": "times_sq",
+ "part": "manhattan_middle",
+ "en": "Times Square",
+ "ru": "Таймс-сквер",
+ "v": 1,
+ "size": 461852,
+ "sha": "5d9689cf20306ac449b0ba2f73c3f91273c4d8d4ec2dfc49255947b5fdded237",
+ "at": [
+  30,
+  35
+ ]
+}

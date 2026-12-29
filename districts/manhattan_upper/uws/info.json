@@ -1,0 +1,13 @@
+{
+ "id": "uws",
+ "part": "manhattan_upper",
+ "en": "Upper West Side",
+ "ru": "Верхний Вест-Сайд",
+ "v": 1,
+ "size": 3886446,
+ "sha": "aaa11b855bab04cca05b6abb3c022a4afe2d07673ad26edc3ddf8d9e916af454",
+ "at": [
+  -912,
+  -3099
+ ]
+}

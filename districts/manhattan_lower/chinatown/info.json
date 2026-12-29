@@ -1,0 +1,13 @@
+{
+ "id": "chinatown",
+ "part": "manhattan_lower",
+ "en": "Chinatown",
+ "ru": "Чайнатаун",
+ "v": 1,
+ "size": 1366269,
+ "sha": "aced965173928d856548371d00a4dc3d15e5e1a8a6fea861e17ad2b7ff847314",
+ "at": [
+  1344,
+  4638
+ ]
+}
