@@ -14,5 +14,11 @@
  "cafes": 0,
  "signs": 0.3,
  "garland": null,
- "wall": []
+ "wall": [],
+ "business": [
+  15,
+  17,
+  7,
+  16
+ ]
 }

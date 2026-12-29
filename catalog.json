@@ -1,390 +1,390 @@
 {
- "format": 1,
+ "format": 2,
  "items": [
   {
    "id": "streets",
    "path": "world/streets.bin",
-   "v": 1,
+   "v": 3,
    "size": 1346397,
    "sha": "aea1a32b0b9a9b927fe0b2ca9dce2b7e8b4791bf20f5c4957be62ec59e830891"
   },
   {
    "id": "far",
    "path": "world/far.bin",
-   "v": 1,
+   "v": 3,
    "size": 261068,
    "sha": "55198744ac0ecb0d59e7988f0d01b1d44239e833275606df1760b4d246f5fe56"
   },
   {
    "id": "info",
    "path": "world/info.json",
-   "v": 1,
-   "size": 24534,
-   "sha": "aa4487d93183e8b2ffb2fe48f71620ecdcdf189d7dbc4c7aa13cc2e4850fb1b6"
+   "v": 3,
+   "size": 39082,
+   "sha": "0ce29d571ea0e4105242d11a0fc6fd890839562b8f57d8ccb9093ff5ca5be729"
   },
   {
    "id": "alphabet",
    "path": "districts/manhattan_lower/alphabet/city.bin",
-   "v": 1,
-   "size": 1617499,
-   "sha": "9b6ec8f107ad474a9c666b576af6963bf482134a65985dd45c33a2c90bdfb1ef"
+   "v": 3,
+   "size": 1625613,
+   "sha": "f605951c9fad305a78cf967365f1df36f3b659cf882be25b0ff1aba2c883d8aa"
   },
   {
    "id": "battery_city",
    "path": "districts/manhattan_lower/battery_city/city.bin",
-   "v": 1,
-   "size": 406242,
-   "sha": "f46aaffa00e588303c3e10101c8b245f1ed855eebfd3e414df5589b961cdd14e"
+   "v": 3,
+   "size": 407011,
+   "sha": "b00fb61ea4ed5ece23ff405b3b9f55fe56de09dc97c4f1fba6dbb4126e36ad37"
   },
   {
    "id": "carnegie",
    "path": "districts/manhattan_upper/carnegie/city.bin",
-   "v": 1,
-   "size": 721006,
-   "sha": "c66a70e167140afe880e4671b693f7822ea24cb06b37fb0307618bd22a3fd43f"
+   "v": 3,
+   "size": 722240,
+   "sha": "f78bfc64421e641c460fecebee425daef37d9d075123be7d26567e327c859f2d"
   },
   {
    "id": "central_park",
    "path": "districts/manhattan_upper/central_park/city.bin",
-   "v": 1,
-   "size": 987624,
-   "sha": "1c843da8b4554c2cb4d5bfefb36134f9586b54e9e4fa684b2d534b5122ebce3e"
+   "v": 3,
+   "size": 991848,
+   "sha": "e8eb2e7b2b4d5b0bbc74617ee3b543fdca0411fec08dcdbdd0aeceeac34317cb"
   },
   {
    "id": "chelsea",
    "path": "districts/manhattan_middle/chelsea/city.bin",
-   "v": 1,
-   "size": 3031322,
-   "sha": "61eb0771dc613b81548fff390f9b5e95de7aeb3a6a62ad4407a0ac7cfc69fc3c"
+   "v": 3,
+   "size": 3043603,
+   "sha": "04d1b3bb1966218fd6f519897ba39038d885aa09538fec80e6c6976221af359d"
   },
   {
    "id": "chinatown",
    "path": "districts/manhattan_lower/chinatown/city.bin",
-   "v": 1,
-   "size": 1366269,
-   "sha": "aced965173928d856548371d00a4dc3d15e5e1a8a6fea861e17ad2b7ff847314"
+   "v": 3,
+   "size": 3006636,
+   "sha": "cd85c2c82f84f9e476189bad77b8c82cd71ed8b237fa4f47c17ec9e48b43f642"
   },
   {
    "id": "civic",
    "path": "districts/manhattan_lower/civic/city.bin",
-   "v": 1,
-   "size": 324229,
-   "sha": "69d562e51a55cb597314973ce5bd95d608a523a297fe237ff638f6728e50baf6"
+   "v": 3,
+   "size": 328211,
+   "sha": "c21cf38b664c4cb1cd5f2b9bcf378ea5c02826478f139300f0ec64f2668bc0e1"
   },
   {
    "id": "east_harlem",
    "path": "districts/manhattan_upper/east_harlem/city.bin",
-   "v": 1,
-   "size": 6343853,
-   "sha": "19cb512f74338948372afe3f0beb1aa91f29117193457d1e40f63b0d61101f63"
+   "v": 3,
+   "size": 6367436,
+   "sha": "100aae51270648bb9a7245af8e34767dfa112ca7535921a50fd95428be1ecf66"
   },
   {
    "id": "east_village",
    "path": "districts/manhattan_lower/east_village/city.bin",
-   "v": 1,
-   "size": 2529150,
-   "sha": "e5be84ecb730fb797847df42f92d381a6dc411dea151bd9c8e3078b15e56c0a9"
+   "v": 3,
+   "size": 2528283,
+   "sha": "0ac17276365ac537efa4b56f83d43fa2d36e39dbc509d48708a8f004e21a427d"
   },
   {
    "id": "fidi",
    "path": "districts/manhattan_lower/fidi/city.bin",
-   "v": 1,
-   "size": 1855009,
-   "sha": "01c850cce9042affbfb996b6fae982d3c93dfe1a8534d893b1bef7959aab184a"
+   "v": 3,
+   "size": 1854898,
+   "sha": "0d05dec420fa830cad8825da59af8d6cb8e37ef0b745a3c7fc532c713cdff76c"
   },
   {
    "id": "flatiron",
    "path": "districts/manhattan_middle/flatiron/city.bin",
-   "v": 1,
-   "size": 730540,
-   "sha": "320bd9cf7a1ace23223086c90d3b6460f3f6cd5e8b466293421569d9e94261bf"
+   "v": 3,
+   "size": 738589,
+   "sha": "9ef786c37a00e4d2758955cb4c29f1f9402480a63fdc03151648a329076b8385"
   },
   {
    "id": "fort_george",
    "path": "districts/manhattan_upper/fort_george/city.bin",
-   "v": 1,
-   "size": 1110285,
-   "sha": "09bf3a8b3562c63e4e7e352cd8fae30455db83fc35d9505072e6d23abd9d82cc"
+   "v": 3,
+   "size": 1108554,
+   "sha": "5a7eae7d6f0b53a840a07b622050bae8408e01b41ea5bab05c911fd6e8d91b21"
   },
   {
    "id": "garment",
    "path": "districts/manhattan_middle/garment/city.bin",
-   "v": 1,
-   "size": 835233,
-   "sha": "518b953fa70b26d60907db1a9fbc9abb9baff49abeb30f5d17a6133d927a3fae"
+   "v": 3,
+   "size": 836934,
+   "sha": "3bc147540b640d0caf07eb5872022422e4a3ca0519b0441a9de2ec967fe55d94"
   },
   {
    "id": "gramercy",
    "path": "districts/manhattan_middle/gramercy/city.bin",
-   "v": 1,
-   "size": 850268,
-   "sha": "6f8907a68f4d4aab566eaee47a193cf649c373780abcd8a165e33a5434307846"
+   "v": 3,
+   "size": 854065,
+   "sha": "816af6d3e8b6c0714d662fec1aade802617800e51f40a11cd0c48d6b880cf936"
   },
   {
    "id": "greenwich",
    "path": "districts/manhattan_lower/greenwich/city.bin",
-   "v": 1,
-   "size": 1462797,
-   "sha": "ed1f67af33a42b916715b1d6e9a22f2f03d9f5a82ad89a4d76e0bf37e29e7329"
+   "v": 3,
+   "size": 1463585,
+   "sha": "83f0464f579274c274566fb839fdfab9260edb2fc641ec498fbe6ca2e1de7571"
   },
   {
    "id": "hamilton",
    "path": "districts/manhattan_upper/hamilton/city.bin",
-   "v": 1,
-   "size": 2151439,
-   "sha": "949a9c8efee35b7eb7a2c2801bafd1fc919f0c55a7387d669911a48a5b3ef948"
+   "v": 3,
+   "size": 2112202,
+   "sha": "e982b2052dac47556809b4b84ed91e0a4364f3260ce277fa75512b2da6b18e9b"
   },
   {
    "id": "harlem",
    "path": "districts/manhattan_upper/harlem/city.bin",
-   "v": 1,
-   "size": 8466999,
-   "sha": "b01725f31145bef269fd52a151140dc491f99cfe6bdbb3b34847ac3a4123384c"
+   "v": 3,
+   "size": 8492449,
+   "sha": "7ecb57dd63c0331f0d5399224152b7470332de425af75f7331b4f7a731bfe481"
   },
   {
    "id": "hells_kitchen",
    "path": "districts/manhattan_middle/hells_kitchen/city.bin",
-   "v": 1,
-   "size": 2999654,
-   "sha": "a7e1fc245a50bbaf43d29ad8dba3def78cee0d977a1e588dc847472eeda37c03"
+   "v": 3,
+   "size": 3018952,
+   "sha": "41c3662c3581cb55f4652a7127ffecda02db7dc8fd610c6630d586adf2310c53"
   },
   {
    "id": "hudson_heights",
    "path": "districts/manhattan_upper/hudson_heights/city.bin",
-   "v": 1,
-   "size": 2052451,
-   "sha": "d49871f28b4aafc5447994b2c4ef6dec9535d6bb4fe9ee200136a9d8c9d3cf7a"
+   "v": 3,
+   "size": 2059218,
+   "sha": "861c7ca1e7b61089ea8f5b6d7e7fa207c9ffad717adca3404d2561fdd1bf8ce9"
   },
   {
    "id": "hudson_sq",
    "path": "districts/manhattan_lower/hudson_sq/city.bin",
-   "v": 1,
-   "size": 529322,
-   "sha": "fcbf426699fe51d64d2b264e60ba4f378aa0a3164b321ce55badd7ab59daf328"
+   "v": 3,
+   "size": 530685,
+   "sha": "c1803dcbe271d864f3b2cf3b9a2cbb4155404bd6faf948f7f2e91cb251483891"
   },
   {
    "id": "hudson_yards",
    "path": "districts/manhattan_middle/hudson_yards/city.bin",
-   "v": 1,
-   "size": 579918,
-   "sha": "7b113c3a02bac3e23b56a29805222390999df9f659087bc09570fd852724244a"
+   "v": 3,
+   "size": 580001,
+   "sha": "8b673221846257f63b31afc84cb0f88fef789035bbce80f2bafb9086c659e3a9"
   },
   {
    "id": "inwood",
    "path": "districts/manhattan_upper/inwood/city.bin",
-   "v": 1,
-   "size": 2195937,
-   "sha": "dbbb3c1f2358305a83a461d73c133b3144bc7e9693395d8a2ab06d955869c3a8"
+   "v": 3,
+   "size": 2211853,
+   "sha": "b8f01757d299483d6068c9a214c45e60a6a1e3ce60e4ff930433800fee6d306e"
   },
   {
    "id": "kips_bay",
    "path": "districts/manhattan_middle/kips_bay/city.bin",
-   "v": 1,
-   "size": 858981,
-   "sha": "96090b791797bbdd39dad2a2dd99750082a4991a6bb4caa2613ae93619c3c7de"
+   "v": 3,
+   "size": 858327,
+   "sha": "61a0a1e0ef6cfdf95c788001eab55db54262098eaa4ff9fd0bc52973202e9416"
   },
   {
    "id": "koreatown",
    "path": "districts/manhattan_middle/koreatown/city.bin",
-   "v": 1,
-   "size": 132569,
-   "sha": "d6d69ee5c4feedc0fda36c64c7f63f7dca81a605277b75e1444f96878cc99364"
+   "v": 3,
+   "size": 133261,
+   "sha": "7ecaabb8aeb0ffac7ede640600df1880b0c84279005424aabe632022e1bdaa24"
   },
   {
    "id": "lenox_hill",
    "path": "districts/manhattan_upper/lenox_hill/city.bin",
-   "v": 1,
-   "size": 2039118,
-   "sha": "20dd4ff9458967f71494851a9a67d928d8d482987adbc38283003898843c8df6"
+   "v": 3,
+   "size": 2038663,
+   "sha": "4b5576df49074f6306b62c047cc9af1faa6eb4be887238755cea8fb7122748b8"
   },
   {
    "id": "les",
    "path": "districts/manhattan_lower/les/city.bin",
-   "v": 1,
-   "size": 2549494,
-   "sha": "e272cb052736f6f83fbfd20a871b726e14830cf9b88ab04f675894526f254ed4"
+   "v": 3,
+   "size": 2564591,
+   "sha": "bc42b59cd0fe33714005389a9b9266ca9625024c82c63ccd65a1fd43e88a5d3d"
   },
   {
    "id": "lincoln_sq",
    "path": "districts/manhattan_upper/lincoln_sq/city.bin",
-   "v": 1,
-   "size": 1313487,
-   "sha": "086c9e76aa0cadf95a6e10fe6e1e54b74ff263f394424efec6f5f96ab33d2e8d"
+   "v": 3,
+   "size": 1319618,
+   "sha": "e8b4d138c3f27a13523077d9e542f96e554842936673f8b6339e6a3a60271b30"
   },
   {
    "id": "little_italy",
    "path": "districts/manhattan_lower/little_italy/city.bin",
-   "v": 1,
-   "size": 700414,
-   "sha": "613506baf6d90ae3e121955c6d50457097bd6334c6a4223ca030f5dc1d00521d"
+   "v": 3,
+   "size": 741505,
+   "sha": "f7e8da774a0a0a44632d15c61c919626f4697a4df291dd653882761fe1e59986"
   },
   {
    "id": "manhattan_valley",
    "path": "districts/manhattan_upper/manhattan_valley/city.bin",
-   "v": 1,
-   "size": 2419952,
-   "sha": "9913a2e606a9498c8779518ad6c888622450afee8d44469226571c67a2a861b0"
+   "v": 3,
+   "size": 2434658,
+   "sha": "f8409f6a1c2c50e6ab9e985b06af5e54b2997ecbc43593270c3fecb109c41172"
   },
   {
    "id": "manhattanville",
    "path": "districts/manhattan_upper/manhattanville/city.bin",
-   "v": 1,
-   "size": 1089320,
-   "sha": "6dad48c4b306f335b632bbae1d47b8458c505da7dd4c6b036812a006417b4ee2"
+   "v": 3,
+   "size": 1090550,
+   "sha": "31fb7463e6fc46d96b98a7e3f249874f6a945be1715bae2e57381b02c64791f1"
   },
   {
    "id": "meatpacking",
    "path": "districts/manhattan_lower/meatpacking/city.bin",
-   "v": 1,
-   "size": 123334,
-   "sha": "375e3be8c6453778ea0e409c6d9ab8288ebedc8b3c460cd75ba7ab87fcbad7d0"
+   "v": 3,
+   "size": 123341,
+   "sha": "facbd7053d63d9dd6ee8c5a3af0f7ef118f2cb14d691ab6a78e54b1ca63d3c3b"
   },
   {
    "id": "midtown_n",
    "path": "districts/manhattan_middle/midtown_n/city.bin",
-   "v": 1,
-   "size": 1828103,
-   "sha": "6985d79b1b4fed9ef14663f58c98fcccd544a81a6ada3d88acf35e0a924278fd"
+   "v": 3,
+   "size": 1838009,
+   "sha": "323501de01071889aae5dfcab66c14a84b6865c57412aa4ffd7f21d8a059defc"
   },
   {
    "id": "morningside",
    "path": "districts/manhattan_upper/morningside/city.bin",
-   "v": 1,
-   "size": 813028,
-   "sha": "bc14aff8fe6ee09a9807f0f6f20926d09e42a002bebefc57b60acc966e29c9d6"
+   "v": 3,
+   "size": 818586,
+   "sha": "d7c51178e462b17bc1aea64648553e525fd0b7feccf25da2e6883fe65d3a6d3a"
   },
   {
    "id": "murray_hill",
    "path": "districts/manhattan_middle/murray_hill/city.bin",
-   "v": 1,
-   "size": 920656,
-   "sha": "18a933fd43d58360e6c0455ff1412f3e3df739765eed5a5a8170dd346a29b2e8"
+   "v": 3,
+   "size": 917435,
+   "sha": "8b13b6bde8026e90072736d856ec2c7afa5adfe6a2e587942b3bf9e1f496f007"
   },
   {
    "id": "noho",
    "path": "districts/manhattan_lower/noho/city.bin",
-   "v": 1,
-   "size": 425481,
-   "sha": "dbc2c6347733d3f8241edf2ecc7d45e1c12192e91ee67f488085ccb46164db0d"
+   "v": 3,
+   "size": 425890,
+   "sha": "3cd3fd1b35c7f50a0498e2a002f4047257c9e4fa5b62607b66ae611964b4d24c"
   },
   {
    "id": "nolita",
    "path": "districts/manhattan_lower/nolita/city.bin",
-   "v": 1,
-   "size": 606636,
-   "sha": "86c6e49bcf5f42dbbdf52f2ed34e580b53fa52bb1beb40d7bdf2f2ed8fbf075d"
+   "v": 3,
+   "size": 607522,
+   "sha": "0aec5c0e50407149d6a1b1ae01f095b8537b2aa9b4e27b4630bd7b2b5bbbaa69"
   },
   {
    "id": "nomad",
    "path": "districts/manhattan_middle/nomad/city.bin",
-   "v": 1,
-   "size": 463356,
-   "sha": "bd4224fccad0a9ae16b1457dc7e43892fb87ec9ca3783f86fd87314b72840a0a"
+   "v": 3,
+   "size": 460691,
+   "sha": "22890f36f570842caa56f1e7b575aad4416eb6b2f498d7a2542d1e079a866c04"
   },
   {
    "id": "soho",
    "path": "districts/manhattan_lower/soho/city.bin",
-   "v": 1,
-   "size": 1494476,
-   "sha": "bf3579c3e823e2fc9f13c466356b2fc0c02adaec27552465c553db3bbcab9e04"
+   "v": 3,
+   "size": 1472288,
+   "sha": "e49cd8db818d93f9f24ef9f7e9bc39397e815475fa606b1c486f0ec39ef92d95"
   },
   {
    "id": "stuytown",
    "path": "districts/manhattan_middle/stuytown/city.bin",
-   "v": 1,
-   "size": 725527,
-   "sha": "3bee78d325947fca8c0235007f1dc5b0f73431651c1f945bebd4b3e94303d095"
+   "v": 3,
+   "size": 732315,
+   "sha": "c2877a2063ac128cbd3e714b2fa9dd9e4b660c061720855ae5b6e5961233e5e6"
   },
   {
    "id": "sugar_hill",
    "path": "districts/manhattan_upper/sugar_hill/city.bin",
-   "v": 1,
-   "size": 525786,
-   "sha": "fe0bafb4a791d90b47359d53062f921dff637d957b402ff10834d7e53be42497"
+   "v": 3,
+   "size": 527467,
+   "sha": "3e5939286df45e8c3022ae4b25ccb3a533c1c0390ae7aa19d9c1dce1db59a765"
   },
   {
    "id": "sutton",
    "path": "districts/manhattan_middle/sutton/city.bin",
-   "v": 1,
-   "size": 499007,
-   "sha": "a1539ba522efa2164bbeb829bb4cb922a9337748618bc1976cff8dfde287ca1e"
+   "v": 3,
+   "size": 500875,
+   "sha": "56290f6319207d9643a56eaabc23d95fac1439f806e39f9e14281ecfecd52640"
   },
   {
    "id": "theater",
    "path": "districts/manhattan_middle/theater/city.bin",
-   "v": 1,
-   "size": 237502,
-   "sha": "e6b882e0a0185326a014e7b18319b61f5e29bb929574275333ba7976432acc86"
+   "v": 3,
+   "size": 236748,
+   "sha": "3a53bff2ff9d5794a8c9938ceac5b5a29041a94fd842b77ea1154ca42cf58cde"
   },
   {
    "id": "times_sq",
    "path": "districts/manhattan_middle/times_sq/city.bin",
-   "v": 1,
-   "size": 461852,
-   "sha": "5d9689cf20306ac449b0ba2f73c3f91273c4d8d4ec2dfc49255947b5fdded237"
+   "v": 3,
+   "size": 457136,
+   "sha": "579584fa0058ac690e1133471d94df0820f6e91efe3aa93d2ded22717781757c"
   },
   {
    "id": "tribeca",
    "path": "districts/manhattan_lower/tribeca/city.bin",
-   "v": 1,
-   "size": 1312688,
-   "sha": "18dd433c7ea8895cca178ceee1c551efd670c7d4fe57d0cd7dbc37c8129656e9"
+   "v": 3,
+   "size": 1311329,
+   "sha": "842f22b6586606f168729e989eb6f8b46633020c31afdd1ff6c976d8f8c6abb0"
   },
   {
    "id": "turtle_bay",
    "path": "districts/manhattan_middle/turtle_bay/city.bin",
-   "v": 1,
-   "size": 1020308,
-   "sha": "46312a0ee81297607b07fcc3ab244f16e1f62b5ae58f6fb06da3ffa909e56e07"
+   "v": 3,
+   "size": 1012440,
+   "sha": "9bc65c451ff26d779d4b9f1d7ca7c93861f391cbc67c0b3291b5b493fc6e759a"
   },
   {
    "id": "two_bridges",
    "path": "districts/manhattan_lower/two_bridges/city.bin",
-   "v": 1,
-   "size": 1098621,
-   "sha": "96093bcac8272052adcb23d69843289ece98c54d55ff557cd60ab231af102845"
+   "v": 3,
+   "size": 1251207,
+   "sha": "2a16f0900c4a6b756c8dd5092d189469532ebd8d40369cf279f56f2a815a3f9d"
   },
   {
    "id": "ues",
    "path": "districts/manhattan_upper/ues/city.bin",
-   "v": 1,
-   "size": 2063198,
-   "sha": "c993e95f438ba0e143d561bdea229442d5f46ae60a34756c6509b1326c56c787"
+   "v": 3,
+   "size": 2060470,
+   "sha": "c6ec95923e530e2f267bf68d214087b9d526e0387c1543ed288f73ca8f275d43"
   },
   {
    "id": "union_sq",
    "path": "districts/manhattan_middle/union_sq/city.bin",
-   "v": 1,
-   "size": 186688,
-   "sha": "ad3681747f05398accbeb6c51e862b83eecb7de268b5d71afc87ae515e0bb6c4"
+   "v": 3,
+   "size": 186949,
+   "sha": "c149311104f55a5e77af2e2a3b3416ee0273e7bf57aef4a31cf0eae49075523e"
   },
   {
    "id": "uws",
    "path": "districts/manhattan_upper/uws/city.bin",
-   "v": 1,
-   "size": 3886446,
-   "sha": "aaa11b855bab04cca05b6abb3c022a4afe2d07673ad26edc3ddf8d9e916af454"
+   "v": 3,
+   "size": 3886416,
+   "sha": "cecbcc96eb28b211b3170744d43b5a2f493859058fdb555a6dec48b2a5c1344f"
   },
   {
    "id": "wash_heights",
    "path": "districts/manhattan_upper/wash_heights/city.bin",
-   "v": 1,
-   "size": 5088644,
-   "sha": "963e36244598aac457ba594e63440867b952d19e77eee9a782554e13947cb0a4"
+   "v": 3,
+   "size": 5038505,
+   "sha": "dedb52fa01b6e9e9f7bc7b4c447eace18dac3303d53757124c296f0710e073e6"
   },
   {
    "id": "west_village",
    "path": "districts/manhattan_lower/west_village/city.bin",
-   "v": 1,
-   "size": 3729695,
-   "sha": "d9bd82ee6de81fce8d671e0900b17672c208996c2c2d7b16214f8a2309ad22ff"
+   "v": 3,
+   "size": 3731083,
+   "sha": "fc229bdc0bb6e08140cb2d0c492cb96adf8d8dde21f894434eb5c3326375296b"
   },
   {
    "id": "yorkville",
    "path": "districts/manhattan_upper/yorkville/city.bin",
-   "v": 1,
-   "size": 2348603,
-   "sha": "b49736dda0073a2620b62edd406b3f91c436bf979c073bbc1d4035651393e6af"
+   "v": 3,
+   "size": 2373475,
+   "sha": "9097abec12db5cc9ef7a5410bd01909c134c964a978964ba05f7ed5de969f2b6"
   }
  ]
 }

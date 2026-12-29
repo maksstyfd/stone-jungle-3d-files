@@ -15,5 +15,10 @@
  "cafes": 0.25,
  "signs": 0.08,
  "garland": null,
- "wall": []
+ "wall": [],
+ "business": [
+  11,
+  14,
+  5
+ ]
 }
