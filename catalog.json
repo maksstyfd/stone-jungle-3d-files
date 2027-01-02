@@ -51,6 +51,20 @@
    "sha": "71ae424103178c3828a4d174ad3d020784d870708648b8054a6cc2594255769f"
   },
   {
+   "id": "hills",
+   "path": "world/hills.bin",
+   "v": 13,
+   "size": 1100301,
+   "sha": "697a9cd4ea54152bb551f98944cb2185269779e1b4dd1a97e9f2c31bf0cfd704"
+  },
+  {
+   "id": "tubes",
+   "path": "world/tubes.bin",
+   "v": 13,
+   "size": 742773,
+   "sha": "2c11e59e1c0befccfef04569b0b90a53ea6363d08d3654c8b311c95479d0468b"
+  },
+  {
    "id": "info",
    "path": "world/info.json",
    "v": 13,
