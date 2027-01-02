@@ -37,6 +37,20 @@
    "sha": "571666f9daf4438b34e7185034afe568c1619edce04d4d307a678c414d8a9d28"
   },
   {
+   "id": "rails",
+   "path": "world/rails.bin",
+   "v": 13,
+   "size": 19623254,
+   "sha": "fd95205b52b6f5b75d9988e09cf4329cfaabb120443f6b349c086a645b8a9819"
+  },
+  {
+   "id": "trains",
+   "path": "world/trains.bin",
+   "v": 13,
+   "size": 1621208,
+   "sha": "71ae424103178c3828a4d174ad3d020784d870708648b8054a6cc2594255769f"
+  },
+  {
    "id": "info",
    "path": "world/info.json",
    "v": 13,
