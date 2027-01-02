@@ -1,0 +1,39 @@
+{
+ "id": "mapleton",
+ "part": "brooklyn_south",
+ "en": "Mapleton",
+ "ru": "Мейплтон",
+ "v": 1,
+ "size": 4964104,
+ "sha": "2cea72855cedab7245e0a660d9b1604446f9511f13deb52a6dacd474ba6e92ce",
+ "at": [
+  7756,
+  13420
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    8133.0,
+    13515.2
+   ],
+   "p": [
+    8122.8,
+    13513.4
+   ]
+  },
+  {
+   "k": "shoes",
+   "n": "SNEAKER VAULT",
+   "at": [
+    7506.1,
+    13742.9
+   ],
+   "p": [
+    7505.0,
+    13749.5
+   ]
+  }
+ ]
+}

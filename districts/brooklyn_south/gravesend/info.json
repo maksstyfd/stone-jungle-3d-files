@@ -1,0 +1,39 @@
+{
+ "id": "gravesend",
+ "part": "brooklyn_south",
+ "en": "Gravesend",
+ "ru": "Грейвсенд",
+ "v": 1,
+ "size": 5645071,
+ "sha": "42d0ef4c8ac6e617a03188f0ae73d0ee521abab4b5efd33e4c27918f61319de8",
+ "at": [
+  9223,
+  14977
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    9423.7,
+    15250.1
+   ],
+   "p": [
+    9427.4,
+    15255.0
+   ]
+  },
+  {
+   "k": "street",
+   "n": "THREADS",
+   "at": [
+    9435.8,
+    14866.4
+   ],
+   "p": [
+    9442.9,
+    14863.4
+   ]
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "id": "downtown_bk",
+ "part": "brooklyn_north",
+ "en": "Downtown Brooklyn",
+ "ru": "Даунтаун Бруклина",
+ "v": 1,
+ "size": 828804,
+ "sha": "e769968730a82380faa8a18e63757469abaf9a82314d1366c41112260c8ff2c8",
+ "at": [
+  3670,
+  6350
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    3697.8,
+    6269.3
+   ],
+   "p": [
+    3702.3,
+    6263.9
+   ]
+  },
+  {
+   "k": "hair",
+   "n": "GOLDEN SCISSORS",
+   "at": [
+    3975.1,
+    6504.1
+   ],
+   "p": [
+    3981.3,
+    6496.3
+   ]
+  }
+ ]
+}

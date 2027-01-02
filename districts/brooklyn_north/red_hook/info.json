@@ -1,0 +1,39 @@
+{
+ "id": "red_hook",
+ "part": "brooklyn_north",
+ "en": "Red Hook",
+ "ru": "Ред-Хук",
+ "v": 1,
+ "size": 1404010,
+ "sha": "effbd27315582287f87e05eed0dcfb5e92e8c30e471ef78058ae467d270534f8",
+ "at": [
+  2692,
+  9146
+ ],
+ "business": [
+  {
+   "k": "tune",
+   "n": "NITRO GARAGE",
+   "at": [
+    2687.3,
+    9192.6
+   ],
+   "p": [
+    2692.4,
+    9191.8
+   ]
+  },
+  {
+   "k": "bank",
+   "n": "FIRST HARBOR BANK",
+   "at": [
+    2429.8,
+    9341.9
+   ],
+   "p": [
+    2430.6,
+    9338.5
+   ]
+  }
+ ]
+}

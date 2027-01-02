@@ -1,0 +1,63 @@
+{
+ "id": "columbia_st",
+ "part": "brooklyn_north",
+ "en": "Columbia Street Waterfront",
+ "ru": "Коламбия-стрит",
+ "v": 1,
+ "size": 566495,
+ "sha": "f49b6ed3ee7c29821e71736043e79fa17c5312b930d4b004d40ff9f63bc745fd",
+ "at": [
+  2448,
+  7648
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    2473.8,
+    7862.4
+   ],
+   "p": [
+    2469.6,
+    7863.0
+   ]
+  },
+  {
+   "k": "tune",
+   "n": "GEAR HEAD TUNING",
+   "at": [
+    2666.7,
+    7734.5
+   ],
+   "p": [
+    2665.8,
+    7728.4
+   ]
+  },
+  {
+   "k": "arms",
+   "n": "BIG IRON ARMS",
+   "at": [
+    2595.8,
+    7357.3
+   ],
+   "p": [
+    2591.2,
+    7358.0
+   ]
+  },
+  {
+   "k": "shoes",
+   "n": "SNEAKER VAULT",
+   "at": [
+    2627.9,
+    7499.3
+   ],
+   "p": [
+    2627.3,
+    7493.2
+   ]
+  }
+ ]
+}

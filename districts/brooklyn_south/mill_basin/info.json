@@ -1,0 +1,39 @@
+{
+ "id": "mill_basin",
+ "part": "brooklyn_south",
+ "en": "Mill Basin",
+ "ru": "Милл-Бейсин",
+ "v": 1,
+ "size": 1938862,
+ "sha": "0d9a8137fa67566efa6c8daa5656ba6690efff66192b6e5d44a4d91017be2ca2",
+ "at": [
+  13826,
+  11294
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    13504.7,
+    12136.0
+   ],
+   "p": [
+    13499.7,
+    12149.4
+   ]
+  },
+  {
+   "k": "street",
+   "n": "THREADS",
+   "at": [
+    14207.1,
+    11111.2
+   ],
+   "p": [
+    14208.1,
+    11116.9
+   ]
+  }
+ ]
+}

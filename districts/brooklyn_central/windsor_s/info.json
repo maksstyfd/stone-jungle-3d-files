@@ -1,0 +1,39 @@
+{
+ "id": "windsor_s",
+ "part": "brooklyn_central",
+ "en": "Windsor Terrace",
+ "ru": "Виндзор-Террас",
+ "v": 1,
+ "size": 411045,
+ "sha": "3bcebaf04546912567cd2cc405277601ba3c905f9c74d147bb163eca2bc9715d",
+ "at": [
+  5009,
+  11084
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    5069.9,
+    11270.0
+   ],
+   "p": [
+    5076.1,
+    11271.0
+   ]
+  },
+  {
+   "k": "car",
+   "n": "PRESTIGE AUTO",
+   "at": [
+    5207.4,
+    11266.3
+   ],
+   "p": [
+    5206.4,
+    11272.1
+   ]
+  }
+ ]
+}

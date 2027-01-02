@@ -1,0 +1,39 @@
+{
+ "id": "cobble_hill",
+ "part": "brooklyn_north",
+ "en": "Cobble Hill",
+ "ru": "Коббл-Хилл",
+ "v": 1,
+ "size": 1585288,
+ "sha": "0443aec16c61445b32af3be0f26fde574c89483bfcb4b45175e63e84f028f665",
+ "at": [
+  3106,
+  7355
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    3026.5,
+    6973.1
+   ],
+   "p": [
+    3025.5,
+    6966.6
+   ]
+  },
+  {
+   "k": "suit",
+   "n": "SHARP SUITS",
+   "at": [
+    3053.4,
+    7464.8
+   ],
+   "p": [
+    3052.2,
+    7452.5
+   ]
+  }
+ ]
+}

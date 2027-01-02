@@ -1,0 +1,39 @@
+{
+ "id": "navy_yard",
+ "part": "brooklyn_north",
+ "en": "Brooklyn Navy Yard",
+ "ru": "Бруклинская верфь",
+ "v": 1,
+ "size": 702565,
+ "sha": "feabdbdc8091a8f3785e4e4c318ec9dabe3000d874d8333e8c66637835c119f2",
+ "at": [
+  4152,
+  5008
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    4457.8,
+    5206.0
+   ],
+   "p": [
+    4455.9,
+    5202.1
+   ]
+  },
+  {
+   "k": "ink",
+   "n": "INK DRAGON TATTOO",
+   "at": [
+    3946.0,
+    5146.2
+   ],
+   "p": [
+    3955.8,
+    5150.1
+   ]
+  }
+ ]
+}

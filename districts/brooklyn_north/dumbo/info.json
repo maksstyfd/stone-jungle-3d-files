@@ -1,0 +1,39 @@
+{
+ "id": "dumbo",
+ "part": "brooklyn_north",
+ "en": "DUMBO",
+ "ru": "Дамбо",
+ "v": 1,
+ "size": 744975,
+ "sha": "7825c73e8cf9bd25fc164fefcc7fb4aec6017f24b2765c0f5a8638d76982c08d",
+ "at": [
+  2327,
+  6056
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    2319.4,
+    6036.5
+   ],
+   "p": [
+    2315.9,
+    6037.1
+   ]
+  },
+  {
+   "k": "ink",
+   "n": "INK DRAGON TATTOO",
+   "at": [
+    2370.0,
+    5769.9
+   ],
+   "p": [
+    2366.5,
+    5770.4
+   ]
+  }
+ ]
+}

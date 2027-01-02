@@ -1,0 +1,39 @@
+{
+ "id": "industry_city",
+ "part": "brooklyn_central",
+ "en": "Industry City",
+ "ru": "Индастри-Сити",
+ "v": 1,
+ "size": 282039,
+ "sha": "0dd2b3d85d541d040eb89e7d4015fb410f29c07b9eb449013fc5064df3c29937",
+ "at": [
+  3129,
+  11502
+ ],
+ "business": [
+  {
+   "k": "hair",
+   "n": "CURL & CO",
+   "at": [
+    3309.7,
+    11312.4
+   ],
+   "p": [
+    3300.6,
+    11310.6
+   ]
+  },
+  {
+   "k": "ink",
+   "n": "BLACK ROSE TATTOO",
+   "at": [
+    3276.2,
+    11206.9
+   ],
+   "p": [
+    3277.1,
+    11200.8
+   ]
+  }
+ ]
+}

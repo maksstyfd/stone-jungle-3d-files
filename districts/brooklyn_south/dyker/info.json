@@ -1,0 +1,27 @@
+{
+ "id": "dyker",
+ "part": "brooklyn_south",
+ "en": "Dyker Heights",
+ "ru": "Дайкер-Хайтс",
+ "v": 1,
+ "size": 4498583,
+ "sha": "c2b705bdd9bf0a8a998db1b0653222469deb1c414b99cf6997ed52cc3cbca197",
+ "at": [
+  5246,
+  14201
+ ],
+ "business": [
+  {
+   "k": "tune",
+   "n": "GEAR HEAD TUNING",
+   "at": [
+    4948.2,
+    14075.5
+   ],
+   "p": [
+    4949.4,
+    14069.0
+   ]
+  }
+ ]
+}

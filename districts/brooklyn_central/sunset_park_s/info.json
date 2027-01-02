@@ -1,0 +1,27 @@
+{
+ "id": "sunset_park_s",
+ "part": "brooklyn_central",
+ "en": "Sunset Park",
+ "ru": "Сансет-Парк",
+ "v": 1,
+ "size": 3918556,
+ "sha": "04d4ef74ed8d3168caa74ab17fe6e9fbcfb15fee6b51df3f359e024740a4887e",
+ "at": [
+  4055,
+  11896
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    4000.8,
+    11830.9
+   ],
+   "p": [
+    4010.6,
+    11832.5
+   ]
+  }
+ ]
+}

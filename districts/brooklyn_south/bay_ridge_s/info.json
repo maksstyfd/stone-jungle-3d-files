@@ -1,0 +1,27 @@
+{
+ "id": "bay_ridge_s",
+ "part": "brooklyn_south",
+ "en": "Bay Ridge",
+ "ru": "Бэй-Ридж",
+ "v": 1,
+ "size": 2488847,
+ "sha": "54ba09cd584f96d67f70d9173d209d5ab46e3242f743ada47aa40c29065ec718",
+ "at": [
+  3460,
+  14935
+ ],
+ "business": [
+  {
+   "k": "street",
+   "n": "THREADS",
+   "at": [
+    3612.5,
+    15023.3
+   ],
+   "p": [
+    3610.9,
+    15015.4
+   ]
+  }
+ ]
+}

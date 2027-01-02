@@ -1,0 +1,39 @@
+{
+ "id": "sheepshead",
+ "part": "brooklyn_south",
+ "en": "Sheepshead Bay",
+ "ru": "Шипсхед-Бэй",
+ "v": 1,
+ "size": 3975552,
+ "sha": "0b672d0397f40bc19a96abbbc57fe04af8de2839e84df66dd458662c7d1d1055",
+ "at": [
+  11857,
+  14685
+ ],
+ "business": [
+  {
+   "k": "ink",
+   "n": "BLACK ROSE TATTOO",
+   "at": [
+    11845.7,
+    14926.6
+   ],
+   "p": [
+    11849.2,
+    14923.9
+   ]
+  },
+  {
+   "k": "street",
+   "n": "BLOCK WEAR",
+   "at": [
+    11610.7,
+    14722.2
+   ],
+   "p": [
+    11604.8,
+    14726.7
+   ]
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "id": "marine_pk",
+ "part": "brooklyn_south",
+ "en": "Marine Park",
+ "ru": "Марин-Парк",
+ "v": 1,
+ "size": 643105,
+ "sha": "010675d570a841b0cc19e8e86ea505e28a026289aa9f44c9f5cd65f851a3c944",
+ "at": [
+  13774,
+  12981
+ ],
+ "business": []
+}

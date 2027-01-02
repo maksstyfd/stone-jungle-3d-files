@@ -1,0 +1,39 @@
+{
+ "id": "coney_island",
+ "part": "brooklyn_south",
+ "en": "Coney Island",
+ "ru": "Кони-Айленд",
+ "v": 1,
+ "size": 1556834,
+ "sha": "ede1b2a4c8c0327f04c9d4081a61f2178ee68f53ce2caaa7f53648c6b8cd61cb",
+ "at": [
+  9848,
+  17755
+ ],
+ "business": [
+  {
+   "k": "tune",
+   "n": "GEAR HEAD TUNING",
+   "at": [
+    9788.7,
+    17731.2
+   ],
+   "p": [
+    9795.2,
+    17726.2
+   ]
+  },
+  {
+   "k": "hair",
+   "n": "TONY'S BARBER",
+   "at": [
+    9878.4,
+    17716.9
+   ],
+   "p": [
+    9882.9,
+    17722.8
+   ]
+  }
+ ]
+}

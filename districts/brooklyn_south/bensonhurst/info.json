@@ -1,0 +1,14 @@
+{
+ "id": "bensonhurst",
+ "part": "brooklyn_south",
+ "en": "Bensonhurst",
+ "ru": "Бенсонхерст",
+ "v": 1,
+ "size": 4507315,
+ "sha": "5dc00327efaf13588514d204d52c37da0d068caad101052425edf6173eaf3e08",
+ "at": [
+  7071,
+  15073
+ ],
+ "business": []
+}

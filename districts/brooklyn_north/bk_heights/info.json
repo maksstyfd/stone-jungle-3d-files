@@ -1,0 +1,39 @@
+{
+ "id": "bk_heights",
+ "part": "brooklyn_north",
+ "en": "Brooklyn Heights",
+ "ru": "Бруклин-Хайтс",
+ "v": 1,
+ "size": 2113287,
+ "sha": "b0b374faa8cbebfa774a0f60fcd04107f658db6e42deaeef100c29343709490f",
+ "at": [
+  2771,
+  6358
+ ],
+ "business": [
+  {
+   "k": "arms",
+   "n": "FORT AMMO",
+   "at": [
+    3098.8,
+    6243.6
+   ],
+   "p": [
+    3105.3,
+    6240.4
+   ]
+  },
+  {
+   "k": "lux",
+   "n": "MAISON CLAIRE",
+   "at": [
+    2797.1,
+    6392.3
+   ],
+   "p": [
+    2804.6,
+    6391.1
+   ]
+  }
+ ]
+}

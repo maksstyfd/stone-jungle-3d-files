@@ -1,0 +1,27 @@
+{
+ "id": "homecrest",
+ "part": "brooklyn_south",
+ "en": "Homecrest",
+ "ru": "Хоумкрест",
+ "v": 1,
+ "size": 5655543,
+ "sha": "2025881997a4d2769d578eaf60fd1e5d548bf3729c2f5ef4a1cf605dd6a3785c",
+ "at": [
+  10441,
+  14236
+ ],
+ "business": [
+  {
+   "k": "arms",
+   "n": "BIG IRON ARMS",
+   "at": [
+    10675.6,
+    14329.0
+   ],
+   "p": [
+    10670.8,
+    14322.8
+   ]
+  }
+ ]
+}

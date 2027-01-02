@@ -1,0 +1,27 @@
+{
+ "id": "highland",
+ "part": "brooklyn_north",
+ "en": "Highland Park",
+ "ru": "Хайленд-Парк",
+ "v": 1,
+ "size": 1438235,
+ "sha": "903f75e644fa606917c7d05f13b2f1cba3ed7dd4ff757cb3f23256524a3ac6c9",
+ "at": [
+  10087,
+  3026
+ ],
+ "business": [
+  {
+   "k": "tune",
+   "n": "NITRO GARAGE",
+   "at": [
+    9700.4,
+    3026.9
+   ],
+   "p": [
+    9711.0,
+    3028.4
+   ]
+  }
+ ]
+}

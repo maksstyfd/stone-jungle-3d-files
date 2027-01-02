@@ -1,0 +1,51 @@
+{
+ "id": "e_flatbush",
+ "part": "brooklyn_central",
+ "en": "East Flatbush",
+ "ru": "Ист-Флэтбуш",
+ "v": 1,
+ "size": 3143091,
+ "sha": "885da206ad0a418433ee4e693cb4ffbec59515cfa36ffd67b5556aa518f95577",
+ "at": [
+  9837,
+  7519
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    9784.7,
+    7824.4
+   ],
+   "p": [
+    9781.0,
+    7818.9
+   ]
+  },
+  {
+   "k": "hair",
+   "n": "GOLDEN SCISSORS",
+   "at": [
+    9543.1,
+    7731.5
+   ],
+   "p": [
+    9548.9,
+    7727.6
+   ]
+  },
+  {
+   "k": "arms",
+   "n": "FORT AMMO",
+   "at": [
+    9837.1,
+    7534.6
+   ],
+   "p": [
+    9833.6,
+    7537.0
+   ]
+  }
+ ]
+}

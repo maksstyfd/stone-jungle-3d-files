@@ -1,0 +1,27 @@
+{
+ "id": "bay_ridge",
+ "part": "brooklyn_central",
+ "en": "Bay Ridge",
+ "ru": "Бэй-Ридж",
+ "v": 1,
+ "size": 4279736,
+ "sha": "5930c00bc21d4611b6f0e7a17a06c19211c487dda48ff1ebf477c579743017b5",
+ "at": [
+  3546,
+  13770
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    3849.7,
+    13745.5
+   ],
+   "p": [
+    3856.0,
+    13744.2
+   ]
+  }
+ ]
+}

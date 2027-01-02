@@ -1,0 +1,27 @@
+{
+ "id": "bedstuy_n",
+ "part": "brooklyn_north",
+ "en": "Bedford-Stuyvesant",
+ "ru": "Бедфорд-Стайвесант",
+ "v": 1,
+ "size": 2759968,
+ "sha": "39cb18b11a2b4a906c3ad1a036958712377429162eb5c9192c2ba9dbfa3bbf27",
+ "at": [
+  5824,
+  4590
+ ],
+ "business": [
+  {
+   "k": "tune",
+   "n": "GEAR HEAD TUNING",
+   "at": [
+    5637.0,
+    4605.9
+   ],
+   "p": [
+    5640.3,
+    4610.2
+   ]
+  }
+ ]
+}

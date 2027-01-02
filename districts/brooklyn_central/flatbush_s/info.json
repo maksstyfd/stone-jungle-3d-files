@@ -1,0 +1,51 @@
+{
+ "id": "flatbush_s",
+ "part": "brooklyn_central",
+ "en": "Flatbush",
+ "ru": "Флэтбуш",
+ "v": 1,
+ "size": 1684272,
+ "sha": "2a5c930e4598ffde7eeaf3e839e0beb68da1dad1f7a18214ea614495c79e2a86",
+ "at": [
+  8755,
+  10944
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    8757.2,
+    11024.1
+   ],
+   "p": [
+    8764.5,
+    11018.5
+   ]
+  },
+  {
+   "k": "ink",
+   "n": "BLACK ROSE TATTOO",
+   "at": [
+    9053.7,
+    10870.2
+   ],
+   "p": [
+    9061.0,
+    10864.7
+   ]
+  },
+  {
+   "k": "street",
+   "n": "THREADS",
+   "at": [
+    8699.8,
+    10892.7
+   ],
+   "p": [
+    8693.6,
+    10897.4
+   ]
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "id": "w_brighton",
+ "part": "brooklyn_south",
+ "en": "West Brighton",
+ "ru": "Уэст-Брайтон",
+ "v": 1,
+ "size": 1831669,
+ "sha": "9fd9b7d0b1b007dc3807c3c71ceadfa4be4b70460d45787a1b63d72bd9088e95",
+ "at": [
+  10256,
+  16781
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    10218.2,
+    16861.8
+   ],
+   "p": [
+    10228.4,
+    16856.9
+   ]
+  },
+  {
+   "k": "car",
+   "n": "PRESTIGE AUTO",
+   "at": [
+    10306.7,
+    16583.3
+   ],
+   "p": [
+    10302.0,
+    16578.2
+   ]
+  }
+ ]
+}

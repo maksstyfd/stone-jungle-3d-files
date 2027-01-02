@@ -1,0 +1,39 @@
+{
+ "id": "lefferts",
+ "part": "brooklyn_central",
+ "en": "Prospect Lefferts Gardens",
+ "ru": "Проспект-Леффертс-Гарденс",
+ "v": 1,
+ "size": 5142218,
+ "sha": "3696709572b1d070d2b6215e04711b07eaeefad51d3c3415c446a9fc1909adfa",
+ "at": [
+  8102,
+  8390
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    8076.2,
+    8411.7
+   ],
+   "p": [
+    8070.0,
+    8415.8
+   ]
+  },
+  {
+   "k": "bank",
+   "n": "FIRST HARBOR BANK",
+   "at": [
+    7918.8,
+    8170.0
+   ],
+   "p": [
+    7911.7,
+    8174.8
+   ]
+  }
+ ]
+}

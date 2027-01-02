@@ -1,0 +1,39 @@
+{
+ "id": "spring_creek",
+ "part": "brooklyn_central",
+ "en": "Spring Creek",
+ "ru": "Спринг-Крик",
+ "v": 1,
+ "size": 1424156,
+ "sha": "db703fd63118160abcd2aded5ac8070abfa5df7468e9a3e6a815b6ff06d3b098",
+ "at": [
+  13867,
+  5425
+ ],
+ "business": [
+  {
+   "k": "car",
+   "n": "HUDSON MOTORS",
+   "at": [
+    13903.9,
+    5411.9
+   ],
+   "p": [
+    13900.3,
+    5417.8
+   ]
+  },
+  {
+   "k": "hair",
+   "n": "CURL & CO",
+   "at": [
+    13523.4,
+    5343.6
+   ],
+   "p": [
+    13514.1,
+    5337.9
+   ]
+  }
+ ]
+}

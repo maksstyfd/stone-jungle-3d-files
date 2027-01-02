@@ -1,0 +1,27 @@
+{
+ "id": "kensington",
+ "part": "brooklyn_central",
+ "en": "Kensington",
+ "ru": "Кенсингтон",
+ "v": 1,
+ "size": 2915994,
+ "sha": "3ec191271e8cbabd675c687d291965b3e0407ed7f1ffc2f141d3919195fa7860",
+ "at": [
+  6650,
+  11261
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    6567.6,
+    11188.7
+   ],
+   "p": [
+    6568.3,
+    11184.2
+   ]
+  }
+ ]
+}

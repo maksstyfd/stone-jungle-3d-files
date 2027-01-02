@@ -1,0 +1,39 @@
+{
+ "id": "clinton_hill",
+ "part": "brooklyn_north",
+ "en": "Clinton Hill",
+ "ru": "Клинтон-Хилл",
+ "v": 1,
+ "size": 3423916,
+ "sha": "fa1b38ced6e396afcfdd2f9982beef7ad3da7dd2d525b3daebec63eb9d7b4500",
+ "at": [
+  5292,
+  5709
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    5334.2,
+    5700.6
+   ],
+   "p": [
+    5330.2,
+    5695.3
+   ]
+  },
+  {
+   "k": "arms",
+   "n": "FORT AMMO",
+   "at": [
+    5192.7,
+    5771.4
+   ],
+   "p": [
+    5200.9,
+    5782.0
+   ]
+  }
+ ]
+}

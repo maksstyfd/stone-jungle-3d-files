@@ -1,0 +1,51 @@
+{
+ "id": "boerum_hill",
+ "part": "brooklyn_north",
+ "en": "Boerum Hill",
+ "ru": "Борум-Хилл",
+ "v": 1,
+ "size": 2366497,
+ "sha": "ecad5382ce1bfd00ab815a0a3e982d1cc9e9ed402860dcb9de916dc0aab76daa",
+ "at": [
+  4108,
+  7240
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    4259.6,
+    7300.0
+   ],
+   "p": [
+    4271.2,
+    7299.6
+   ]
+  },
+  {
+   "k": "bank",
+   "n": "FIRST HARBOR BANK",
+   "at": [
+    4280.1,
+    7060.0
+   ],
+   "p": [
+    4273.3,
+    7060.2
+   ]
+  },
+  {
+   "k": "lux",
+   "n": "MAISON CLAIRE",
+   "at": [
+    3987.1,
+    6905.8
+   ],
+   "p": [
+    3986.9,
+    6899.6
+   ]
+  }
+ ]
+}

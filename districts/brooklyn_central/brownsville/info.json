@@ -1,0 +1,39 @@
+{
+ "id": "brownsville",
+ "part": "brooklyn_central",
+ "en": "Brownsville",
+ "ru": "Браунсвилл",
+ "v": 1,
+ "size": 2814324,
+ "sha": "d1e0c320feb9b8e8d5bdfff7a81506aa0cca005f823b655ba720d92343f062e0",
+ "at": [
+  10701,
+  5712
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    10641.8,
+    5700.9
+   ],
+   "p": [
+    10638.2,
+    5703.3
+   ]
+  },
+  {
+   "k": "ink",
+   "n": "INK DRAGON TATTOO",
+   "at": [
+    10937.1,
+    5777.6
+   ],
+   "p": [
+    10943.0,
+    5784.6
+   ]
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "id": "floyd",
+ "part": "brooklyn_south",
+ "en": "Floyd Bennett Field",
+ "ru": "Аэродром Флойд-Беннетт",
+ "v": 1,
+ "size": 680607,
+ "sha": "152f4ceec0aa9081efe21428cae015f583ddaf6051d2419463885632c1d9913d",
+ "at": [
+  15882,
+  12286
+ ],
+ "business": []
+}

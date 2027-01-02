@@ -1,0 +1,51 @@
+{
+ "id": "greenwood_hts",
+ "part": "brooklyn_central",
+ "en": "Greenwood Heights",
+ "ru": "Гринвуд-Хайтс",
+ "v": 1,
+ "size": 619126,
+ "sha": "4626f8b7a4844b0f07a1e74433baed8bd287c7ee16db674a49f23bf906948a25",
+ "at": [
+  3849,
+  10795
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    3913.2,
+    10891.7
+   ],
+   "p": [
+    3912.3,
+    10898.0
+   ]
+  },
+  {
+   "k": "car",
+   "n": "HUDSON MOTORS",
+   "at": [
+    3958.3,
+    10706.3
+   ],
+   "p": [
+    3964.0,
+    10707.2
+   ]
+  },
+  {
+   "k": "bank",
+   "n": "FIRST HARBOR BANK",
+   "at": [
+    3964.4,
+    11060.4
+   ],
+   "p": [
+    3963.6,
+    11064.8
+   ]
+  }
+ ]
+}

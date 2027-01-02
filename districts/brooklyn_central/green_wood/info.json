@@ -1,0 +1,14 @@
+{
+ "id": "green_wood",
+ "part": "brooklyn_central",
+ "en": "Green-Wood Cemetery",
+ "ru": "Кладбище Грин-Вуд",
+ "v": 1,
+ "size": 569859,
+ "sha": "19bf0ad02c2b34f2176c47ac49c8cfc22422738ff4a29d3c84eb656cb44ceb59",
+ "at": [
+  5379,
+  10460
+ ],
+ "business": []
+}

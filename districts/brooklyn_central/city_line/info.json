@@ -1,0 +1,27 @@
+{
+ "id": "city_line",
+ "part": "brooklyn_central",
+ "en": "City Line",
+ "ru": "Сити-Лайн",
+ "v": 1,
+ "size": 5700272,
+ "sha": "8b194c823d07caaf25e050cc4497efc2c214a360c014006b4a06d9f2fc14475d",
+ "at": [
+  13457,
+  3943
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    13402.5,
+    4028.3
+   ],
+   "p": [
+    13396.3,
+    4026.6
+   ]
+  }
+ ]
+}

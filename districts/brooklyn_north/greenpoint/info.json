@@ -1,0 +1,27 @@
+{
+ "id": "greenpoint",
+ "part": "brooklyn_north",
+ "en": "Greenpoint",
+ "ru": "Гринпойнт",
+ "v": 1,
+ "size": 2405214,
+ "sha": "0c910fb6adca36abe3ddbecb0deecdfa832b9e03d887623a08a16b189b5b6bdb",
+ "at": [
+  3740,
+  1609
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    3702.6,
+    1497.2
+   ],
+   "p": [
+    3706.8,
+    1502.9
+   ]
+  }
+ ]
+}

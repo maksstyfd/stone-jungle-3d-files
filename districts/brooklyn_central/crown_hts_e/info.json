@@ -1,0 +1,39 @@
+{
+ "id": "crown_hts_e",
+ "part": "brooklyn_central",
+ "en": "Crown Heights",
+ "ru": "Краун-Хайтс",
+ "v": 1,
+ "size": 6179158,
+ "sha": "7a1da19155ab4d5f25bf5ef6fb194fb257602de4d8984a180e8f07b707d81113",
+ "at": [
+  8652,
+  6618
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    8864.7,
+    6577.3
+   ],
+   "p": [
+    8869.7,
+    6575.0
+   ]
+  },
+  {
+   "k": "arms",
+   "n": "FORT AMMO",
+   "at": [
+    8770.9,
+    6376.6
+   ],
+   "p": [
+    8776.3,
+    6374.1
+   ]
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "houses": [
+  0,
+  0,
+  2,
+  25
+ ],
+ "look": 0.85,
+ "escape": 0.45,
+ "stoop": 0,
+ "flags": 0,
+ "old_lamps": 0,
+ "cobble": 0,
+ "trees": 1.0,
+ "cafes": 0,
+ "signs": 0.6,
+ "garland": {
+  "kind": "lantern",
+  "colors": [
+   "d3261f",
+   "e8b030"
+  ],
+  "every": 17,
+  "share": 0.3
+ },
+ "wall": [
+  "8f4a3a",
+  "9c5a48",
+  "a86a54",
+  "7c4a40"
+ ],
+ "business": [
+  19,
+  12,
+  6
+ ],
+ "theme": [
+  10
+ ],
+ "carts": 0.03,
+ "stalls": 0.42,
+ "blade_share": 0.42,
+ "murals": 0.08,
+ "gable": 0.3,
+ "wood": 0.8,
+ "side_shops": 0.35,
+ "own_share": 0.5,
+ "yard": "pave",
+ "shed": 0.01,
+ "own_shops": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23
+ ],
+ "blades": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15
+ ],
+ "shop_lanterns": 0.55
+}

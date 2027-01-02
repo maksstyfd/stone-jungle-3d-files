@@ -1,0 +1,27 @@
+{
+ "id": "fort_greene",
+ "part": "brooklyn_north",
+ "en": "Fort Greene",
+ "ru": "Форт-Грин",
+ "v": 1,
+ "size": 1516180,
+ "sha": "c599734d713a4165a9ac67a6c7e5cdeed9e620ee4e591559779f3bcd9b566a78",
+ "at": [
+  4393,
+  5995
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    4439.8,
+    5804.1
+   ],
+   "p": [
+    4435.8,
+    5807.1
+   ]
+  }
+ ]
+}
