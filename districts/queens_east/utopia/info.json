@@ -1,0 +1,27 @@
+{
+ "id": "utopia",
+ "part": "queens_east",
+ "en": "Utopia",
+ "ru": "Ютопия",
+ "v": 1,
+ "size": 3596316,
+ "sha": "136fa8dae3da95354cef61cb5a65b91a6bee6aca42043479fb3be82b6fe8df93",
+ "at": [
+  16490,
+  -5231
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    16515.0,
+    -5466.8
+   ],
+   "p": [
+    16512.3,
+    -5463.8
+   ]
+  }
+ ]
+}

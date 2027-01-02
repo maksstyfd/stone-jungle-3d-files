@@ -1,0 +1,39 @@
+{
+ "id": "ridgewood_e",
+ "part": "queens_west",
+ "en": "Ridgewood",
+ "ru": "Риджвуд",
+ "v": 1,
+ "size": 1844524,
+ "sha": "3eb7b8c297594161e1123fb9b8de3b85b2c66385b2bef514d3c6f98f09ca0e70",
+ "at": [
+  9712,
+  1568
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    9679.9,
+    1746.8
+   ],
+   "p": [
+    9684.8,
+    1741.9
+   ]
+  },
+  {
+   "k": "arms",
+   "n": "FORT AMMO",
+   "at": [
+    9609.5,
+    1627.9
+   ],
+   "p": [
+    9607.5,
+    1633.1
+   ]
+  }
+ ]
+}

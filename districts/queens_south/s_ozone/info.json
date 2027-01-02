@@ -1,0 +1,39 @@
+{
+ "id": "s_ozone",
+ "part": "queens_south",
+ "en": "South Ozone Park",
+ "ru": "Саут-Озон-Парк",
+ "v": 1,
+ "size": 6238968,
+ "sha": "d8828e82362e73e2a554cd883be3c662dbb5e4bfc2cd6134e5e1e16e87dfc984",
+ "at": [
+  17320,
+  1409
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    17100.6,
+    1009.2
+   ],
+   "p": [
+    17098.5,
+    1003.8
+   ]
+  },
+  {
+   "k": "tune",
+   "n": "GEAR HEAD TUNING",
+   "at": [
+    17606.0,
+    1493.7
+   ],
+   "p": [
+    17614.8,
+    1491.2
+   ]
+  }
+ ]
+}

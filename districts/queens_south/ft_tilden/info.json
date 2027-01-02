@@ -1,0 +1,14 @@
+{
+ "id": "ft_tilden",
+ "part": "queens_south",
+ "en": "Fort Tilden",
+ "ru": "Форт-Тилден",
+ "v": 1,
+ "size": 468110,
+ "sha": "d0d68748ed7c6eed0135ec1633405e7688a154e23d8a44ef5cffa8ad031df08e",
+ "at": [
+  17254,
+  15466
+ ],
+ "business": []
+}

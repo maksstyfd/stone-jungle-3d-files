@@ -1,0 +1,37 @@
+{
+ "houses": [
+  6,
+  7,
+  11,
+  4,
+  10
+ ],
+ "look": 0.85,
+ "escape": 0,
+ "stoop": 0,
+ "flags": 0.05,
+ "old_lamps": 0,
+ "cobble": 0,
+ "trees": 0.9,
+ "cafes": 0,
+ "signs": 0.5,
+ "garland": null,
+ "wall": [],
+ "business": [
+  0
+ ],
+ "theme": [
+  2,
+  15
+ ],
+ "carts": 0.15,
+ "stalls": 0.1,
+ "blade_share": 0.12,
+ "murals": 0.08,
+ "gable": 0,
+ "wood": 0.8,
+ "side_shops": 0.25,
+ "own_share": 0.5,
+ "yard": "pave",
+ "shed": 0.01
+}

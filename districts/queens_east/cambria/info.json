@@ -1,0 +1,39 @@
+{
+ "id": "cambria",
+ "part": "queens_east",
+ "en": "Cambria Heights",
+ "ru": "Кембрия-Хайтс",
+ "v": 1,
+ "size": 9777379,
+ "sha": "bb638cb4277c44ff4b68a967f46e19994664ed4e2bdf9fa481878845aa18253e",
+ "at": [
+  21510,
+  -4378
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    21286.7,
+    -4523.5
+   ],
+   "p": [
+    21285.8,
+    -4530.9
+   ]
+  },
+  {
+   "k": "ink",
+   "n": "INK DRAGON TATTOO",
+   "at": [
+    21526.9,
+    -4444.1
+   ],
+   "p": [
+    21519.4,
+    -4443.1
+   ]
+  }
+ ]
+}

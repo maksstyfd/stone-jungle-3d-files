@@ -1,0 +1,27 @@
+{
+ "id": "linden_hill",
+ "part": "queens_east",
+ "en": "Linden Hill",
+ "ru": "Линден-Хилл",
+ "v": 1,
+ "size": 2938249,
+ "sha": "8e49273cee283b210700a89850c51ff67385e2b9c2a7bbf5db893a8c008edd73",
+ "at": [
+  10731,
+  -8350
+ ],
+ "business": [
+  {
+   "k": "hair",
+   "n": "GOLDEN SCISSORS",
+   "at": [
+    10684.7,
+    -8162.7
+   ],
+   "p": [
+    10674.1,
+    -8161.6
+   ]
+  }
+ ]
+}

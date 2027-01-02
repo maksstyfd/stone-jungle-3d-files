@@ -1,0 +1,39 @@
+{
+ "id": "ozone_park",
+ "part": "queens_south",
+ "en": "Ozone Park",
+ "ru": "Озон-Парк",
+ "v": 1,
+ "size": 5812051,
+ "sha": "d77b6ffcd55bcd5ad18a8ab71e8985f896af7a4b320506487567b7e621ee435b",
+ "at": [
+  14556,
+  1989
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    14696.3,
+    1953.5
+   ],
+   "p": [
+    14703.5,
+    1947.9
+   ]
+  },
+  {
+   "k": "street",
+   "n": "THREADS",
+   "at": [
+    14579.1,
+    1821.5
+   ],
+   "p": [
+    14583.7,
+    1815.9
+   ]
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "id": "ditmars",
+ "part": "queens_west",
+ "en": "Ditmars Steinway",
+ "ru": "Дитмарс-Стейнвей",
+ "v": 1,
+ "size": 4364756,
+ "sha": "fe5b06427e278ce04b09d2f281b125d5cdca9a3347b5dfed8efc8032eeef0a7c",
+ "at": [
+  4787,
+  -5250
+ ],
+ "business": [
+  {
+   "k": "tune",
+   "n": "NITRO GARAGE",
+   "at": [
+    4599.4,
+    -5111.4
+   ],
+   "p": [
+    4606.8,
+    -5109.1
+   ]
+  },
+  {
+   "k": "shoes",
+   "n": "SNEAKER VAULT",
+   "at": [
+    4827.2,
+    -5029.5
+   ],
+   "p": [
+    4825.8,
+    -5024.1
+   ]
+  }
+ ]
+}

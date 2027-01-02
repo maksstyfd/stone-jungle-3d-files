@@ -1,0 +1,39 @@
+{
+ "id": "addisleigh",
+ "part": "queens_south",
+ "en": "Addisleigh Park",
+ "ru": "Аддислей-Парк",
+ "v": 1,
+ "size": 4477700,
+ "sha": "d407671b9cdfb8d5b2334b45031a77872a7d59efd01f3de80b82025673689cfe",
+ "at": [
+  18732,
+  -2489
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    18578.9,
+    -2120.1
+   ],
+   "p": [
+    18581.4,
+    -2124.7
+   ]
+  },
+  {
+   "k": "arms",
+   "n": "BIG IRON ARMS",
+   "at": [
+    18956.4,
+    -2144.9
+   ],
+   "p": [
+    18947.6,
+    -2152.6
+   ]
+  }
+ ]
+}

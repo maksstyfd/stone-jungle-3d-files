@@ -1,0 +1,27 @@
+{
+ "id": "elmhurst",
+ "part": "queens_west",
+ "en": "Elmhurst",
+ "ru": "Элмхерст",
+ "v": 1,
+ "size": 5507348,
+ "sha": "04ff2141e9a563dedd934b0ba0305b5d7721606f25cc92bf51d050bc5b95a7c3",
+ "at": [
+  8484,
+  -2034
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    8433.1,
+    -2133.0
+   ],
+   "p": [
+    8430.6,
+    -2138.1
+   ]
+  }
+ ]
+}

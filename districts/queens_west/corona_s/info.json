@@ -1,0 +1,39 @@
+{
+ "id": "corona_s",
+ "part": "queens_west",
+ "en": "Corona",
+ "ru": "Корона",
+ "v": 1,
+ "size": 2255851,
+ "sha": "18bcadb88c69e9daed67c9aa9e7ee9d69d3f53029446734e2bd7291334ad1ad0",
+ "at": [
+  10169,
+  -3681
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    10346.3,
+    -3943.3
+   ],
+   "p": [
+    10349.5,
+    -3940.6
+   ]
+  },
+  {
+   "k": "bank",
+   "n": "LIBERTY SAVINGS",
+   "at": [
+    10311.1,
+    -3549.2
+   ],
+   "p": [
+    10302.1,
+    -3552.9
+   ]
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "id": "broadway_fl",
+ "part": "queens_east",
+ "en": "Broadway-Flushing",
+ "ru": "Бродвей-Флашинг",
+ "v": 1,
+ "size": 5002410,
+ "sha": "8b64c3fcf898a81310f938742cb4e509de3fb98cfb6492f45bab7d7bfc0ea304",
+ "at": [
+  12718,
+  -9086
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    12866.3,
+    -9288.5
+   ],
+   "p": [
+    12871.7,
+    -9298.8
+   ]
+  },
+  {
+   "k": "tune",
+   "n": "NITRO GARAGE",
+   "at": [
+    12631.9,
+    -9560.5
+   ],
+   "p": [
+    12633.9,
+    -9555.5
+   ]
+  }
+ ]
+}

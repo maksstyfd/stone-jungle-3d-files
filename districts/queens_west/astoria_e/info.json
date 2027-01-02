@@ -1,0 +1,39 @@
+{
+ "id": "astoria_e",
+ "part": "queens_west",
+ "en": "Astoria",
+ "ru": "Астория",
+ "v": 1,
+ "size": 5391350,
+ "sha": "3f6f05277fb06db6d9d37d1c0b138254dabddda384f55a340a05c1a94b710357",
+ "at": [
+  5151,
+  -3299
+ ],
+ "business": [
+  {
+   "k": "tune",
+   "n": "GEAR HEAD TUNING",
+   "at": [
+    5163.7,
+    -3443.5
+   ],
+   "p": [
+    5163.2,
+    -3432.6
+   ]
+  },
+  {
+   "k": "shoes",
+   "n": "SNEAKER VAULT",
+   "at": [
+    5188.5,
+    -2792.4
+   ],
+   "p": [
+    5188.3,
+    -2786.9
+   ]
+  }
+ ]
+}

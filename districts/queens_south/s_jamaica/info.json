@@ -1,0 +1,39 @@
+{
+ "id": "s_jamaica",
+ "part": "queens_south",
+ "en": "South Jamaica",
+ "ru": "Южная Джамейка",
+ "v": 1,
+ "size": 5969535,
+ "sha": "cc9136f163a5dbc69a6ac3920bf47ca119d969e1651cb873856d8d9abf39c4e2",
+ "at": [
+  17521,
+  -710
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    17485.7,
+    -808.9
+   ],
+   "p": [
+    17492.2,
+    -807.0
+   ]
+  },
+  {
+   "k": "car",
+   "n": "PRESTIGE AUTO",
+   "at": [
+    17764.7,
+    -1022.4
+   ],
+   "p": [
+    17767.7,
+    -1027.3
+   ]
+  }
+ ]
+}

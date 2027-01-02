@@ -1,0 +1,14 @@
+{
+ "id": "jfk",
+ "part": "queens_south",
+ "en": "JFK Airport",
+ "ru": "Аэропорт Кеннеди",
+ "v": 1,
+ "size": 2843338,
+ "sha": "bc966897b9229f88d0161aecc12f673188781a476d13eed0964267dd92f1569b",
+ "at": [
+  20439,
+  2997
+ ],
+ "business": []
+}

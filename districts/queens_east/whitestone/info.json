@@ -1,0 +1,39 @@
+{
+ "id": "whitestone",
+ "part": "queens_east",
+ "en": "Whitestone",
+ "ru": "Уайтстон",
+ "v": 1,
+ "size": 3093823,
+ "sha": "f9eb01e4b14ba5b340484bc2cd49569c2f02430cb6ad883bbd13cac6563c7cc0",
+ "at": [
+  10833,
+  -10018
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    11066.1,
+    -9932.2
+   ],
+   "p": [
+    11068.9,
+    -9935.1
+   ]
+  },
+  {
+   "k": "ink",
+   "n": "INK DRAGON TATTOO",
+   "at": [
+    10867.7,
+    -10155.0
+   ],
+   "p": [
+    10862.2,
+    -10149.3
+   ]
+  }
+ ]
+}

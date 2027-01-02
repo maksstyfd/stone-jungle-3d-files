@@ -1,0 +1,39 @@
+{
+ "id": "jamaica_est",
+ "part": "queens_east",
+ "en": "Jamaica Estates",
+ "ru": "Джамейка-Эстейтс",
+ "v": 1,
+ "size": 3207555,
+ "sha": "94a478ba253f7e2b6c01c5603c7eff3cb8cd7661362ee0112a49fb48b517d23c",
+ "at": [
+  16534,
+  -4144
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    16458.9,
+    -3996.8
+   ],
+   "p": [
+    16448.7,
+    -3995.0
+   ]
+  },
+  {
+   "k": "hair",
+   "n": "GOLDEN SCISSORS",
+   "at": [
+    16776.8,
+    -4222.6
+   ],
+   "p": [
+    16767.6,
+    -4223.7
+   ]
+  }
+ ]
+}

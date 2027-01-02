@@ -1,0 +1,14 @@
+{
+ "id": "alley_pond",
+ "part": "queens_east",
+ "en": "Alley Pond Park",
+ "ru": "Парк Элли-Понд",
+ "v": 1,
+ "size": 926809,
+ "sha": "42070ad7f64c157d3eeecb21d6381bf13fd12e416472cc5145ecd93b34c9cb06",
+ "at": [
+  18612,
+  -9124
+ ],
+ "business": []
+}

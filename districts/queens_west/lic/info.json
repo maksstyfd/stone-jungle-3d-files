@@ -1,0 +1,39 @@
+{
+ "id": "lic",
+ "part": "queens_west",
+ "en": "Long Island City",
+ "ru": "Лонг-Айленд-Сити",
+ "v": 1,
+ "size": 1466650,
+ "sha": "869ede88b03411dc27b782017f6b77aafa2dfd94c398a83703de50db9e94eccd",
+ "at": [
+  3934,
+  -439
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    3681.0,
+    -533.2
+   ],
+   "p": [
+    3673.6,
+    -538.0
+   ]
+  },
+  {
+   "k": "street",
+   "n": "BLOCK WEAR",
+   "at": [
+    3939.2,
+    -619.6
+   ],
+   "p": [
+    3936.6,
+    -627.4
+   ]
+  }
+ ]
+}

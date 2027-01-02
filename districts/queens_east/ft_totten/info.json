@@ -1,0 +1,14 @@
+{
+ "id": "ft_totten",
+ "part": "queens_east",
+ "en": "Fort Totten",
+ "ru": "Форт-Тоттен",
+ "v": 1,
+ "size": 213231,
+ "sha": "6210d211f495e0a566b204b3a0b526cc3b9a807a73a963aa0dd07f1b0c6cceff",
+ "at": [
+  13612,
+  -11910
+ ],
+ "business": []
+}

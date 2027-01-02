@@ -1,0 +1,39 @@
+{
+ "id": "middle_village",
+ "part": "queens_west",
+ "en": "Middle Village",
+ "ru": "Миддл-Вилледж",
+ "v": 1,
+ "size": 5307402,
+ "sha": "7b34f57999a036f6bf5a4bb6c589cd2834506f19f07601fe2be37e5a8329f086",
+ "at": [
+  8858,
+  378
+ ],
+ "business": [
+  {
+   "k": "arms",
+   "n": "FORT AMMO",
+   "at": [
+    9062.6,
+    785.5
+   ],
+   "p": [
+    9067.6,
+    782.9
+   ]
+  },
+  {
+   "k": "street",
+   "n": "BLOCK WEAR",
+   "at": [
+    9071.8,
+    -64.8
+   ],
+   "p": [
+    9076.9,
+    -73.7
+   ]
+  }
+ ]
+}

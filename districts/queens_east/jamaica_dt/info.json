@@ -1,0 +1,27 @@
+{
+ "id": "jamaica_dt",
+ "part": "queens_east",
+ "en": "Jamaica Center",
+ "ru": "Джамейка-Центр",
+ "v": 1,
+ "size": 2725303,
+ "sha": "6e249c61b528fb973b777e02148235c59b899fe0a11e195e02de685309b74b2c",
+ "at": [
+  16314,
+  -1586
+ ],
+ "business": [
+  {
+   "k": "car",
+   "n": "HUDSON MOTORS",
+   "at": [
+    16429.6,
+    -1567.4
+   ],
+   "p": [
+    16434.9,
+    -1563.7
+   ]
+  }
+ ]
+}

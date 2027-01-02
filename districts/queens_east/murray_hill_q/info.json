@@ -1,0 +1,27 @@
+{
+ "id": "murray_hill_q",
+ "part": "queens_east",
+ "en": "Murray Hill",
+ "ru": "Мюррей-Хилл",
+ "v": 1,
+ "size": 2191650,
+ "sha": "6693d58131eab9bbe8ebc548d35da392b9fe278233961270778ff7c5a94b02ba",
+ "at": [
+  12572,
+  -7149
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    12537.0,
+    -7028.1
+   ],
+   "p": [
+    12539.9,
+    -7025.6
+   ]
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "id": "queensbridge",
+ "part": "queens_west",
+ "en": "Queensbridge",
+ "ru": "Куинсбридж",
+ "v": 1,
+ "size": 2098818,
+ "sha": "dedf473a5b843f47238008370e82759c1c1e8eb0968301220b91485a73e16bb5",
+ "at": [
+  3402,
+  -1423
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    3415.6,
+    -1360.4
+   ],
+   "p": [
+    3415.0,
+    -1354.5
+   ]
+  },
+  {
+   "k": "bank",
+   "n": "FIRST HARBOR BANK",
+   "at": [
+    3515.3,
+    -1353.5
+   ],
+   "p": [
+    3514.3,
+    -1344.5
+   ]
+  }
+ ]
+}

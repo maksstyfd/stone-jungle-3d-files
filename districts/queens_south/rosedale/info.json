@@ -1,0 +1,27 @@
+{
+ "id": "rosedale",
+ "part": "queens_south",
+ "en": "Rosedale",
+ "ru": "Роуздейл",
+ "v": 1,
+ "size": 6918532,
+ "sha": "803c08428183ede6e027bdb5d6af5c2ac41b3c9bdfe90febf680d2eb1bbf7cb6",
+ "at": [
+  23821,
+  -1062
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    23737.9,
+    -1143.9
+   ],
+   "p": [
+    23733.1,
+    -1134.3
+   ]
+  }
+ ]
+}

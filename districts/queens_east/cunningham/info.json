@@ -1,0 +1,14 @@
+{
+ "id": "cunningham",
+ "part": "queens_east",
+ "en": "Cunningham Park",
+ "ru": "Каннингем-Парк",
+ "v": 1,
+ "size": 1055194,
+ "sha": "1650dc544ea833318efa86673df093c0f4fd6f721823c4d2c5a869a306bebf11",
+ "at": [
+  17066,
+  -6781
+ ],
+ "business": []
+}

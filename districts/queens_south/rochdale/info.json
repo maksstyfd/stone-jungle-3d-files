@@ -1,0 +1,27 @@
+{
+ "id": "rochdale",
+ "part": "queens_south",
+ "en": "Rochdale Village",
+ "ru": "Рочдейл",
+ "v": 1,
+ "size": 2898035,
+ "sha": "a0bd0f5dcbb8141eff65abd4876ea950858cfead962d41d416990c0774c2a280",
+ "at": [
+  19380,
+  -940
+ ],
+ "business": [
+  {
+   "k": "tune",
+   "n": "NITRO GARAGE",
+   "at": [
+    19563.7,
+    -1153.7
+   ],
+   "p": [
+    19563.0,
+    -1150.2
+   ]
+  }
+ ]
+}

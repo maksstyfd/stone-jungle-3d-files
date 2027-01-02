@@ -1,0 +1,39 @@
+{
+ "id": "briarwood",
+ "part": "queens_east",
+ "en": "Briarwood",
+ "ru": "Брайарвуд",
+ "v": 1,
+ "size": 3519681,
+ "sha": "669d268c4a0fb9d96a5af24189e0b6db62a62a75fa2a2d988e65b224d35fe932",
+ "at": [
+  14480,
+  -2896
+ ],
+ "business": [
+  {
+   "k": "hair",
+   "n": "GOLDEN SCISSORS",
+   "at": [
+    14578.4,
+    -2926.6
+   ],
+   "p": [
+    14572.5,
+    -2933.0
+   ]
+  },
+  {
+   "k": "shoes",
+   "n": "SNEAKER VAULT",
+   "at": [
+    14483.7,
+    -3091.9
+   ],
+   "p": [
+    14477.3,
+    -3084.1
+   ]
+  }
+ ]
+}

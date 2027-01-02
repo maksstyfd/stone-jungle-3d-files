@@ -1,0 +1,39 @@
+{
+ "id": "richmond_hill",
+ "part": "queens_south",
+ "en": "Richmond Hill",
+ "ru": "Ричмонд-Хилл",
+ "v": 1,
+ "size": 5284964,
+ "sha": "46daf994dc1dbbd37af165e185f3fe29f804ed627caadd5f0462416fba458124",
+ "at": [
+  14376,
+  -298
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    14291.9,
+    -208.5
+   ],
+   "p": [
+    14289.3,
+    -205.4
+   ]
+  },
+  {
+   "k": "tune",
+   "n": "GEAR HEAD TUNING",
+   "at": [
+    14355.4,
+    -334.2
+   ],
+   "p": [
+    14357.8,
+    -337.3
+   ]
+  }
+ ]
+}

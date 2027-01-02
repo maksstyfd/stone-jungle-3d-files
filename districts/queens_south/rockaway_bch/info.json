@@ -1,0 +1,51 @@
+{
+ "id": "rockaway_bch",
+ "part": "queens_south",
+ "en": "Rockaway Beach",
+ "ru": "Рокавей-Бич",
+ "v": 1,
+ "size": 393273,
+ "sha": "43d3fb43b51069d383520b427233b0fe231ca1a3be43da464a2df5c3680ad11e",
+ "at": [
+  21843,
+  9976
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    21670.2,
+    9815.6
+   ],
+   "p": [
+    21675.8,
+    9807.5
+   ]
+  },
+  {
+   "k": "hair",
+   "n": "GOLDEN SCISSORS",
+   "at": [
+    21832.6,
+    10048.3
+   ],
+   "p": [
+    21840.2,
+    10054.6
+   ]
+  },
+  {
+   "k": "bank",
+   "n": "FIRST HARBOR BANK",
+   "at": [
+    21588.4,
+    9757.7
+   ],
+   "p": [
+    21595.1,
+    9748.5
+   ]
+  }
+ ]
+}

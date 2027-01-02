@@ -1,0 +1,39 @@
+{
+ "id": "e_elmhurst",
+ "part": "queens_west",
+ "en": "East Elmhurst",
+ "ru": "Ист-Элмхерст",
+ "v": 1,
+ "size": 3059652,
+ "sha": "8d1f2734a9194a5e6cd8fb538e33dcd8bcc3a4c54947dcba5d3379791249614d",
+ "at": [
+  7311,
+  -5601
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    7444.4,
+    -5659.6
+   ],
+   "p": [
+    7450.1,
+    -5663.8
+   ]
+  },
+  {
+   "k": "tune",
+   "n": "NITRO GARAGE",
+   "at": [
+    7533.2,
+    -5738.0
+   ],
+   "p": [
+    7524.7,
+    -5748.0
+   ]
+  }
+ ]
+}

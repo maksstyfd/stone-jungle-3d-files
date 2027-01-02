@@ -1,0 +1,63 @@
+{
+ "id": "blissville",
+ "part": "queens_west",
+ "en": "Blissville",
+ "ru": "Блиссвилл",
+ "v": 1,
+ "size": 1144488,
+ "sha": "72ece9b79ee3fec87e1bc9064aac82c4434ef14e36e8cad01f7544e3fa5787bc",
+ "at": [
+  4704,
+  535
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    4772.5,
+    425.9
+   ],
+   "p": [
+    4769.3,
+    423.8
+   ]
+  },
+  {
+   "k": "tune",
+   "n": "NITRO GARAGE",
+   "at": [
+    4584.5,
+    623.9
+   ],
+   "p": [
+    4581.7,
+    621.8
+   ]
+  },
+  {
+   "k": "bank",
+   "n": "FIRST HARBOR BANK",
+   "at": [
+    4607.7,
+    257.3
+   ],
+   "p": [
+    4604.4,
+    261.9
+   ]
+  },
+  {
+   "k": "ink",
+   "n": "INK DRAGON TATTOO",
+   "at": [
+    4690.7,
+    443.0
+   ],
+   "p": [
+    4692.7,
+    440.1
+   ]
+  }
+ ]
+}

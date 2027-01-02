@@ -1,0 +1,27 @@
+{
+ "id": "queensboro_hill",
+ "part": "queens_west",
+ "en": "Queensboro Hill",
+ "ru": "Куинсборо-Хилл",
+ "v": 1,
+ "size": 3155355,
+ "sha": "909d03626aaf42052f4521910c36c36d1f93656ca070340d105247300d8d4f2f",
+ "at": [
+  12173,
+  -5671
+ ],
+ "business": [
+  {
+   "k": "tune",
+   "n": "NITRO GARAGE",
+   "at": [
+    12183.3,
+    -5355.9
+   ],
+   "p": [
+    12182.5,
+    -5361.0
+   ]
+  }
+ ]
+}

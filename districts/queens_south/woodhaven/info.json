@@ -1,0 +1,27 @@
+{
+ "id": "woodhaven",
+ "part": "queens_south",
+ "en": "Woodhaven",
+ "ru": "Вудхейвен",
+ "v": 1,
+ "size": 6672687,
+ "sha": "bf2bb2d30785c2b72a3bad55b4da35f7a031b2bfbe6b3eda08aaaf5fe85239aa",
+ "at": [
+  12857,
+  1457
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    12733.5,
+    1258.6
+   ],
+   "p": [
+    12725.1,
+    1267.3
+   ]
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "id": "hammels",
+ "part": "queens_south",
+ "en": "Hammels",
+ "ru": "Хаммелс",
+ "v": 1,
+ "size": 1121485,
+ "sha": "2818d1c9a0bd353d120bcd939f1bf9b5cf9be8c1386d63a88b5b80fe6d90d775",
+ "at": [
+  22264,
+  9169
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    22252.7,
+    9230.2
+   ],
+   "p": [
+    22260.6,
+    9241.0
+   ]
+  },
+  {
+   "k": "bank",
+   "n": "LIBERTY SAVINGS",
+   "at": [
+    22483.8,
+    9063.2
+   ],
+   "p": [
+    22487.0,
+    9067.2
+   ]
+  }
+ ]
+}

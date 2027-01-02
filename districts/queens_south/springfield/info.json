@@ -1,0 +1,39 @@
+{
+ "id": "springfield",
+ "part": "queens_south",
+ "en": "Springfield Gardens",
+ "ru": "Спрингфилд-Гарденс",
+ "v": 1,
+ "size": 4841340,
+ "sha": "2c112e7238c5af720886a40ab4030268c77d22f4926c7a92312c2c4ee1a0453a",
+ "at": [
+  20906,
+  -1386
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    20882.9,
+    -1587.4
+   ],
+   "p": [
+    20884.1,
+    -1576.3
+   ]
+  },
+  {
+   "k": "tune",
+   "n": "NITRO GARAGE",
+   "at": [
+    20716.5,
+    -1536.3
+   ],
+   "p": [
+    20705.8,
+    -1546.3
+   ]
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "bayswater",
+ "part": "queens_south",
+ "en": "Bayswater",
+ "ru": "Бэйсуотер",
+ "v": 1,
+ "size": 2207428,
+ "sha": "33f62b6445c7dfb5d8fa73e03917ca3b9d018180b423ee6414c4d4f002dbea30",
+ "at": [
+  24408,
+  5184
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    24345.3,
+    5547.6
+   ],
+   "p": [
+    24334.7,
+    5548.3
+   ]
+  }
+ ]
+}

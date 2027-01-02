@@ -1,0 +1,27 @@
+{
+ "id": "corona",
+ "part": "queens_west",
+ "en": "Corona",
+ "ru": "Корона",
+ "v": 1,
+ "size": 1051463,
+ "sha": "aa94f04b81c04d5830717f2877616aafb3aafa5879809807b6dcb3dd7f001c09",
+ "at": [
+  9845,
+  -4759
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    9886.2,
+    -4659.3
+   ],
+   "p": [
+    9891.4,
+    -4655.0
+   ]
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "id": "hollis_hills",
+ "part": "queens_east",
+ "en": "Hollis Hills",
+ "ru": "Холлис-Хилс",
+ "v": 1,
+ "size": 2270660,
+ "sha": "e21f44c622b9ddaa8f54bcdc1c5043c6756b02e1fb855df50635156bec9bdfc8",
+ "at": [
+  17892,
+  -7480
+ ],
+ "business": [
+  {
+   "k": "car",
+   "n": "PRESTIGE AUTO",
+   "at": [
+    17972.4,
+    -7410.2
+   ],
+   "p": [
+    17967.5,
+    -7404.6
+   ]
+  },
+  {
+   "k": "bank",
+   "n": "FIRST HARBOR BANK",
+   "at": [
+    18274.1,
+    -7842.4
+   ],
+   "p": [
+    18271.8,
+    -7853.3
+   ]
+  }
+ ]
+}

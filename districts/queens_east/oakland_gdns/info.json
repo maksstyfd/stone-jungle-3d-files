@@ -1,0 +1,51 @@
+{
+ "id": "oakland_gdns",
+ "part": "queens_east",
+ "en": "Oakland Gardens",
+ "ru": "Окленд-Гарденс",
+ "v": 1,
+ "size": 5944085,
+ "sha": "5a4375dccc5025da25b3a00260b1a2af1e60642b59ec23992ec4faf3ec11e232",
+ "at": [
+  16788,
+  -8422
+ ],
+ "business": [
+  {
+   "k": "hair",
+   "n": "GOLDEN SCISSORS",
+   "at": [
+    16827.6,
+    -8783.7
+   ],
+   "p": [
+    16831.4,
+    -8787.8
+   ]
+  },
+  {
+   "k": "bank",
+   "n": "LIBERTY SAVINGS",
+   "at": [
+    16802.8,
+    -8452.8
+   ],
+   "p": [
+    16794.9,
+    -8457.6
+   ]
+  },
+  {
+   "k": "ink",
+   "n": "BLACK ROSE TATTOO",
+   "at": [
+    16725.4,
+    -8555.7
+   ],
+   "p": [
+    16729.3,
+    -8558.6
+   ]
+  }
+ ]
+}

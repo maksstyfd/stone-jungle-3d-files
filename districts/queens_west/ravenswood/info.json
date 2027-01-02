@@ -1,0 +1,27 @@
+{
+ "id": "ravenswood",
+ "part": "queens_west",
+ "en": "Ravenswood",
+ "ru": "Рейвенсвуд",
+ "v": 1,
+ "size": 2690313,
+ "sha": "aba97ef7c9933e3744c740d48318b3fbdccaf41398ad83bf086ca9ff60893b05",
+ "at": [
+  3210,
+  -2879
+ ],
+ "business": [
+  {
+   "k": "shoes",
+   "n": "SNEAKER VAULT",
+   "at": [
+    3108.2,
+    -2909.2
+   ],
+   "p": [
+    3105.4,
+    -2911.3
+   ]
+  }
+ ]
+}
