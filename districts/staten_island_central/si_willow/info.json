@@ -1,0 +1,27 @@
+{
+ "id": "si_willow",
+ "part": "staten_island_central",
+ "en": "Willowbrook",
+ "ru": "Уиллоубрук",
+ "v": 1,
+ "size": 2931313,
+ "sha": "ac9c61506d5719ae700f5335105639a8f2b8a8ad1dd6aa25f06a41052f372095",
+ "at": [
+  -3164,
+  21497
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    -3456.8,
+    21648.2
+   ],
+   "p": [
+    -3446.0,
+    21642.3
+   ]
+  }
+ ]
+}

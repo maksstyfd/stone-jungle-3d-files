@@ -1,0 +1,39 @@
+{
+ "id": "si_concord",
+ "part": "staten_island_central",
+ "en": "Concord",
+ "ru": "Конкорд",
+ "v": 1,
+ "size": 1112743,
+ "sha": "e4f5dd9ce0ddc91a816869037173c38ca96b092bfb483c7b7edbe28abbad1695",
+ "at": [
+  531,
+  18891
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    529.2,
+    18850.6
+   ],
+   "p": [
+    529.1,
+    18847.1
+   ]
+  },
+  {
+   "k": "arms",
+   "n": "FORT AMMO",
+   "at": [
+    394.4,
+    19099.2
+   ],
+   "p": [
+    395.6,
+    19093.0
+   ]
+  }
+ ]
+}

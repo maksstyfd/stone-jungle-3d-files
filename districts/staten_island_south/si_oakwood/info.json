@@ -1,0 +1,39 @@
+{
+ "id": "si_oakwood",
+ "part": "staten_island_south",
+ "en": "Oakwood",
+ "ru": "Оквуд",
+ "v": 1,
+ "size": 1911478,
+ "sha": "3d10b7858dc8170ddad7947c35fac1f9dbc0487a46beee053a8d54c7afd4e897",
+ "at": [
+  406,
+  24531
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    715.3,
+    24335.7
+   ],
+   "p": [
+    727.2,
+    24337.4
+   ]
+  },
+  {
+   "k": "hair",
+   "n": "TONY'S BARBER",
+   "at": [
+    735.9,
+    24207.1
+   ],
+   "p": [
+    745.5,
+    24208.5
+   ]
+  }
+ ]
+}

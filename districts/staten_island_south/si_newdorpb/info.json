@@ -1,0 +1,27 @@
+{
+ "id": "si_newdorpb",
+ "part": "staten_island_south",
+ "en": "New Dorp Beach",
+ "ru": "Нью-Дорп-Бич",
+ "v": 1,
+ "size": 1518962,
+ "sha": "4be0cfa42d76e0f61b051bca2acb570d69d88ce52f5346e59e678c8bd167faf7",
+ "at": [
+  1530,
+  23903
+ ],
+ "business": [
+  {
+   "k": "tune",
+   "n": "NITRO GARAGE",
+   "at": [
+    1182.0,
+    23812.9
+   ],
+   "p": [
+    1188.8,
+    23813.2
+   ]
+  }
+ ]
+}

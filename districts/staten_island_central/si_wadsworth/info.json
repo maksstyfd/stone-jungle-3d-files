@@ -1,0 +1,51 @@
+{
+ "id": "si_wadsworth",
+ "part": "staten_island_central",
+ "en": "Fort Wadsworth",
+ "ru": "Форт-Уодсворт",
+ "v": 1,
+ "size": 848858,
+ "sha": "c9cfe1a5a1a3b97cea5dd8145c7149cea8469cb09cd452753f7b7c1c3bd85eff",
+ "at": [
+  2180,
+  17954
+ ],
+ "business": [
+  {
+   "k": "bank",
+   "n": "FIRST HARBOR BANK",
+   "at": [
+    2111.3,
+    18001.6
+   ],
+   "p": [
+    2107.9,
+    17999.8
+   ]
+  },
+  {
+   "k": "ink",
+   "n": "INK DRAGON TATTOO",
+   "at": [
+    1957.3,
+    18079.7
+   ],
+   "p": [
+    1953.7,
+    18086.3
+   ]
+  },
+  {
+   "k": "street",
+   "n": "BLOCK WEAR",
+   "at": [
+    2245.1,
+    18033.3
+   ],
+   "p": [
+    2252.0,
+    18037.3
+   ]
+  }
+ ]
+}

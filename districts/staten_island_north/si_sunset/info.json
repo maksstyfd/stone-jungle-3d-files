@@ -1,0 +1,27 @@
+{
+ "id": "si_sunset",
+ "part": "staten_island_north",
+ "en": "Sunset Hill",
+ "ru": "Сансет-Хилл",
+ "v": 1,
+ "size": 2614262,
+ "sha": "e2d8f2daa37d8c5c1e344a2519635f0b7fac42fc5441e48318b8c5130d6d62c5",
+ "at": [
+  -1981,
+  17699
+ ],
+ "business": [
+  {
+   "k": "bank",
+   "n": "FIRST HARBOR BANK",
+   "at": [
+    -2006.5,
+    17653.4
+   ],
+   "p": [
+    -2001.0,
+    17660.7
+   ]
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "si_springville",
+ "part": "staten_island_central",
+ "en": "New Springville",
+ "ru": "Нью-Спрингвилл",
+ "v": 1,
+ "size": 660340,
+ "sha": "9cfcde4a788debc1ccdebf3e2754a34ae31dd4232cb3d7ffb19554cd5d73c687",
+ "at": [
+  -3798,
+  22356
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    -4454.2,
+    22819.6
+   ],
+   "p": [
+    -4461.5,
+    22825.1
+   ]
+  }
+ ]
+}

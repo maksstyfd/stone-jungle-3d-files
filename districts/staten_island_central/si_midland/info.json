@@ -1,0 +1,27 @@
+{
+ "id": "si_midland",
+ "part": "staten_island_central",
+ "en": "Midland Beach",
+ "ru": "Мидленд-Бич",
+ "v": 1,
+ "size": 1442539,
+ "sha": "0a82ceb445ba5bbe7f29e6ed13d194a16a83b6b6b192bab6760f97467b84c9ef",
+ "at": [
+  1898,
+  22349
+ ],
+ "business": [
+  {
+   "k": "tune",
+   "n": "GEAR HEAD TUNING",
+   "at": [
+    1992.6,
+    22600.7
+   ],
+   "p": [
+    1984.8,
+    22599.9
+   ]
+  }
+ ]
+}

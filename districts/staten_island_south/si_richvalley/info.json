@@ -1,0 +1,39 @@
+{
+ "id": "si_richvalley",
+ "part": "staten_island_south",
+ "en": "Richmond Valley",
+ "ru": "Ричмонд-Валли",
+ "v": 1,
+ "size": 1130950,
+ "sha": "631f27c0a47b4d06e786fb68fa16b994b2326ec2427798341bbee5d2417aeedd",
+ "at": [
+  -5650,
+  33081
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    -5337.7,
+    32888.5
+   ],
+   "p": [
+    -5345.7,
+    32892.9
+   ]
+  },
+  {
+   "k": "ink",
+   "n": "BLACK ROSE TATTOO",
+   "at": [
+    -6235.8,
+    33076.5
+   ],
+   "p": [
+    -6242.0,
+    33080.1
+   ]
+  }
+ ]
+}

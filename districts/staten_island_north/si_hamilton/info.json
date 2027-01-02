@@ -1,0 +1,39 @@
+{
+ "id": "si_hamilton",
+ "part": "staten_island_north",
+ "en": "Hamilton Park",
+ "ru": "Гамильтон-Парк",
+ "v": 1,
+ "size": 724691,
+ "sha": "fa8c7c4dece9b45d76678bac4324964b1d6ed34f6ed9bc7428d61495d826cf5f",
+ "at": [
+  -1309,
+  15193
+ ],
+ "business": [
+  {
+   "k": "tune",
+   "n": "GEAR HEAD TUNING",
+   "at": [
+    -1355.3,
+    15208.1
+   ],
+   "p": [
+    -1362.1,
+    15217.8
+   ]
+  },
+  {
+   "k": "hair",
+   "n": "CURL & CO",
+   "at": [
+    -1557.4,
+    14877.4
+   ],
+   "p": [
+    -1570.8,
+    14871.5
+   ]
+  }
+ ]
+}

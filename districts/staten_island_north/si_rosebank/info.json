@@ -1,0 +1,39 @@
+{
+ "id": "si_rosebank",
+ "part": "staten_island_north",
+ "en": "Rosebank",
+ "ru": "Роузбанк",
+ "v": 1,
+ "size": 1330333,
+ "sha": "94c850b65c5ea0804b360212ab0ced9f4dfd7902705c9589baa0a14b02da1ab2",
+ "at": [
+  1556,
+  17297
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    1810.4,
+    17306.6
+   ],
+   "p": [
+    1807.4,
+    17311.5
+   ]
+  },
+  {
+   "k": "hair",
+   "n": "CURL & CO",
+   "at": [
+    1519.0,
+    17122.9
+   ],
+   "p": [
+    1515.5,
+    17128.5
+   ]
+  }
+ ]
+}

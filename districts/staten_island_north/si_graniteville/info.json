@@ -1,0 +1,51 @@
+{
+ "id": "si_graniteville",
+ "part": "staten_island_north",
+ "en": "Graniteville",
+ "ru": "Грейнитвилл",
+ "v": 1,
+ "size": 4159728,
+ "sha": "98f930ac0cd8436f3a8fe016e0c668b8c34e03d311ba87182528c2f9fa62cc35",
+ "at": [
+  -5167,
+  20194
+ ],
+ "business": [
+  {
+   "k": "hair",
+   "n": "TONY'S BARBER",
+   "at": [
+    -4937.6,
+    20180.3
+   ],
+   "p": [
+    -4946.3,
+    20176.8
+   ]
+  },
+  {
+   "k": "bank",
+   "n": "LIBERTY SAVINGS",
+   "at": [
+    -5043.1,
+    20368.8
+   ],
+   "p": [
+    -5034.3,
+    20370.7
+   ]
+  },
+  {
+   "k": "shoes",
+   "n": "SNEAKER VAULT",
+   "at": [
+    -4881.8,
+    20020.6
+   ],
+   "p": [
+    -4892.2,
+    20018.7
+   ]
+  }
+ ]
+}

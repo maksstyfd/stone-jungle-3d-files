@@ -1,0 +1,39 @@
+{
+ "id": "si_grymes",
+ "part": "staten_island_north",
+ "en": "Grymes Hill",
+ "ru": "Граймс-Хилл",
+ "v": 1,
+ "size": 1141009,
+ "sha": "d9e3d7b9074ec72a5d88fd6e278f6af95d6b290f4aa71e642f955e60f1a1ec22",
+ "at": [
+  -416,
+  17788
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    -846.6,
+    17569.0
+   ],
+   "p": [
+    -854.9,
+    17566.9
+   ]
+  },
+  {
+   "k": "hair",
+   "n": "CURL & CO",
+   "at": [
+    54.4,
+    17629.0
+   ],
+   "p": [
+    53.0,
+    17625.7
+   ]
+  }
+ ]
+}

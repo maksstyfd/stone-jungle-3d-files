@@ -1,0 +1,51 @@
+{
+ "id": "si_tottenville",
+ "part": "staten_island_south",
+ "en": "Tottenville",
+ "ru": "Тоттенвилл",
+ "v": 1,
+ "size": 3790577,
+ "sha": "c7dd67ea0972cc76813264866f47c13ca6e78cad7c77f43253b30b8c44ae21cc",
+ "at": [
+  -5364,
+  34540
+ ],
+ "business": [
+  {
+   "k": "tune",
+   "n": "GEAR HEAD TUNING",
+   "at": [
+    -5494.9,
+    34508.3
+   ],
+   "p": [
+    -5501.5,
+    34514.6
+   ]
+  },
+  {
+   "k": "car",
+   "n": "PRESTIGE AUTO",
+   "at": [
+    -5777.3,
+    34673.7
+   ],
+   "p": [
+    -5783.4,
+    34669.0
+   ]
+  },
+  {
+   "k": "bank",
+   "n": "FIRST HARBOR BANK",
+   "at": [
+    -5669.3,
+    34429.1
+   ],
+   "p": [
+    -5666.2,
+    34430.8
+   ]
+  }
+ ]
+}

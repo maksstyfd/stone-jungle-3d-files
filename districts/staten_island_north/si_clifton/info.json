@@ -1,0 +1,63 @@
+{
+ "id": "si_clifton",
+ "part": "staten_island_north",
+ "en": "Clifton",
+ "ru": "Клифтон",
+ "v": 1,
+ "size": 970112,
+ "sha": "854a6fe6cbf78f490d0b22dece089bfa503feccd94fb979d0a9d1a7f74c8e473",
+ "at": [
+  771,
+  17026
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    928.4,
+    16803.3
+   ],
+   "p": [
+    930.2,
+    16800.2
+   ]
+  },
+  {
+   "k": "car",
+   "n": "PRESTIGE AUTO",
+   "at": [
+    644.5,
+    17218.6
+   ],
+   "p": [
+    641.0,
+    17225.6
+   ]
+  },
+  {
+   "k": "bank",
+   "n": "LIBERTY SAVINGS",
+   "at": [
+    972.2,
+    17369.2
+   ],
+   "p": [
+    975.0,
+    17365.4
+   ]
+  },
+  {
+   "k": "arms",
+   "n": "FORT AMMO",
+   "at": [
+    585.6,
+    17106.5
+   ],
+   "p": [
+    583.6,
+    17110.3
+   ]
+  }
+ ]
+}

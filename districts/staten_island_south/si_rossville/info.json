@@ -1,0 +1,51 @@
+{
+ "id": "si_rossville",
+ "part": "staten_island_south",
+ "en": "Rossville",
+ "ru": "Россвилл",
+ "v": 1,
+ "size": 3116628,
+ "sha": "958e43292625eea8dd990fe727bba63782c0829dd7da41cba36fe221b2520a33",
+ "at": [
+  -5991,
+  29951
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    -6210.9,
+    29974.4
+   ],
+   "p": [
+    -6201.3,
+    29974.7
+   ]
+  },
+  {
+   "k": "tune",
+   "n": "GEAR HEAD TUNING",
+   "at": [
+    -6180.5,
+    29472.9
+   ],
+   "p": [
+    -6189.5,
+    29468.9
+   ]
+  },
+  {
+   "k": "hair",
+   "n": "GOLDEN SCISSORS",
+   "at": [
+    -5962.1,
+    29380.8
+   ],
+   "p": [
+    -5971.5,
+    29371.9
+   ]
+  }
+ ]
+}

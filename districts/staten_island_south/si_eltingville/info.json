@@ -1,0 +1,51 @@
+{
+ "id": "si_eltingville",
+ "part": "staten_island_south",
+ "en": "Eltingville",
+ "ru": "Элтингвилл",
+ "v": 1,
+ "size": 2073281,
+ "sha": "367e8f7b9823dfa24cf01233984058489e6944e9a54c0bef9e713f5b69bd2ed6",
+ "at": [
+  -1986,
+  27611
+ ],
+ "business": [
+  {
+   "k": "hair",
+   "n": "GOLDEN SCISSORS",
+   "at": [
+    -2161.6,
+    27860.9
+   ],
+   "p": [
+    -2154.5,
+    27852.7
+   ]
+  },
+  {
+   "k": "bank",
+   "n": "FIRST HARBOR BANK",
+   "at": [
+    -1564.8,
+    27958.4
+   ],
+   "p": [
+    -1569.7,
+    27956.0
+   ]
+  },
+  {
+   "k": "arms",
+   "n": "BIG IRON ARMS",
+   "at": [
+    -1490.2,
+    27738.1
+   ],
+   "p": [
+    -1484.4,
+    27740.8
+   ]
+  }
+ ]
+}

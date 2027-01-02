@@ -1,0 +1,14 @@
+{
+ "id": "si_loretto",
+ "part": "staten_island_south",
+ "en": "Mount Loretto",
+ "ru": "Маунт-Лоретто",
+ "v": 1,
+ "size": 178733,
+ "sha": "e0f65fe470d9da8ba9b1d096553612267c49b5014d04bd7e888beb9a993b73cf",
+ "at": [
+  -3715,
+  33950
+ ],
+ "business": []
+}

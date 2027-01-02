@@ -1,0 +1,39 @@
+{
+ "id": "si_todt",
+ "part": "staten_island_central",
+ "en": "Todt Hill",
+ "ru": "Тодт-Хилл",
+ "v": 1,
+ "size": 2224949,
+ "sha": "c06bef4ef4f26fbf853864a68a48ba6d4ca299c785ec9c38ed9fdae1b24ffb0e",
+ "at": [
+  -264,
+  20933
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    -218.0,
+    20841.0
+   ],
+   "p": [
+    -211.4,
+    20832.6
+   ]
+  },
+  {
+   "k": "ink",
+   "n": "BLACK ROSE TATTOO",
+   "at": [
+    -341.5,
+    20902.3
+   ],
+   "p": [
+    -332.4,
+    20890.5
+   ]
+  }
+ ]
+}

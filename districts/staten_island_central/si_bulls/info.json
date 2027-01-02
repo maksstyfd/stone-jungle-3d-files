@@ -1,0 +1,39 @@
+{
+ "id": "si_bulls",
+ "part": "staten_island_central",
+ "en": "Bulls Head",
+ "ru": "Буллс-Хед",
+ "v": 1,
+ "size": 2551337,
+ "sha": "0645de673a9673f9df79d8d22d413c9285e29fadca6fc06e2a1af78faf93e654",
+ "at": [
+  -5275,
+  21738
+ ],
+ "business": [
+  {
+   "k": "arms",
+   "n": "FORT AMMO",
+   "at": [
+    -4977.9,
+    21745.4
+   ],
+   "p": [
+    -4987.5,
+    21741.1
+   ]
+  },
+  {
+   "k": "ink",
+   "n": "INK DRAGON TATTOO",
+   "at": [
+    -5311.2,
+    21729.5
+   ],
+   "p": [
+    -5320.9,
+    21732.3
+   ]
+  }
+ ]
+}

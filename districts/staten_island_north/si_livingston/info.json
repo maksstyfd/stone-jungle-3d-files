@@ -1,0 +1,27 @@
+{
+ "id": "si_livingston",
+ "part": "staten_island_north",
+ "en": "Livingston",
+ "ru": "Ливингстон",
+ "v": 1,
+ "size": 1284674,
+ "sha": "d017044db9449995d9fe1d5bd09d9c669f7344f36b46625620e61a7f1b4cc125",
+ "at": [
+  -2637,
+  16266
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    -3118.2,
+    16113.4
+   ],
+   "p": [
+    -3120.7,
+    16111.0
+   ]
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "si_shore",
+ "part": "staten_island_north",
+ "en": "Shore Acres",
+ "ru": "Шор-Эйкерс",
+ "v": 1,
+ "size": 206935,
+ "sha": "4ce739461f7b3f7cb1c36dd46789fb8e23bf46e21ff0cae0ca4e0bce1334428c",
+ "at": [
+  2040,
+  17250
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    2014.4,
+    17232.7
+   ],
+   "p": [
+    2012.8,
+    17235.8
+   ]
+  },
+  {
+   "k": "tune",
+   "n": "NITRO GARAGE",
+   "at": [
+    2260.5,
+    17390.6
+   ],
+   "p": [
+    2272.7,
+    17397.7
+   ]
+  },
+  {
+   "k": "arms",
+   "n": "FORT AMMO",
+   "at": [
+    2212.0,
+    17539.4
+   ],
+   "p": [
+    2204.2,
+    17534.8
+   ]
+  }
+ ]
+}

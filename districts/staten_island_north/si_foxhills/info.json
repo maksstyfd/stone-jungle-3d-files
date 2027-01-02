@@ -1,0 +1,63 @@
+{
+ "id": "si_foxhills",
+ "part": "staten_island_north",
+ "en": "Fox Hills",
+ "ru": "Фокс-Хилс",
+ "v": 1,
+ "size": 1382686,
+ "sha": "a777563864958d08b43ecc24090a42fa2fe6d19d650975dcc6ebfe4dea8053c3",
+ "at": [
+  716,
+  17860
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    425.7,
+    18172.5
+   ],
+   "p": [
+    434.1,
+    18168.8
+   ]
+  },
+  {
+   "k": "hair",
+   "n": "TONY'S BARBER",
+   "at": [
+    540.6,
+    17821.5
+   ],
+   "p": [
+    550.1,
+    17820.4
+   ]
+  },
+  {
+   "k": "bank",
+   "n": "LIBERTY SAVINGS",
+   "at": [
+    257.4,
+    17783.9
+   ],
+   "p": [
+    250.2,
+    17788.3
+   ]
+  },
+  {
+   "k": "ink",
+   "n": "INK DRAGON TATTOO",
+   "at": [
+    779.2,
+    17697.8
+   ],
+   "p": [
+    780.8,
+    17693.6
+   ]
+  }
+ ]
+}

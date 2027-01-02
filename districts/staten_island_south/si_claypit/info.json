@@ -1,0 +1,14 @@
+{
+ "id": "si_claypit",
+ "part": "staten_island_south",
+ "en": "Clay Pit Ponds",
+ "ru": "Парк Клей-Пит-Пондс",
+ "v": 1,
+ "size": 269468,
+ "sha": "248fc15c22970fb1300c3a71a3fd247009f63c6204ea9cbb6ed87dfcff8856cf",
+ "at": [
+  -6497,
+  31014
+ ],
+ "business": []
+}

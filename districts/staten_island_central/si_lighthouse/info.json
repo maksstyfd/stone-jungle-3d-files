@@ -1,0 +1,51 @@
+{
+ "id": "si_lighthouse",
+ "part": "staten_island_central",
+ "en": "Lighthouse Hill",
+ "ru": "Лайтхаус-Хилл",
+ "v": 1,
+ "size": 629986,
+ "sha": "34c7acfa043d91a81c8aacc03dcae3d906b669b18f78d6a173d2d95473c2c4d0",
+ "at": [
+  -2032,
+  22479
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    -1520.1,
+    23318.9
+   ],
+   "p": [
+    -1513.8,
+    23313.9
+   ]
+  },
+  {
+   "k": "tune",
+   "n": "NITRO GARAGE",
+   "at": [
+    -1392.0,
+    23772.9
+   ],
+   "p": [
+    -1398.7,
+    23766.6
+   ]
+  },
+  {
+   "k": "car",
+   "n": "HUDSON MOTORS",
+   "at": [
+    -940.8,
+    22870.3
+   ],
+   "p": [
+    -951.1,
+    22877.8
+   ]
+  }
+ ]
+}

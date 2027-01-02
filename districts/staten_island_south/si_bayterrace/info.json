@@ -1,0 +1,39 @@
+{
+ "id": "si_bayterrace",
+ "part": "staten_island_south",
+ "en": "Bay Terrace",
+ "ru": "Бэй-Террас",
+ "v": 1,
+ "size": 2248231,
+ "sha": "9d7e1b45e260037819d551dd029d368ff83141f142a2457e1bd41fa466788cae",
+ "at": [
+  -253,
+  26151
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    -182.4,
+    26250.0
+   ],
+   "p": [
+    -192.8,
+    26245.9
+   ]
+  },
+  {
+   "k": "shoes",
+   "n": "SNEAKER VAULT",
+   "at": [
+    -405.3,
+    25551.2
+   ],
+   "p": [
+    -416.1,
+    25546.0
+   ]
+  }
+ ]
+}

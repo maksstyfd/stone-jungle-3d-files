@@ -1,0 +1,51 @@
+{
+ "id": "si_emerson",
+ "part": "staten_island_central",
+ "en": "Emerson Hill",
+ "ru": "Эмерсон-Хилл",
+ "v": 1,
+ "size": 1657070,
+ "sha": "96baaeb3e4a0fe10a4fcb823964ea8895ddcc13756f0c24a336336d831a820a0",
+ "at": [
+  -202,
+  18958
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    -583.0,
+    18840.0
+   ],
+   "p": [
+    -580.7,
+    18836.1
+   ]
+  },
+  {
+   "k": "hair",
+   "n": "GOLDEN SCISSORS",
+   "at": [
+    392.5,
+    19104.5
+   ],
+   "p": [
+    387.0,
+    19106.9
+   ]
+  },
+  {
+   "k": "ink",
+   "n": "INK DRAGON TATTOO",
+   "at": [
+    -190.3,
+    19468.6
+   ],
+   "p": [
+    -187.0,
+    19459.0
+   ]
+  }
+ ]
+}

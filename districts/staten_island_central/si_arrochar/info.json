@@ -1,0 +1,39 @@
+{
+ "id": "si_arrochar",
+ "part": "staten_island_central",
+ "en": "Arrochar",
+ "ru": "Аррочар",
+ "v": 1,
+ "size": 1997312,
+ "sha": "ee9112bc58cb15ba0e8d1ffe29ad9d805eab139c9430f09a3243ddf5408a9427",
+ "at": [
+  2224,
+  19148
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    2187.2,
+    19086.6
+   ],
+   "p": [
+    2191.5,
+    19084.4
+   ]
+  },
+  {
+   "k": "ink",
+   "n": "BLACK ROSE TATTOO",
+   "at": [
+    2389.7,
+    19138.1
+   ],
+   "p": [
+    2397.7,
+    19144.1
+   ]
+  }
+ ]
+}

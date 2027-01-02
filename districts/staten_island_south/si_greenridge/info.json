@@ -1,0 +1,63 @@
+{
+ "id": "si_greenridge",
+ "part": "staten_island_south",
+ "en": "Greenridge",
+ "ru": "Гринридж",
+ "v": 1,
+ "size": 3670995,
+ "sha": "2bdb56f0c096e61b2eb13b436b6036a20d09174cdf57ef2c748d6a227a72d9c5",
+ "at": [
+  -3242,
+  26816
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    -3077.1,
+    26916.5
+   ],
+   "p": [
+    -3083.7,
+    26915.5
+   ]
+  },
+  {
+   "k": "tune",
+   "n": "GEAR HEAD TUNING",
+   "at": [
+    -2844.4,
+    26789.9
+   ],
+   "p": [
+    -2841.3,
+    26793.9
+   ]
+  },
+  {
+   "k": "hair",
+   "n": "GOLDEN SCISSORS",
+   "at": [
+    -3286.4,
+    27131.2
+   ],
+   "p": [
+    -3274.3,
+    27131.2
+   ]
+  },
+  {
+   "k": "bank",
+   "n": "LIBERTY SAVINGS",
+   "at": [
+    -2703.6,
+    26655.6
+   ],
+   "p": [
+    -2699.8,
+    26652.6
+   ]
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "id": "si_newbrighton",
+ "part": "staten_island_north",
+ "en": "New Brighton",
+ "ru": "Нью-Брайтон",
+ "v": 1,
+ "size": 1154995,
+ "sha": "86ab84a0e26dc973de9ba4b56b54a8177ab029f469ff340d9847de94b1de2dfc",
+ "at": [
+  -1787,
+  15832
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    -1976.5,
+    15423.9
+   ],
+   "p": [
+    -1973.7,
+    15426.6
+   ]
+  },
+  {
+   "k": "tune",
+   "n": "NITRO GARAGE",
+   "at": [
+    -1800.5,
+    15867.2
+   ],
+   "p": [
+    -1795.7,
+    15862.8
+   ]
+  }
+ ]
+}

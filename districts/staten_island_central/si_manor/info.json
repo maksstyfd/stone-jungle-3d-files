@@ -1,0 +1,39 @@
+{
+ "id": "si_manor",
+ "part": "staten_island_central",
+ "en": "Manor Heights",
+ "ru": "Мейнор-Хайтс",
+ "v": 1,
+ "size": 2016321,
+ "sha": "fde2537b22fda3da927b380fdc62db1bed94ee1b30020118d03a74b4812d5805",
+ "at": [
+  -1689,
+  21337
+ ],
+ "business": [
+  {
+   "k": "car",
+   "n": "PRESTIGE AUTO",
+   "at": [
+    -1608.3,
+    21350.8
+   ],
+   "p": [
+    -1601.5,
+    21350.4
+   ]
+  },
+  {
+   "k": "hair",
+   "n": "TONY'S BARBER",
+   "at": [
+    -2312.7,
+    21419.0
+   ],
+   "p": [
+    -2316.1,
+    21410.3
+   ]
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "id": "si_oceanbreeze",
+ "part": "staten_island_central",
+ "en": "Ocean Breeze",
+ "ru": "Оушен-Бриз",
+ "v": 1,
+ "size": 694181,
+ "sha": "b490b09cf120f5a2f88f63ad96b27ee28a1a036479beb1809923aac94d355c8f",
+ "at": [
+  2333,
+  21305
+ ],
+ "business": [
+  {
+   "k": "car",
+   "n": "PRESTIGE AUTO",
+   "at": [
+    2550.4,
+    21753.1
+   ],
+   "p": [
+    2557.0,
+    21756.1
+   ]
+  },
+  {
+   "k": "hair",
+   "n": "GOLDEN SCISSORS",
+   "at": [
+    1878.9,
+    21186.9
+   ],
+   "p": [
+    1884.9,
+    21187.4
+   ]
+  }
+ ]
+}

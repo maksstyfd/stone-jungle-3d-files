@@ -1,0 +1,39 @@
+{
+ "id": "si_westerleigh",
+ "part": "staten_island_north",
+ "en": "Westerleigh",
+ "ru": "Уэстерли",
+ "v": 1,
+ "size": 3481806,
+ "sha": "fcb7796e476f1226d7218ba5f07a4e56c14ddc541a0eafa10b96e78c6a2c2b1d",
+ "at": [
+  -3577,
+  19495
+ ],
+ "business": [
+  {
+   "k": "hair",
+   "n": "CURL & CO",
+   "at": [
+    -3402.3,
+    19690.8
+   ],
+   "p": [
+    -3406.9,
+    19692.2
+   ]
+  },
+  {
+   "k": "street",
+   "n": "THREADS",
+   "at": [
+    -3365.1,
+    19352.3
+   ],
+   "p": [
+    -3368.8,
+    19347.2
+   ]
+  }
+ ]
+}

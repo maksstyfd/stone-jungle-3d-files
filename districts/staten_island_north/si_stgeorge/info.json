@@ -1,0 +1,39 @@
+{
+ "id": "si_stgeorge",
+ "part": "staten_island_north",
+ "en": "St. George",
+ "ru": "Сент-Джордж",
+ "v": 1,
+ "size": 966102,
+ "sha": "b7cd532c015a916663ccaad405d62fea57ee3b73d9c69b6d07d86cbaa1e6995b",
+ "at": [
+  -607,
+  14987
+ ],
+ "business": [
+  {
+   "k": "bank",
+   "n": "FIRST HARBOR BANK",
+   "at": [
+    -607.9,
+    14830.1
+   ],
+   "p": [
+    -602.6,
+    14821.2
+   ]
+  },
+  {
+   "k": "arms",
+   "n": "BIG IRON ARMS",
+   "at": [
+    -376.0,
+    15112.6
+   ],
+   "p": [
+    -368.1,
+    15106.2
+   ]
+  }
+ ]
+}

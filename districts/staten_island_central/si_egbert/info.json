@@ -1,0 +1,51 @@
+{
+ "id": "si_egbert",
+ "part": "staten_island_central",
+ "en": "Egbertville",
+ "ru": "Эгбертвилл",
+ "v": 1,
+ "size": 1277142,
+ "sha": "6d9d04d3c81b05e5526e52a8ca17407d337e0d03f450fd2babf7fb7ecb9b974e",
+ "at": [
+  -514,
+  23047
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    -225.2,
+    23299.6
+   ],
+   "p": [
+    -227.4,
+    23303.2
+   ]
+  },
+  {
+   "k": "hair",
+   "n": "GOLDEN SCISSORS",
+   "at": [
+    -150.5,
+    23527.7
+   ],
+   "p": [
+    -148.0,
+    23525.2
+   ]
+  },
+  {
+   "k": "arms",
+   "n": "FORT AMMO",
+   "at": [
+    -446.2,
+    23365.0
+   ],
+   "p": [
+    -443.2,
+    23371.3
+   ]
+  }
+ ]
+}

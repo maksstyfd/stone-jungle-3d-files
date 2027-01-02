@@ -1,0 +1,63 @@
+{
+ "id": "si_grasmere",
+ "part": "staten_island_central",
+ "en": "Grasmere",
+ "ru": "Грасмир",
+ "v": 1,
+ "size": 1163804,
+ "sha": "9cc98cdf2cb82704519af81ce6fbd2fc1c4be077ad7e670510c0e58bf1ce4efc",
+ "at": [
+  1258,
+  18806
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    1519.1,
+    18569.9
+   ],
+   "p": [
+    1505.1,
+    18572.2
+   ]
+  },
+  {
+   "k": "tune",
+   "n": "GEAR HEAD TUNING",
+   "at": [
+    1482.1,
+    18909.0
+   ],
+   "p": [
+    1487.5,
+    18903.0
+   ]
+  },
+  {
+   "k": "bank",
+   "n": "LIBERTY SAVINGS",
+   "at": [
+    1410.0,
+    19440.2
+   ],
+   "p": [
+    1412.0,
+    19437.5
+   ]
+  },
+  {
+   "k": "street",
+   "n": "BLOCK WEAR",
+   "at": [
+    1466.8,
+    18351.4
+   ],
+   "p": [
+    1467.3,
+    18346.9
+   ]
+  }
+ ]
+}

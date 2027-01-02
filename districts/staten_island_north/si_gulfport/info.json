@@ -1,0 +1,14 @@
+{
+ "id": "si_gulfport",
+ "part": "staten_island_north",
+ "en": "Gulfport",
+ "ru": "Галфпорт",
+ "v": 1,
+ "size": 272141,
+ "sha": "e9c90cb668245e1fb58a41c7ab5af7d26ba886d76d92474efb1216eaa40fefd4",
+ "at": [
+  -8495,
+  21273
+ ],
+ "business": []
+}

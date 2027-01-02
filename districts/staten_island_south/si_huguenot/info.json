@@ -1,0 +1,27 @@
+{
+ "id": "si_huguenot",
+ "part": "staten_island_south",
+ "en": "Huguenot",
+ "ru": "Гугенот",
+ "v": 1,
+ "size": 1699338,
+ "sha": "79ccb83d6dc402a290612f4c5600515080e85f7f52ce096de35f7765aedf0ea9",
+ "at": [
+  -3580,
+  29718
+ ],
+ "business": [
+  {
+   "k": "arms",
+   "n": "FORT AMMO",
+   "at": [
+    -3517.4,
+    29955.7
+   ],
+   "p": [
+    -3524.5,
+    29949.6
+   ]
+  }
+ ]
+}

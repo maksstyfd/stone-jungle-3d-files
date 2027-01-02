@@ -1,0 +1,75 @@
+{
+ "id": "si_newdorp",
+ "part": "staten_island_central",
+ "en": "New Dorp",
+ "ru": "Нью-Дорп",
+ "v": 1,
+ "size": 1899480,
+ "sha": "ef1d2cc295449acee4efb59e02f9ba651f0a4df3451d0641adb6cca4bae0d067",
+ "at": [
+  602,
+  23101
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    877.1,
+    23232.3
+   ],
+   "p": [
+    876.7,
+    23236.1
+   ]
+  },
+  {
+   "k": "hair",
+   "n": "TONY'S BARBER",
+   "at": [
+    941.4,
+    23085.0
+   ],
+   "p": [
+    934.2,
+    23083.8
+   ]
+  },
+  {
+   "k": "bank",
+   "n": "FIRST HARBOR BANK",
+   "at": [
+    864.6,
+    23384.7
+   ],
+   "p": [
+    869.4,
+    23385.2
+   ]
+  },
+  {
+   "k": "arms",
+   "n": "BIG IRON ARMS",
+   "at": [
+    434.8,
+    23297.1
+   ],
+   "p": [
+    441.1,
+    23297.9
+   ]
+  },
+  {
+   "k": "ink",
+   "n": "BLACK ROSE TATTOO",
+   "at": [
+    922.1,
+    22847.5
+   ],
+   "p": [
+    921.7,
+    22851.6
+   ]
+  }
+ ]
+}

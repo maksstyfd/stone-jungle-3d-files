@@ -1,0 +1,39 @@
+{
+ "id": "si_grant",
+ "part": "staten_island_central",
+ "en": "Grant City",
+ "ru": "Грант-Сити",
+ "v": 1,
+ "size": 2107430,
+ "sha": "59b26bb060fa2cb1edb2f9eebb32bc5e6ce7b3424f52886cc2ae260bae42681b",
+ "at": [
+  671,
+  21871
+ ],
+ "business": [
+  {
+   "k": "ink",
+   "n": "INK DRAGON TATTOO",
+   "at": [
+    769.0,
+    21599.1
+   ],
+   "p": [
+    781.7,
+    21601.7
+   ]
+  },
+  {
+   "k": "shoes",
+   "n": "SNEAKER VAULT",
+   "at": [
+    362.7,
+    21692.3
+   ],
+   "p": [
+    371.1,
+    21694.4
+   ]
+  }
+ ]
+}

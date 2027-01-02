@@ -1,0 +1,51 @@
+{
+ "id": "si_arlington",
+ "part": "staten_island_north",
+ "en": "Arlington",
+ "ru": "Арлингтон",
+ "v": 1,
+ "size": 1279946,
+ "sha": "c5ebfcf752728b956256e9da5e231632facec4c08170f5658437d73c9ed71cca",
+ "at": [
+  -6667,
+  19812
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    -6348.1,
+    20091.4
+   ],
+   "p": [
+    -6345.7,
+    20100.9
+   ]
+  },
+  {
+   "k": "hair",
+   "n": "TONY'S BARBER",
+   "at": [
+    -6797.1,
+    19491.5
+   ],
+   "p": [
+    -6802.7,
+    19494.5
+   ]
+  },
+  {
+   "k": "bank",
+   "n": "LIBERTY SAVINGS",
+   "at": [
+    -6499.2,
+    19888.9
+   ],
+   "p": [
+    -6493.1,
+    19885.6
+   ]
+  }
+ ]
+}

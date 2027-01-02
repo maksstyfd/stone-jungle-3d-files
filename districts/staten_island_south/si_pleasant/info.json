@@ -1,0 +1,27 @@
+{
+ "id": "si_pleasant",
+ "part": "staten_island_south",
+ "en": "Pleasant Plains",
+ "ru": "Плезант-Плейнс",
+ "v": 1,
+ "size": 2050513,
+ "sha": "f2f0c8acbbf223398573260cc1952f68f8353a82f476ce2e0aa2f78e134d7e3b",
+ "at": [
+  -4428,
+  32419
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    -4467.9,
+    32415.3
+   ],
+   "p": [
+    -4463.1,
+    32414.0
+   ]
+  }
+ ]
+}

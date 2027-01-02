@@ -1,0 +1,51 @@
+{
+ "id": "si_woodrow",
+ "part": "staten_island_south",
+ "en": "Woodrow",
+ "ru": "Вудроу",
+ "v": 1,
+ "size": 2629405,
+ "sha": "bf756b8fb6c30d10ea7035719daacad79b354aabf21ad899994a24ac2213cbd7",
+ "at": [
+  -4274,
+  30033
+ ],
+ "business": [
+  {
+   "k": "food",
+   "n": "CORNER MARKET",
+   "at": [
+    -4390.0,
+    30355.7
+   ],
+   "p": [
+    -4399.4,
+    30347.5
+   ]
+  },
+  {
+   "k": "car",
+   "n": "PRESTIGE AUTO",
+   "at": [
+    -3918.4,
+    30290.2
+   ],
+   "p": [
+    -3924.0,
+    30285.4
+   ]
+  },
+  {
+   "k": "hair",
+   "n": "GOLDEN SCISSORS",
+   "at": [
+    -3631.8,
+    30265.0
+   ],
+   "p": [
+    -3635.2,
+    30268.8
+   ]
+  }
+ ]
+}
