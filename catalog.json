@@ -1,33 +1,54 @@
 {
- "format": 3,
+ "format": 4,
  "items": [
   {
    "id": "streets",
    "path": "world/streets.bin",
-   "v": 12,
-   "size": 1346397,
-   "sha": "aea1a32b0b9a9b927fe0b2ca9dce2b7e8b4791bf20f5c4957be62ec59e830891"
+   "v": 13,
+   "size": 7853503,
+   "sha": "e9bc54417f65445356ec1465af211ba08e12fc721717c48e04f0603dc9db145c"
   },
   {
    "id": "far",
    "path": "world/far.bin",
-   "v": 12,
-   "size": 261068,
-   "sha": "55198744ac0ecb0d59e7988f0d01b1d44239e833275606df1760b4d246f5fe56"
+   "v": 13,
+   "size": 298828,
+   "sha": "e61b83af2085aebb744183737cc283385a096f73da462cefbfb56d5fe6497578"
+  },
+  {
+   "id": "cells",
+   "path": "world/cells.bin",
+   "v": 13,
+   "size": 50421,
+   "sha": "99fa75512479d208fdf2b3bbefeddcf1c267aae51417438c3e6059b651f0c540"
+  },
+  {
+   "id": "decks",
+   "path": "world/decks.bin",
+   "v": 13,
+   "size": 11859508,
+   "sha": "53b4c694892233344f00f20dc3d22af2bf767f8356870fe8f0cee4c5e174dbe9"
+  },
+  {
+   "id": "map",
+   "path": "world/map.bin",
+   "v": 13,
+   "size": 612602,
+   "sha": "571666f9daf4438b34e7185034afe568c1619edce04d4d307a678c414d8a9d28"
   },
   {
    "id": "info",
    "path": "world/info.json",
-   "v": 12,
-   "size": 39150,
-   "sha": "421a308706d5031d47d2888b8362c7e4f2c113d4bb1d7f20450d4d038901a0ca"
+   "v": 13,
+   "size": 252069,
+   "sha": "84749b006671d00380709b2cdc24c4ee76c497bd93b5b46f324747dd64b00569"
   },
   {
    "id": "alphabet",
    "path": "districts/manhattan_lower/alphabet/city.bin",
-   "v": 12,
-   "size": 1823742,
-   "sha": "127e88125e74380f29342ee36a81a26bda3b77d8c5e3fbd072f8de6ff770959e"
+   "v": 13,
+   "size": 1822926,
+   "sha": "9c18c67e6c6e049c4e69000f31860dd6b3cd0a39d3e9bd3085021a43ca630889"
   },
   {
    "id": "battery_city",
@@ -60,23 +81,23 @@
   {
    "id": "chinatown",
    "path": "districts/manhattan_lower/chinatown/city.bin",
-   "v": 12,
-   "size": 3187097,
-   "sha": "c7bf24ecdf33547763724ca1aa72f48d478296d1e6241969ba8317fccdc5d664"
+   "v": 13,
+   "size": 3186349,
+   "sha": "9152dac807ee966d798b64dccffa20db118e7f79d2fc832222dc91116eb97826"
   },
   {
    "id": "civic",
    "path": "districts/manhattan_lower/civic/city.bin",
-   "v": 12,
-   "size": 369769,
-   "sha": "8c03474e031afce1705073bfc9f54dda2a85bbf61c5e0c87dbd2e12c00b6656b"
+   "v": 13,
+   "size": 368759,
+   "sha": "4f0c4297393728c6179fed0cf5658373d1f588390cffa32ec2c3675357d9bff3"
   },
   {
    "id": "east_harlem",
    "path": "districts/manhattan_upper/east_harlem/city.bin",
-   "v": 12,
-   "size": 8367107,
-   "sha": "ee7bbfd12b211ab1b01f17fb77d79656e9a183524ed7fe45e9194db13a43b172"
+   "v": 13,
+   "size": 8363807,
+   "sha": "0761ae6750174c014b870ebda771f78c8488b6e8d6027f97dac229038fbfa29f"
   },
   {
    "id": "east_village",
@@ -88,9 +109,9 @@
   {
    "id": "fidi",
    "path": "districts/manhattan_lower/fidi/city.bin",
-   "v": 12,
-   "size": 2448416,
-   "sha": "4faf10d6d05a6e19a9ae0f3959d8fb9d9ad64bd32ad8f3ce1ff85b14bd78acf4"
+   "v": 13,
+   "size": 2448007,
+   "sha": "d7f91e0b487daee66af774584cfa7296dd958ff0ec8d04431861d8f2579ec446"
   },
   {
    "id": "flatiron",
@@ -102,9 +123,9 @@
   {
    "id": "fort_george",
    "path": "districts/manhattan_upper/fort_george/city.bin",
-   "v": 12,
-   "size": 1256316,
-   "sha": "0b9abbb64a56463f656635e6c4a0148ae63a578d309832c04ca6e172abade773"
+   "v": 13,
+   "size": 1255345,
+   "sha": "610f0236dd4372bd95242c4fcd911721f859323a8f4cd7bb271fa2cc8fb60c79"
   },
   {
    "id": "garment",
@@ -130,30 +151,30 @@
   {
    "id": "hamilton",
    "path": "districts/manhattan_upper/hamilton/city.bin",
-   "v": 12,
-   "size": 2358355,
-   "sha": "48edf0bdd2ebd2322e2f8098e9c5acaaef89da2a80fd128c6a5ecfbe2f4cc150"
+   "v": 13,
+   "size": 2356388,
+   "sha": "a6f12e0e64c3d18b0f05bbdf292a1161ed56c13533a72cc0fcd9f98cec6e719a"
   },
   {
    "id": "harlem",
    "path": "districts/manhattan_upper/harlem/city.bin",
-   "v": 12,
-   "size": 10097501,
-   "sha": "f5514a32696163d9d4f5c9c4690b1879310c2ff3b56a2b6ab312295504456ba1"
+   "v": 13,
+   "size": 10096259,
+   "sha": "84a9f5121eb690d45d28cb080438b20588e5e0ee73c95c59f6015a3bc54bb8d8"
   },
   {
    "id": "hells_kitchen",
    "path": "districts/manhattan_middle/hells_kitchen/city.bin",
-   "v": 12,
-   "size": 3620247,
-   "sha": "0a4d22fe1a2181ddd97b383b91c9785038b4c3da7e15b3321903fd9141584113"
+   "v": 13,
+   "size": 3620176,
+   "sha": "4a9afbd4c3fa43603d08c3ca1b0407e7559978b74de571097e20ce40cf51b42c"
   },
   {
    "id": "hudson_heights",
    "path": "districts/manhattan_upper/hudson_heights/city.bin",
-   "v": 12,
-   "size": 2409528,
-   "sha": "0bcc66dec179024e7ffa22ad4e01fb894ca304761d8f7faf9bfa4b25b73381a4"
+   "v": 13,
+   "size": 2406160,
+   "sha": "e72f229ffc025dd64fea72d8fa84311010561d66d36399b7eb865d58b0462b4a"
   },
   {
    "id": "hudson_sq",
@@ -165,23 +186,23 @@
   {
    "id": "hudson_yards",
    "path": "districts/manhattan_middle/hudson_yards/city.bin",
-   "v": 12,
-   "size": 1051453,
-   "sha": "929b8a6bb6b08f753e6e8c60fa9af93af85cde0daaa326210c26b167ac13dac8"
+   "v": 13,
+   "size": 1050980,
+   "sha": "ffd7dcea39a0f8851c7dd28cf5015a8995a28b1d44e0ef0265ccf373d95b6879"
   },
   {
    "id": "inwood",
    "path": "districts/manhattan_upper/inwood/city.bin",
-   "v": 12,
-   "size": 2763705,
-   "sha": "1997d56b50dfdd9268226918349c034caf96506d32a9f5e9ff0f19c90751b676"
+   "v": 13,
+   "size": 2763142,
+   "sha": "d83367eeb79889a8c227d24d342dcdaaf75688a4c29530956b80868692973191"
   },
   {
    "id": "kips_bay",
    "path": "districts/manhattan_middle/kips_bay/city.bin",
-   "v": 12,
-   "size": 969060,
-   "sha": "a459d39e37405d8d5e751ed7b07cfdeaf2213947704368da44b0a8d68f2de180"
+   "v": 13,
+   "size": 967537,
+   "sha": "b5d1ee724f84dbb1ae42e5f1f23be812a0eff588d4e3a5910d1d6ab6cadb4dae"
   },
   {
    "id": "koreatown",
@@ -193,23 +214,23 @@
   {
    "id": "lenox_hill",
    "path": "districts/manhattan_upper/lenox_hill/city.bin",
-   "v": 12,
-   "size": 2482756,
-   "sha": "462138e4022b74976ad9517a0c23fd67eae90458f752481372c9e4ad733151ad"
+   "v": 13,
+   "size": 2481802,
+   "sha": "2f34c63066d2e91086919aca9411f79bc10b5140dca3e5b3c40f5e84f66744a2"
   },
   {
    "id": "les",
    "path": "districts/manhattan_lower/les/city.bin",
-   "v": 12,
-   "size": 3168178,
-   "sha": "3a663b98cfe1d8b478e16a7dd5ca4b4b0587aa613b887a1d18be36fd48ab0fbd"
+   "v": 13,
+   "size": 3167701,
+   "sha": "d17d5542487a70ea7c3aaf0327c82a4d1edd4826b052383e1c6e5c30df4ef9fa"
   },
   {
    "id": "lincoln_sq",
    "path": "districts/manhattan_upper/lincoln_sq/city.bin",
-   "v": 12,
-   "size": 1745112,
-   "sha": "8059cebe85e1b14152e36724bc8f6430721d9ac56d059d29dee2c18367a9bd6a"
+   "v": 13,
+   "size": 1744765,
+   "sha": "420b4da0179c1aee730fb8d35b1ab8f1bab3df717e14c2e6105cd44b6b164d90"
   },
   {
    "id": "little_italy",
@@ -221,16 +242,16 @@
   {
    "id": "manhattan_valley",
    "path": "districts/manhattan_upper/manhattan_valley/city.bin",
-   "v": 12,
-   "size": 2704185,
-   "sha": "449c9e649629f28f74b010d506636375831e98ac8b25f535414e534175de5b7d"
+   "v": 13,
+   "size": 2703515,
+   "sha": "12351f3642af639b1c0e7585f5281c07c913816922c15f88464914609b30e75f"
   },
   {
    "id": "manhattanville",
    "path": "districts/manhattan_upper/manhattanville/city.bin",
-   "v": 12,
-   "size": 1488749,
-   "sha": "6407817b7db67dbf5e2b97c4a00287bfa043560e0fab9bd5332def8b4e375b27"
+   "v": 13,
+   "size": 1486485,
+   "sha": "40e1572a8a2392699c253f91990e327a1f342c250377f6de67c4e9fe5c13b921"
   },
   {
    "id": "meatpacking",
@@ -242,9 +263,9 @@
   {
    "id": "midtown_n",
    "path": "districts/manhattan_middle/midtown_n/city.bin",
-   "v": 12,
-   "size": 2178501,
-   "sha": "5530f11e18c8c09af90411bb8be16b1f7b780f8cee24cde7187d95cabf0ec870"
+   "v": 13,
+   "size": 2177794,
+   "sha": "67054243abea7ba1c0044f5f5db891fa5b63961596bf40a3916eed100eb856f8"
   },
   {
    "id": "morningside",
@@ -256,9 +277,9 @@
   {
    "id": "murray_hill",
    "path": "districts/manhattan_middle/murray_hill/city.bin",
-   "v": 12,
-   "size": 1120983,
-   "sha": "0cba0cc22eb56911dab75b53699b4179c6cbadc9acb1c6ab1c67723f125f0a76"
+   "v": 13,
+   "size": 1118484,
+   "sha": "fdac2c53c3d949be1001b1a8b217a1b184c9753fd300ef94a3d0cc7ac4d46e34"
   },
   {
    "id": "noho",
@@ -291,23 +312,23 @@
   {
    "id": "stuytown",
    "path": "districts/manhattan_middle/stuytown/city.bin",
-   "v": 12,
-   "size": 809439,
-   "sha": "1d41468cafea3db8880c8b7ca1defb45398d3d18a631502f5da89e21556daa72"
+   "v": 13,
+   "size": 808527,
+   "sha": "b3bb36523815a3d985e2e760c14c9153b436c98d71cdda28affaa1a584e4a19f"
   },
   {
    "id": "sugar_hill",
    "path": "districts/manhattan_upper/sugar_hill/city.bin",
-   "v": 12,
-   "size": 566825,
-   "sha": "8ad3ef00c48de5512dd75464b30fd3a7a8e3533dd045436de3958c86ebf5eb81"
+   "v": 13,
+   "size": 566772,
+   "sha": "a1186baa2edec8cf597b98c7c2932437f8b12fb87392d15ec30904f6f05f50b3"
   },
   {
    "id": "sutton",
    "path": "districts/manhattan_middle/sutton/city.bin",
-   "v": 12,
-   "size": 618113,
-   "sha": "1d0a6ff32e80a2aeae3b559e75518f383f28c539635f73205e87930c968eb4ad"
+   "v": 13,
+   "size": 617373,
+   "sha": "17bea8e19fff3bf2ec1621a4684286d436b219504ecb82526b23ff532e4a1cf1"
   },
   {
    "id": "theater",
@@ -333,16 +354,16 @@
   {
    "id": "turtle_bay",
    "path": "districts/manhattan_middle/turtle_bay/city.bin",
-   "v": 12,
-   "size": 1208124,
-   "sha": "92969483abf860e0194474f490c404e2047ca76d20ffa93937d8d01dbf3dddd3"
+   "v": 13,
+   "size": 1207202,
+   "sha": "165c8062c736f187266d47e8851f8973ed388eee598ede70c545bf62c790d1f9"
   },
   {
    "id": "two_bridges",
    "path": "districts/manhattan_lower/two_bridges/city.bin",
-   "v": 12,
-   "size": 1384942,
-   "sha": "d2529a7f5ffc96dabc2100d0fecf5614842c472c678e5f444ac91fea735fe598"
+   "v": 13,
+   "size": 1384384,
+   "sha": "79eb70f6b63e44d8a734906ed42a98c6db43ca58d272e6b50262a9e30682b28f"
   },
   {
    "id": "ues",
@@ -361,16 +382,16 @@
   {
    "id": "uws",
    "path": "districts/manhattan_upper/uws/city.bin",
-   "v": 12,
-   "size": 5107487,
-   "sha": "a4444b6cd5c8c75e43540f125643b5787fb7526cfffadddad7ae4753eaf7c7d6"
+   "v": 13,
+   "size": 5105559,
+   "sha": "2bb2b291d85104dbde3b37a483a0a6a18763d994e4d800b046c37644c78b7776"
   },
   {
    "id": "wash_heights",
    "path": "districts/manhattan_upper/wash_heights/city.bin",
-   "v": 12,
-   "size": 6508246,
-   "sha": "9d30d603de39bd999b31f42faf4f03817c6a048765b584ec33700a28db71c0b7"
+   "v": 13,
+   "size": 6503953,
+   "sha": "2cacb597c1e899a867204714bfbac20f12a455d763026a38a8d08d9ab291a46f"
   },
   {
    "id": "west_village",
@@ -382,9 +403,1920 @@
   {
    "id": "yorkville",
    "path": "districts/manhattan_upper/yorkville/city.bin",
-   "v": 12,
-   "size": 2861706,
-   "sha": "249b9c8e2525f48132165a92fbbf1dfde6065b81f860ddd7351ef3d121841fdd"
+   "v": 13,
+   "size": 2861421,
+   "sha": "620061f82e9d4363a8fdbf5fd9a0caa9f7e6ef15a2f340ecb4e2ecac4ee9e74d"
+  },
+  {
+   "id": "bay_ridge",
+   "path": "districts/brooklyn_central/bay_ridge/city.bin",
+   "v": 1,
+   "size": 4279736,
+   "sha": "5930c00bc21d4611b6f0e7a17a06c19211c487dda48ff1ebf477c579743017b5"
+  },
+  {
+   "id": "borough_pk",
+   "path": "districts/brooklyn_central/borough_pk/city.bin",
+   "v": 1,
+   "size": 4951266,
+   "sha": "1b1759e12df36a93be99aa3e473d81befc15c73780921490c3a68ed09cac1a7a"
+  },
+  {
+   "id": "brownsville",
+   "path": "districts/brooklyn_central/brownsville/city.bin",
+   "v": 1,
+   "size": 2814324,
+   "sha": "d1e0c320feb9b8e8d5bdfff7a81506aa0cca005f823b655ba720d92343f062e0"
+  },
+  {
+   "id": "canarsie",
+   "path": "districts/brooklyn_central/canarsie/city.bin",
+   "v": 1,
+   "size": 3740418,
+   "sha": "5998e3d8013ee5a2c54b299890c5b007116457ddb08a35bcc101ca7a2c93b73b"
+  },
+  {
+   "id": "canarsie_e",
+   "path": "districts/brooklyn_central/canarsie_e/city.bin",
+   "v": 1,
+   "size": 3135680,
+   "sha": "e8bb711db059f27e5e895201bb332443e1a293440ad513119e4bde8ad5597c8c"
+  },
+  {
+   "id": "chinatown_bk",
+   "path": "districts/brooklyn_central/chinatown_bk/city.bin",
+   "v": 1,
+   "size": 7773493,
+   "sha": "f12d4350a45ecbca5b489d3b0c70c235755ef3d0d40a14c9f1379ccbb8f85d97"
+  },
+  {
+   "id": "city_line",
+   "path": "districts/brooklyn_central/city_line/city.bin",
+   "v": 1,
+   "size": 5700272,
+   "sha": "8b194c823d07caaf25e050cc4497efc2c214a360c014006b4a06d9f2fc14475d"
+  },
+  {
+   "id": "crown_hts_e",
+   "path": "districts/brooklyn_central/crown_hts_e/city.bin",
+   "v": 1,
+   "size": 6179158,
+   "sha": "7a1da19155ab4d5f25bf5ef6fb194fb257602de4d8984a180e8f07b707d81113"
+  },
+  {
+   "id": "ditmas",
+   "path": "districts/brooklyn_central/ditmas/city.bin",
+   "v": 1,
+   "size": 3457776,
+   "sha": "a59814a4fe49ef875e5de265e3286b3718cc9c1277920f8b776d138f750cdd72"
+  },
+  {
+   "id": "e_flatbush",
+   "path": "districts/brooklyn_central/e_flatbush/city.bin",
+   "v": 1,
+   "size": 3143091,
+   "sha": "885da206ad0a418433ee4e693cb4ffbec59515cfa36ffd67b5556aa518f95577"
+  },
+  {
+   "id": "east_ny",
+   "path": "districts/brooklyn_central/east_ny/city.bin",
+   "v": 1,
+   "size": 3202916,
+   "sha": "1e3b9507398d93ee63ab11ec989bb68473e1c9f62cb093feaae881039ac7a67f"
+  },
+  {
+   "id": "farragut",
+   "path": "districts/brooklyn_central/farragut/city.bin",
+   "v": 1,
+   "size": 3601112,
+   "sha": "eea27c7b27b6a658a655e9598358d4b6abc46fedccc2a962f33963e1cf6df258"
+  },
+  {
+   "id": "flatbush",
+   "path": "districts/brooklyn_central/flatbush/city.bin",
+   "v": 1,
+   "size": 7237156,
+   "sha": "d093008aeba31e7a6f942bb8454ca12a0315551305d58a8be80ce355ba9dd623"
+  },
+  {
+   "id": "flatbush_s",
+   "path": "districts/brooklyn_central/flatbush_s/city.bin",
+   "v": 1,
+   "size": 1684272,
+   "sha": "2a5c930e4598ffde7eeaf3e839e0beb68da1dad1f7a18214ea614495c79e2a86"
+  },
+  {
+   "id": "green_wood",
+   "path": "districts/brooklyn_central/green_wood/city.bin",
+   "v": 1,
+   "size": 569859,
+   "sha": "19bf0ad02c2b34f2176c47ac49c8cfc22422738ff4a29d3c84eb656cb44ceb59"
+  },
+  {
+   "id": "greenwood_hts",
+   "path": "districts/brooklyn_central/greenwood_hts/city.bin",
+   "v": 1,
+   "size": 619126,
+   "sha": "4626f8b7a4844b0f07a1e74433baed8bd287c7ee16db674a49f23bf906948a25"
+  },
+  {
+   "id": "industry_city",
+   "path": "districts/brooklyn_central/industry_city/city.bin",
+   "v": 1,
+   "size": 282039,
+   "sha": "0dd2b3d85d541d040eb89e7d4015fb410f29c07b9eb449013fc5064df3c29937"
+  },
+  {
+   "id": "kensington",
+   "path": "districts/brooklyn_central/kensington/city.bin",
+   "v": 1,
+   "size": 2915994,
+   "sha": "3ec191271e8cbabd675c687d291965b3e0407ed7f1ffc2f141d3919195fa7860"
+  },
+  {
+   "id": "lefferts",
+   "path": "districts/brooklyn_central/lefferts/city.bin",
+   "v": 1,
+   "size": 5142218,
+   "sha": "3696709572b1d070d2b6215e04711b07eaeefad51d3c3415c446a9fc1909adfa"
+  },
+  {
+   "id": "new_lots",
+   "path": "districts/brooklyn_central/new_lots/city.bin",
+   "v": 1,
+   "size": 2915892,
+   "sha": "740f8de7e2ce705ccd05b28257ebb47c561c50e14562e0485bd3596a25a1c52f"
+  },
+  {
+   "id": "prospect_park",
+   "path": "districts/brooklyn_central/prospect_park/city.bin",
+   "v": 1,
+   "size": 615680,
+   "sha": "2a31b7f94d65ad081aff8d2f9e649a7a94a1849168d2b621cc0b7ad5adb26490"
+  },
+  {
+   "id": "remsen",
+   "path": "districts/brooklyn_central/remsen/city.bin",
+   "v": 1,
+   "size": 2566026,
+   "sha": "25d2092aea8815b28986fb30ac064fdf7aee78383ef17b95f27359cbff3eb0b0"
+  },
+  {
+   "id": "south_slope",
+   "path": "districts/brooklyn_central/south_slope/city.bin",
+   "v": 1,
+   "size": 2458979,
+   "sha": "d7806bdb1a240ec8607f50feffa9c0c552bbcd7ad93808229c00895b0536ff4b"
+  },
+  {
+   "id": "spring_creek",
+   "path": "districts/brooklyn_central/spring_creek/city.bin",
+   "v": 1,
+   "size": 1424156,
+   "sha": "db703fd63118160abcd2aded5ac8070abfa5df7468e9a3e6a815b6ff06d3b098"
+  },
+  {
+   "id": "starrett",
+   "path": "districts/brooklyn_central/starrett/city.bin",
+   "v": 1,
+   "size": 1452889,
+   "sha": "5481569c19961dc47d3c7bdafc93b17a6ad1f2970ae1f7629d7e8c9a3c0da277"
+  },
+  {
+   "id": "sunset_park",
+   "path": "districts/brooklyn_central/sunset_park/city.bin",
+   "v": 1,
+   "size": 320427,
+   "sha": "891bbf731bcf49c3d50f8af51e38f954df196eb924fcd7919d2b1a8dba51062c"
+  },
+  {
+   "id": "sunset_park_s",
+   "path": "districts/brooklyn_central/sunset_park_s/city.bin",
+   "v": 1,
+   "size": 3918556,
+   "sha": "04d4ef74ed8d3168caa74ab17fe6e9fbcfb15fee6b51df3f359e024740a4887e"
+  },
+  {
+   "id": "windsor",
+   "path": "districts/brooklyn_central/windsor/city.bin",
+   "v": 1,
+   "size": 2550938,
+   "sha": "ed373a6d0fecd81c40c29b512bcc86b47505bfda8fe9c39ffc9ad4c6cdf729d7"
+  },
+  {
+   "id": "windsor_s",
+   "path": "districts/brooklyn_central/windsor_s/city.bin",
+   "v": 1,
+   "size": 411045,
+   "sha": "3bcebaf04546912567cd2cc405277601ba3c905f9c74d147bb163eca2bc9715d"
+  },
+  {
+   "id": "bedstuy",
+   "path": "districts/brooklyn_north/bedstuy/city.bin",
+   "v": 1,
+   "size": 6679968,
+   "sha": "715722b5b204c101fcb58c696ba73ee5363c2cc4cc53b10c6134242b1a21eec9"
+  },
+  {
+   "id": "bedstuy_n",
+   "path": "districts/brooklyn_north/bedstuy_n/city.bin",
+   "v": 1,
+   "size": 2759968,
+   "sha": "39cb18b11a2b4a906c3ad1a036958712377429162eb5c9192c2ba9dbfa3bbf27"
+  },
+  {
+   "id": "bk_heights",
+   "path": "districts/brooklyn_north/bk_heights/city.bin",
+   "v": 1,
+   "size": 2113287,
+   "sha": "b0b374faa8cbebfa774a0f60fcd04107f658db6e42deaeef100c29343709490f"
+  },
+  {
+   "id": "boerum_hill",
+   "path": "districts/brooklyn_north/boerum_hill/city.bin",
+   "v": 1,
+   "size": 2366497,
+   "sha": "ecad5382ce1bfd00ab815a0a3e982d1cc9e9ed402860dcb9de916dc0aab76daa"
+  },
+  {
+   "id": "bushwick",
+   "path": "districts/brooklyn_north/bushwick/city.bin",
+   "v": 1,
+   "size": 9871443,
+   "sha": "f1769a9cc7591dff6788fe4296705c83b9b90600c8182fcffd34a9a8b77ba223"
+  },
+  {
+   "id": "bway_junction",
+   "path": "districts/brooklyn_north/bway_junction/city.bin",
+   "v": 1,
+   "size": 2197375,
+   "sha": "e76822471bcc6816ac5cd29563b7e57a68e160410fbcd2a290d9acaea6d7829d"
+  },
+  {
+   "id": "carroll_gdns",
+   "path": "districts/brooklyn_north/carroll_gdns/city.bin",
+   "v": 1,
+   "size": 1539202,
+   "sha": "15291c60e577c15b069c86e9fc2b98aa642e621cbf8dcca7535c5fb5b234809f"
+  },
+  {
+   "id": "clinton_hill",
+   "path": "districts/brooklyn_north/clinton_hill/city.bin",
+   "v": 1,
+   "size": 3423916,
+   "sha": "fa1b38ced6e396afcfdd2f9982beef7ad3da7dd2d525b3daebec63eb9d7b4500"
+  },
+  {
+   "id": "cobble_hill",
+   "path": "districts/brooklyn_north/cobble_hill/city.bin",
+   "v": 1,
+   "size": 1585288,
+   "sha": "0443aec16c61445b32af3be0f26fde574c89483bfcb4b45175e63e84f028f665"
+  },
+  {
+   "id": "columbia_st",
+   "path": "districts/brooklyn_north/columbia_st/city.bin",
+   "v": 1,
+   "size": 566495,
+   "sha": "f49b6ed3ee7c29821e71736043e79fa17c5312b930d4b004d40ff9f63bc745fd"
+  },
+  {
+   "id": "crown_hts",
+   "path": "districts/brooklyn_north/crown_hts/city.bin",
+   "v": 1,
+   "size": 6044795,
+   "sha": "fbe7bf88a1d08904173c9c559525b2ca317f73959ca71443e1fe31ef8c63ab80"
+  },
+  {
+   "id": "cypress_hills",
+   "path": "districts/brooklyn_north/cypress_hills/city.bin",
+   "v": 1,
+   "size": 3516181,
+   "sha": "9059ad13f218db3a747c4082a1c5749349946a19ab3277755b1690bda84f534f"
+  },
+  {
+   "id": "downtown_bk",
+   "path": "districts/brooklyn_north/downtown_bk/city.bin",
+   "v": 1,
+   "size": 828804,
+   "sha": "e769968730a82380faa8a18e63757469abaf9a82314d1366c41112260c8ff2c8"
+  },
+  {
+   "id": "dumbo",
+   "path": "districts/brooklyn_north/dumbo/city.bin",
+   "v": 1,
+   "size": 744975,
+   "sha": "7825c73e8cf9bd25fc164fefcc7fb4aec6017f24b2765c0f5a8638d76982c08d"
+  },
+  {
+   "id": "e_williamsburg",
+   "path": "districts/brooklyn_north/e_williamsburg/city.bin",
+   "v": 1,
+   "size": 3209296,
+   "sha": "bcc193646f67876de581a2155da441a9250b79acb2bbd9136b2d64267b6c78f4"
+  },
+  {
+   "id": "fort_greene",
+   "path": "districts/brooklyn_north/fort_greene/city.bin",
+   "v": 1,
+   "size": 1516180,
+   "sha": "c599734d713a4165a9ac67a6c7e5cdeed9e620ee4e591559779f3bcd9b566a78"
+  },
+  {
+   "id": "gowanus",
+   "path": "districts/brooklyn_north/gowanus/city.bin",
+   "v": 1,
+   "size": 870283,
+   "sha": "afd2ab1c25b63f64700108958be833e187f71de28327ff5791c015be08a6ec03"
+  },
+  {
+   "id": "greenpoint",
+   "path": "districts/brooklyn_north/greenpoint/city.bin",
+   "v": 1,
+   "size": 2405214,
+   "sha": "0c910fb6adca36abe3ddbecb0deecdfa832b9e03d887623a08a16b189b5b6bdb"
+  },
+  {
+   "id": "greenpoint_e",
+   "path": "districts/brooklyn_north/greenpoint_e/city.bin",
+   "v": 1,
+   "size": 4097448,
+   "sha": "87dca6f89bda3f5ce1275a6753765d57ed19466da4b38d84f66f1c7f6bf4ca70"
+  },
+  {
+   "id": "highland",
+   "path": "districts/brooklyn_north/highland/city.bin",
+   "v": 1,
+   "size": 1438235,
+   "sha": "903f75e644fa606917c7d05f13b2f1cba3ed7dd4ff757cb3f23256524a3ac6c9"
+  },
+  {
+   "id": "navy_yard",
+   "path": "districts/brooklyn_north/navy_yard/city.bin",
+   "v": 1,
+   "size": 702565,
+   "sha": "feabdbdc8091a8f3785e4e4c318ec9dabe3000d874d8333e8c66637835c119f2"
+  },
+  {
+   "id": "ocean_hill",
+   "path": "districts/brooklyn_north/ocean_hill/city.bin",
+   "v": 1,
+   "size": 1631388,
+   "sha": "0bc031b75c8f8b7d2b293359d7d9aa6bf7a70b9c7c8d1d334e60174cb4e286f7"
+  },
+  {
+   "id": "park_slope",
+   "path": "districts/brooklyn_north/park_slope/city.bin",
+   "v": 1,
+   "size": 3220779,
+   "sha": "37f98cdd47cbc8ad9d2b27cc47cc8d9bdbf1e0d79926f11d826fd3c54749bc65"
+  },
+  {
+   "id": "prospect_hts",
+   "path": "districts/brooklyn_north/prospect_hts/city.bin",
+   "v": 1,
+   "size": 4177523,
+   "sha": "6582e01b91ba034365086c43d9f3e326ad236a0ef26f7c2bcd69f0bdfcd510c3"
+  },
+  {
+   "id": "red_hook",
+   "path": "districts/brooklyn_north/red_hook/city.bin",
+   "v": 1,
+   "size": 1404010,
+   "sha": "effbd27315582287f87e05eed0dcfb5e92e8c30e471ef78058ae467d270534f8"
+  },
+  {
+   "id": "s_williamsburg",
+   "path": "districts/brooklyn_north/s_williamsburg/city.bin",
+   "v": 1,
+   "size": 2795052,
+   "sha": "ee58eb3562ee15ce2807cec99feabfb5b773aeee178f54e08bb5457c6e830351"
+  },
+  {
+   "id": "vinegar_hill",
+   "path": "districts/brooklyn_north/vinegar_hill/city.bin",
+   "v": 1,
+   "size": 804042,
+   "sha": "79edacd6f18552ad212d3501c6e2eafc9264248c21f1204e7c6c93947054fe9d"
+  },
+  {
+   "id": "williamsburg",
+   "path": "districts/brooklyn_north/williamsburg/city.bin",
+   "v": 1,
+   "size": 4292629,
+   "sha": "d54e80e4352d2dcb01c175fa173e1ce028b918e794f44466887b02d8fbf9f455"
+  },
+  {
+   "id": "bath_beach",
+   "path": "districts/brooklyn_south/bath_beach/city.bin",
+   "v": 1,
+   "size": 2649327,
+   "sha": "09e8a79d9f0bb62b8902ccd2ddd2c11b7929bfe04059fede0acfba24b2921450"
+  },
+  {
+   "id": "bay_ridge_s",
+   "path": "districts/brooklyn_south/bay_ridge_s/city.bin",
+   "v": 1,
+   "size": 2488847,
+   "sha": "54ba09cd584f96d67f70d9173d209d5ab46e3242f743ada47aa40c29065ec718"
+  },
+  {
+   "id": "bensonhurst",
+   "path": "districts/brooklyn_south/bensonhurst/city.bin",
+   "v": 1,
+   "size": 4507315,
+   "sha": "5dc00327efaf13588514d204d52c37da0d068caad101052425edf6173eaf3e08"
+  },
+  {
+   "id": "bergen_beach",
+   "path": "districts/brooklyn_south/bergen_beach/city.bin",
+   "v": 1,
+   "size": 2028302,
+   "sha": "d7a8992f5c4ea772ca60a07f548afcd19b578384f5aaa65cc7022eb09db715cf"
+  },
+  {
+   "id": "brighton",
+   "path": "districts/brooklyn_south/brighton/city.bin",
+   "v": 1,
+   "size": 2981979,
+   "sha": "6b56f00bb144c1ca5d9ec5b03364647b66ff2795d6e2733dc579014a4db69af5"
+  },
+  {
+   "id": "coney_island",
+   "path": "districts/brooklyn_south/coney_island/city.bin",
+   "v": 1,
+   "size": 1556834,
+   "sha": "ede1b2a4c8c0327f04c9d4081a61f2178ee68f53ce2caaa7f53648c6b8cd61cb"
+  },
+  {
+   "id": "coney_w",
+   "path": "districts/brooklyn_south/coney_w/city.bin",
+   "v": 1,
+   "size": 1173665,
+   "sha": "84e2ec76328ebfbdf98cce783e564edc2d378cc9ab401bf1c6831a8cd8a00075"
+  },
+  {
+   "id": "dyker",
+   "path": "districts/brooklyn_south/dyker/city.bin",
+   "v": 1,
+   "size": 4498583,
+   "sha": "c2b705bdd9bf0a8a998db1b0653222469deb1c414b99cf6997ed52cc3cbca197"
+  },
+  {
+   "id": "dyker_pk",
+   "path": "districts/brooklyn_south/dyker_pk/city.bin",
+   "v": 1,
+   "size": 291310,
+   "sha": "20db9a5a53394a003fe4944bd7bae6ef1e3658ecb925b0c6333824c354c09e2b"
+  },
+  {
+   "id": "e_midwood",
+   "path": "districts/brooklyn_south/e_midwood/city.bin",
+   "v": 1,
+   "size": 5242945,
+   "sha": "e30ed52005c99c495c44e2b00f96cc5777a2a53b185c5f61bdcd8407b03a6762"
+  },
+  {
+   "id": "flatlands",
+   "path": "districts/brooklyn_south/flatlands/city.bin",
+   "v": 1,
+   "size": 5460860,
+   "sha": "3c502de0112ea686219d8f3847f0810ea9515a78316423ddb9edda2e3c415629"
+  },
+  {
+   "id": "floyd",
+   "path": "districts/brooklyn_south/floyd/city.bin",
+   "v": 1,
+   "size": 680607,
+   "sha": "152f4ceec0aa9081efe21428cae015f583ddaf6051d2419463885632c1d9913d"
+  },
+  {
+   "id": "ft_hamilton",
+   "path": "districts/brooklyn_south/ft_hamilton/city.bin",
+   "v": 1,
+   "size": 2893980,
+   "sha": "358e3e77bc35edff46d3a7c06be2c6f6b36d59a08c8f126ff218966f68e27ca0"
+  },
+  {
+   "id": "gerritsen",
+   "path": "districts/brooklyn_south/gerritsen/city.bin",
+   "v": 1,
+   "size": 2714275,
+   "sha": "339178566f9a8dbbf1360e3faeb3b2a1be01939759aaba06ed3215f7b4a0c883"
+  },
+  {
+   "id": "gravesend",
+   "path": "districts/brooklyn_south/gravesend/city.bin",
+   "v": 1,
+   "size": 5645071,
+   "sha": "42d0ef4c8ac6e617a03188f0ae73d0ee521abab4b5efd33e4c27918f61319de8"
+  },
+  {
+   "id": "gravesend_w",
+   "path": "districts/brooklyn_south/gravesend_w/city.bin",
+   "v": 1,
+   "size": 2622514,
+   "sha": "4f9132aeb6f3b86934846496c142ecb72f59d706ae00f55ffc608e0d5b71ad3c"
+  },
+  {
+   "id": "homecrest",
+   "path": "districts/brooklyn_south/homecrest/city.bin",
+   "v": 1,
+   "size": 5655543,
+   "sha": "2025881997a4d2769d578eaf60fd1e5d548bf3729c2f5ef4a1cf605dd6a3785c"
+  },
+  {
+   "id": "madison",
+   "path": "districts/brooklyn_south/madison/city.bin",
+   "v": 1,
+   "size": 3479117,
+   "sha": "33d53a042e51e5239cbf7dbc012c911360b4e9faa59e3d31be4b17d76d75c362"
+  },
+  {
+   "id": "manhattan_bch",
+   "path": "districts/brooklyn_south/manhattan_bch/city.bin",
+   "v": 1,
+   "size": 1609948,
+   "sha": "f01e9a3438491d63a72e83e78ba7ba6275488b79fcb7c0151418ae201e9bba44"
+  },
+  {
+   "id": "mapleton",
+   "path": "districts/brooklyn_south/mapleton/city.bin",
+   "v": 1,
+   "size": 4964104,
+   "sha": "2cea72855cedab7245e0a660d9b1604446f9511f13deb52a6dacd474ba6e92ce"
+  },
+  {
+   "id": "marine_park",
+   "path": "districts/brooklyn_south/marine_park/city.bin",
+   "v": 1,
+   "size": 3230507,
+   "sha": "f030b0b82483f84306f6539bb0d4064c8236ecace8f1657a48cf99108d82966c"
+  },
+  {
+   "id": "marine_pk",
+   "path": "districts/brooklyn_south/marine_pk/city.bin",
+   "v": 1,
+   "size": 643105,
+   "sha": "010675d570a841b0cc19e8e86ea505e28a026289aa9f44c9f5cd65f851a3c944"
+  },
+  {
+   "id": "midwood",
+   "path": "districts/brooklyn_south/midwood/city.bin",
+   "v": 1,
+   "size": 4104874,
+   "sha": "10f7879457d5fcb4763bb974314ff64a88f7930df55bf97dd9f5a2c1a922aa5d"
+  },
+  {
+   "id": "mill_basin",
+   "path": "districts/brooklyn_south/mill_basin/city.bin",
+   "v": 1,
+   "size": 1938862,
+   "sha": "0d9a8137fa67566efa6c8daa5656ba6690efff66192b6e5d44a4d91017be2ca2"
+  },
+  {
+   "id": "new_utrecht",
+   "path": "districts/brooklyn_south/new_utrecht/city.bin",
+   "v": 1,
+   "size": 2087521,
+   "sha": "88bf11e0653871e16e040c159831b444c16b2172fa3852e1a3ccda07c5522164"
+  },
+  {
+   "id": "paerdegat",
+   "path": "districts/brooklyn_south/paerdegat/city.bin",
+   "v": 1,
+   "size": 1965637,
+   "sha": "73feadc40beaad952442318d03a297624b71621a117e6fffd30617977a32d6d4"
+  },
+  {
+   "id": "sea_gate",
+   "path": "districts/brooklyn_south/sea_gate/city.bin",
+   "v": 1,
+   "size": 624641,
+   "sha": "b376675901c540b4a7cd58bdc04274ab69a97084497ffab916914b86807bd1e6"
+  },
+  {
+   "id": "sheepshead",
+   "path": "districts/brooklyn_south/sheepshead/city.bin",
+   "v": 1,
+   "size": 3975552,
+   "sha": "0b672d0397f40bc19a96abbbc57fe04af8de2839e84df66dd458662c7d1d1055"
+  },
+  {
+   "id": "w_brighton",
+   "path": "districts/brooklyn_south/w_brighton/city.bin",
+   "v": 1,
+   "size": 1831669,
+   "sha": "9fd9b7d0b1b007dc3807c3c71ceadfa4be4b70460d45787a1b63d72bd9088e95"
+  },
+  {
+   "id": "alley_pond",
+   "path": "districts/queens_east/alley_pond/city.bin",
+   "v": 1,
+   "size": 926809,
+   "sha": "42070ad7f64c157d3eeecb21d6381bf13fd12e416472cc5145ecd93b34c9cb06"
+  },
+  {
+   "id": "auburndale",
+   "path": "districts/queens_east/auburndale/city.bin",
+   "v": 1,
+   "size": 2180114,
+   "sha": "3025d091606097456148594747a1592c2b41cfd5941c8413c30b410ecdc59b4a"
+  },
+  {
+   "id": "bay_terrace",
+   "path": "districts/queens_east/bay_terrace/city.bin",
+   "v": 1,
+   "size": 2762898,
+   "sha": "793668bdb4e464ad6900db9fd824a40ee4bf6e2c7db6843230e22a7ca2e32336"
+  },
+  {
+   "id": "bayside",
+   "path": "districts/queens_east/bayside/city.bin",
+   "v": 1,
+   "size": 5006321,
+   "sha": "47ae36fac07d2836c8a19fbfcdb821bf5a918312a6b43efc2dadf1897bd72df7"
+  },
+  {
+   "id": "bayside_s",
+   "path": "districts/queens_east/bayside_s/city.bin",
+   "v": 1,
+   "size": 4721268,
+   "sha": "d24e59afb8b6143ea17544d87e9ae8f0ed923930a6908448c6015f28219d7878"
+  },
+  {
+   "id": "beechhurst",
+   "path": "districts/queens_east/beechhurst/city.bin",
+   "v": 1,
+   "size": 2314246,
+   "sha": "14215c97a611fd624879339b75b7fd67da78dcc073c0e212a1662c700db7d046"
+  },
+  {
+   "id": "bellaire",
+   "path": "districts/queens_east/bellaire/city.bin",
+   "v": 1,
+   "size": 5086577,
+   "sha": "d45a90f081bcc0d973bd5c6be8c5141685bbeba804e4c98418bb7a46c00bc8e2"
+  },
+  {
+   "id": "bellerose",
+   "path": "districts/queens_east/bellerose/city.bin",
+   "v": 1,
+   "size": 3517088,
+   "sha": "9f6889efd64a74590b4440233af4f75d801151c235360f5be4d9cc49cd9b1e4b"
+  },
+  {
+   "id": "briarwood",
+   "path": "districts/queens_east/briarwood/city.bin",
+   "v": 1,
+   "size": 3519681,
+   "sha": "669d268c4a0fb9d96a5af24189e0b6db62a62a75fa2a2d988e65b224d35fe932"
+  },
+  {
+   "id": "broadway_fl",
+   "path": "districts/queens_east/broadway_fl/city.bin",
+   "v": 1,
+   "size": 5002410,
+   "sha": "8b64c3fcf898a81310f938742cb4e509de3fb98cfb6492f45bab7d7bfc0ea304"
+  },
+  {
+   "id": "cambria",
+   "path": "districts/queens_east/cambria/city.bin",
+   "v": 1,
+   "size": 9777379,
+   "sha": "bb638cb4277c44ff4b68a967f46e19994664ed4e2bdf9fa481878845aa18253e"
+  },
+  {
+   "id": "cunningham",
+   "path": "districts/queens_east/cunningham/city.bin",
+   "v": 1,
+   "size": 1055194,
+   "sha": "1650dc544ea833318efa86673df093c0f4fd6f721823c4d2c5a869a306bebf11"
+  },
+  {
+   "id": "douglaston",
+   "path": "districts/queens_east/douglaston/city.bin",
+   "v": 1,
+   "size": 3160682,
+   "sha": "2ea34ed0721148c65afc7e1b038af7a255fbebb66186ee027a06c0875893364d"
+  },
+  {
+   "id": "floral_park",
+   "path": "districts/queens_east/floral_park/city.bin",
+   "v": 1,
+   "size": 8491774,
+   "sha": "eca013767f696b9d8b2837c6e58ee57d4330a2b8dbf8d08a76cb6b334c89a464"
+  },
+  {
+   "id": "flushing",
+   "path": "districts/queens_east/flushing/city.bin",
+   "v": 1,
+   "size": 1949203,
+   "sha": "157cf7bbc76838edb3145a887611ca3cdaf49507f063a47c9f52d059b10c6dc4"
+  },
+  {
+   "id": "fresh_meadows",
+   "path": "districts/queens_east/fresh_meadows/city.bin",
+   "v": 1,
+   "size": 4245552,
+   "sha": "0d10dafa930f126383ef36e828586dee26c33538e4bb9c4ffdf33f5475986e1b"
+  },
+  {
+   "id": "ft_totten",
+   "path": "districts/queens_east/ft_totten/city.bin",
+   "v": 1,
+   "size": 213231,
+   "sha": "6210d211f495e0a566b204b3a0b526cc3b9a807a73a963aa0dd07f1b0c6cceff"
+  },
+  {
+   "id": "glen_oaks",
+   "path": "districts/queens_east/glen_oaks/city.bin",
+   "v": 1,
+   "size": 3542709,
+   "sha": "8606e901e20b4fa3a9190bec2c7931ce45b3032b33b8d9b327d6ef6b17af3ffc"
+  },
+  {
+   "id": "hollis",
+   "path": "districts/queens_east/hollis/city.bin",
+   "v": 1,
+   "size": 2681583,
+   "sha": "ce0cd1ed5b232a76500155ca75dee7345433ea32722a44e93c866d1d51a9f868"
+  },
+  {
+   "id": "hollis_hills",
+   "path": "districts/queens_east/hollis_hills/city.bin",
+   "v": 1,
+   "size": 2270660,
+   "sha": "e21f44c622b9ddaa8f54bcdc1c5043c6756b02e1fb855df50635156bec9bdfc8"
+  },
+  {
+   "id": "holliswood",
+   "path": "districts/queens_east/holliswood/city.bin",
+   "v": 1,
+   "size": 1461128,
+   "sha": "4f48207e7eded950af01be34d3a3df12b0ab85606bb50fd1253b35c0df495e85"
+  },
+  {
+   "id": "jamaica",
+   "path": "districts/queens_east/jamaica/city.bin",
+   "v": 1,
+   "size": 3422687,
+   "sha": "0d6f9a350eb83ecbe671bee9083d287ff7c2aa1febe127689feeee425dd85838"
+  },
+  {
+   "id": "jamaica_dt",
+   "path": "districts/queens_east/jamaica_dt/city.bin",
+   "v": 1,
+   "size": 2725303,
+   "sha": "6e249c61b528fb973b777e02148235c59b899fe0a11e195e02de685309b74b2c"
+  },
+  {
+   "id": "jamaica_est",
+   "path": "districts/queens_east/jamaica_est/city.bin",
+   "v": 1,
+   "size": 3207555,
+   "sha": "94a478ba253f7e2b6c01c5603c7eff3cb8cd7661362ee0112a49fb48b517d23c"
+  },
+  {
+   "id": "jamaica_hills",
+   "path": "districts/queens_east/jamaica_hills/city.bin",
+   "v": 1,
+   "size": 1447191,
+   "sha": "2f6e94d7b9150d60d63eedbb2f2ed5d284a9809b4fdde4f25d7f8156a2b8f8f1"
+  },
+  {
+   "id": "kew_hills",
+   "path": "districts/queens_east/kew_hills/city.bin",
+   "v": 1,
+   "size": 3048869,
+   "sha": "d5de7d26f92f623f93953301c51e765e75e304d9642dbd5ae8431ac09d49940f"
+  },
+  {
+   "id": "kissena",
+   "path": "districts/queens_east/kissena/city.bin",
+   "v": 1,
+   "size": 638068,
+   "sha": "15550663ebc37a6a2cd9377ac158d59169e654c9b927190bb9e9eccbe01d9e02"
+  },
+  {
+   "id": "linden_hill",
+   "path": "districts/queens_east/linden_hill/city.bin",
+   "v": 1,
+   "size": 2938249,
+   "sha": "8e49273cee283b210700a89850c51ff67385e2b9c2a7bbf5db893a8c008edd73"
+  },
+  {
+   "id": "little_neck",
+   "path": "districts/queens_east/little_neck/city.bin",
+   "v": 1,
+   "size": 4814876,
+   "sha": "0ef9e0e2075df5032fb0bde290d432a36544c255a1f60dcc05e7415d5aedfc54"
+  },
+  {
+   "id": "malba",
+   "path": "districts/queens_east/malba/city.bin",
+   "v": 1,
+   "size": 1159023,
+   "sha": "b47fc696831ae0e7425ddcecdb1eb6fa984701441523f48ce84588ea2880cc45"
+  },
+  {
+   "id": "murray_hill_q",
+   "path": "districts/queens_east/murray_hill_q/city.bin",
+   "v": 1,
+   "size": 2191650,
+   "sha": "6693d58131eab9bbe8ebc548d35da392b9fe278233961270778ff7c5a94b02ba"
+  },
+  {
+   "id": "oakland_gdns",
+   "path": "districts/queens_east/oakland_gdns/city.bin",
+   "v": 1,
+   "size": 5944085,
+   "sha": "5a4375dccc5025da25b3a00260b1a2af1e60642b59ec23992ec4faf3ec11e232"
+  },
+  {
+   "id": "pomonok",
+   "path": "districts/queens_east/pomonok/city.bin",
+   "v": 1,
+   "size": 2334874,
+   "sha": "fe735e61e2223e8ce1fdac96162dd5a0dcd1df5305c1b1ff76f1e32ddda5127d"
+  },
+  {
+   "id": "queens_vlg",
+   "path": "districts/queens_east/queens_vlg/city.bin",
+   "v": 1,
+   "size": 6257290,
+   "sha": "8396481afa352c304e4519be9bbdb8e6c7a4c6e14a5471448f3a5caf17e98769"
+  },
+  {
+   "id": "utopia",
+   "path": "districts/queens_east/utopia/city.bin",
+   "v": 1,
+   "size": 3596316,
+   "sha": "136fa8dae3da95354cef61cb5a65b91a6bee6aca42043479fb3be82b6fe8df93"
+  },
+  {
+   "id": "whitestone",
+   "path": "districts/queens_east/whitestone/city.bin",
+   "v": 1,
+   "size": 3093823,
+   "sha": "f9eb01e4b14ba5b340484bc2cd49569c2f02430cb6ad883bbd13cac6563c7cc0"
+  },
+  {
+   "id": "addisleigh",
+   "path": "districts/queens_south/addisleigh/city.bin",
+   "v": 1,
+   "size": 4477700,
+   "sha": "d407671b9cdfb8d5b2334b45031a77872a7d59efd01f3de80b82025673689cfe"
+  },
+  {
+   "id": "aqueduct",
+   "path": "districts/queens_south/aqueduct/city.bin",
+   "v": 1,
+   "size": 2103798,
+   "sha": "23c071caab4336229d05b3ea840abb72d77aee1b2669c83982f11bceb445079a"
+  },
+  {
+   "id": "arverne",
+   "path": "districts/queens_south/arverne/city.bin",
+   "v": 1,
+   "size": 2066979,
+   "sha": "b3afa2d3d89a69d6adb4e28a7237bc9e5b222a70f2fc9a7a400381996eb856ab"
+  },
+  {
+   "id": "bayswater",
+   "path": "districts/queens_south/bayswater/city.bin",
+   "v": 1,
+   "size": 2207428,
+   "sha": "33f62b6445c7dfb5d8fa73e03917ca3b9d018180b423ee6414c4d4f002dbea30"
+  },
+  {
+   "id": "belle_harbor",
+   "path": "districts/queens_south/belle_harbor/city.bin",
+   "v": 1,
+   "size": 1549157,
+   "sha": "1d88ff8ca75b446b1f3ea50444e50523f81b4e00c1e2eee4578a83eb6ad1a176"
+  },
+  {
+   "id": "breezy",
+   "path": "districts/queens_south/breezy/city.bin",
+   "v": 1,
+   "size": 1905381,
+   "sha": "71a91984f1a65b0e4d3d7b21be2a478912fc5b198453ab458a4fc75a6f90be3c"
+  },
+  {
+   "id": "brookville",
+   "path": "districts/queens_south/brookville/city.bin",
+   "v": 1,
+   "size": 3628348,
+   "sha": "d2601f71e1a3a06f81bb4558afe39580ef1d3045ee40b17966d6646e298de769"
+  },
+  {
+   "id": "edgemere",
+   "path": "districts/queens_south/edgemere/city.bin",
+   "v": 1,
+   "size": 1222151,
+   "sha": "f6c5e07c2fb7c4d133e77b177357f911e2512da043f8f28eebfb0c935d5459a1"
+  },
+  {
+   "id": "far_rockaway",
+   "path": "districts/queens_south/far_rockaway/city.bin",
+   "v": 1,
+   "size": 2228482,
+   "sha": "216ca270a8398a0056e5ff7a263d693a15a9e3f10171835961b0c39b8d772881"
+  },
+  {
+   "id": "ft_tilden",
+   "path": "districts/queens_south/ft_tilden/city.bin",
+   "v": 1,
+   "size": 468110,
+   "sha": "d0d68748ed7c6eed0135ec1633405e7688a154e23d8a44ef5cffa8ad031df08e"
+  },
+  {
+   "id": "hamilton_beach",
+   "path": "districts/queens_south/hamilton_beach/city.bin",
+   "v": 1,
+   "size": 797894,
+   "sha": "737623c747b55f072bc0790315bed7c005c7e3b3e35c3d1a48cbe33e766db118"
+  },
+  {
+   "id": "hammels",
+   "path": "districts/queens_south/hammels/city.bin",
+   "v": 1,
+   "size": 1121485,
+   "sha": "2818d1c9a0bd353d120bcd939f1bf9b5cf9be8c1386d63a88b5b80fe6d90d775"
+  },
+  {
+   "id": "highland_pk",
+   "path": "districts/queens_south/highland_pk/city.bin",
+   "v": 1,
+   "size": 208751,
+   "sha": "16c8e7b1087d2e63bd02dde3abc39cf61602cc3a547ef2765594f2e168c76130"
+  },
+  {
+   "id": "howard_beach",
+   "path": "districts/queens_south/howard_beach/city.bin",
+   "v": 1,
+   "size": 4545619,
+   "sha": "a141e83dfa9d08609ad9a7a07d53fe73096480897c8211971c7ad07d875172e0"
+  },
+  {
+   "id": "jamaica_bay",
+   "path": "districts/queens_south/jamaica_bay/city.bin",
+   "v": 1,
+   "size": 1858742,
+   "sha": "ab4dbbc7a2bc69ce7e4d762155cf0b4cb629bd6cfd163271999ed9bac2237367"
+  },
+  {
+   "id": "jfk",
+   "path": "districts/queens_south/jfk/city.bin",
+   "v": 1,
+   "size": 2843338,
+   "sha": "bc966897b9229f88d0161aecc12f673188781a476d13eed0964267dd92f1569b"
+  },
+  {
+   "id": "jfk_north",
+   "path": "districts/queens_south/jfk_north/city.bin",
+   "v": 1,
+   "size": 4207486,
+   "sha": "8e6dcd13c44f4c4fa1f35b76edac71008cfc1f1ca0f3331af6848a22a4341c63"
+  },
+  {
+   "id": "laurelton",
+   "path": "districts/queens_south/laurelton/city.bin",
+   "v": 1,
+   "size": 5536553,
+   "sha": "f82ca6fdb5da9ee1e5d863f4321bac0e38e94fea7988c14cd6af3b7cbb648a4b"
+  },
+  {
+   "id": "meadowmere",
+   "path": "districts/queens_south/meadowmere/city.bin",
+   "v": 1,
+   "size": 858023,
+   "sha": "157bf5b7a7a8de060a240d865b44446b46684bda660769379623b6a7c340f38e"
+  },
+  {
+   "id": "neponsit",
+   "path": "districts/queens_south/neponsit/city.bin",
+   "v": 1,
+   "size": 1298315,
+   "sha": "40e880903b070363f41fd88577510e25edc50091c2f4ba010e27a58eebdaee40"
+  },
+  {
+   "id": "ozone_park",
+   "path": "districts/queens_south/ozone_park/city.bin",
+   "v": 1,
+   "size": 5812051,
+   "sha": "d77b6ffcd55bcd5ad18a8ab71e8985f896af7a4b320506487567b7e621ee435b"
+  },
+  {
+   "id": "richmond_hill",
+   "path": "districts/queens_south/richmond_hill/city.bin",
+   "v": 1,
+   "size": 5284964,
+   "sha": "46daf994dc1dbbd37af165e185f3fe29f804ed627caadd5f0462416fba458124"
+  },
+  {
+   "id": "riis",
+   "path": "districts/queens_south/riis/city.bin",
+   "v": 1,
+   "size": 420216,
+   "sha": "5692f37b367e0c6a362b32f8fa8d8917eb9b0b8d31404fc919904286b243ebf4"
+  },
+  {
+   "id": "rochdale",
+   "path": "districts/queens_south/rochdale/city.bin",
+   "v": 1,
+   "size": 2898035,
+   "sha": "a0bd0f5dcbb8141eff65abd4876ea950858cfead962d41d416990c0774c2a280"
+  },
+  {
+   "id": "rockaway_bch",
+   "path": "districts/queens_south/rockaway_bch/city.bin",
+   "v": 1,
+   "size": 393273,
+   "sha": "43d3fb43b51069d383520b427233b0fe231ca1a3be43da464a2df5c3680ad11e"
+  },
+  {
+   "id": "rockaway_pk",
+   "path": "districts/queens_south/rockaway_pk/city.bin",
+   "v": 1,
+   "size": 605235,
+   "sha": "387891eb5ca6154a2a200c656d787f5ddde8a28960f1d32ee3cd328a4e12593c"
+  },
+  {
+   "id": "rosedale",
+   "path": "districts/queens_south/rosedale/city.bin",
+   "v": 1,
+   "size": 6918532,
+   "sha": "803c08428183ede6e027bdb5d6af5c2ac41b3c9bdfe90febf680d2eb1bbf7cb6"
+  },
+  {
+   "id": "roxbury",
+   "path": "districts/queens_south/roxbury/city.bin",
+   "v": 1,
+   "size": 261418,
+   "sha": "eded1a776dde1893cdde980769b03292cf2b980f0f69d19021ed4ce11f816e81"
+  },
+  {
+   "id": "s_jamaica",
+   "path": "districts/queens_south/s_jamaica/city.bin",
+   "v": 1,
+   "size": 5969535,
+   "sha": "cc9136f163a5dbc69a6ac3920bf47ca119d969e1651cb873856d8d9abf39c4e2"
+  },
+  {
+   "id": "s_ozone",
+   "path": "districts/queens_south/s_ozone/city.bin",
+   "v": 1,
+   "size": 6238968,
+   "sha": "d8828e82362e73e2a554cd883be3c662dbb5e4bfc2cd6134e5e1e16e87dfc984"
+  },
+  {
+   "id": "s_richmond",
+   "path": "districts/queens_south/s_richmond/city.bin",
+   "v": 1,
+   "size": 5823522,
+   "sha": "220af0b3619df31317c005f5df823f70ec74e6b85e86f93046c78a9e66463c83"
+  },
+  {
+   "id": "seaside",
+   "path": "districts/queens_south/seaside/city.bin",
+   "v": 1,
+   "size": 568006,
+   "sha": "386565f87a76cd4d101224c9df5637fd60c693865525e1b15e96888e057f9739"
+  },
+  {
+   "id": "springfield",
+   "path": "districts/queens_south/springfield/city.bin",
+   "v": 1,
+   "size": 4841340,
+   "sha": "2c112e7238c5af720886a40ab4030268c77d22f4926c7a92312c2c4ee1a0453a"
+  },
+  {
+   "id": "st_albans",
+   "path": "districts/queens_south/st_albans/city.bin",
+   "v": 1,
+   "size": 5641536,
+   "sha": "c21fb6e86660fb7a436ffacd31639626ecd1d582ec3ccb02df20e55fd19f2153"
+  },
+  {
+   "id": "woodhaven",
+   "path": "districts/queens_south/woodhaven/city.bin",
+   "v": 1,
+   "size": 6672687,
+   "sha": "bf2bb2d30785c2b72a3bad55b4da35f7a031b2bfbe6b3eda08aaaf5fe85239aa"
+  },
+  {
+   "id": "astoria",
+   "path": "districts/queens_west/astoria/city.bin",
+   "v": 1,
+   "size": 3074338,
+   "sha": "42b8839e0e8617cbf9499788aa11e3417a5308c942b8bb16db3eab5c792353f7"
+  },
+  {
+   "id": "astoria_e",
+   "path": "districts/queens_west/astoria_e/city.bin",
+   "v": 1,
+   "size": 5391350,
+   "sha": "3f6f05277fb06db6d9d37d1c0b138254dabddda384f55a340a05c1a94b710357"
+  },
+  {
+   "id": "blissville",
+   "path": "districts/queens_west/blissville/city.bin",
+   "v": 1,
+   "size": 1144488,
+   "sha": "72ece9b79ee3fec87e1bc9064aac82c4434ef14e36e8cad01f7544e3fa5787bc"
+  },
+  {
+   "id": "cem_cypress",
+   "path": "districts/queens_west/cem_cypress/city.bin",
+   "v": 1,
+   "size": 195246,
+   "sha": "19d3ea133c35dee60c93e645333d4ff63bfa7e04b03cb41357f0ef0fbd57a34d"
+  },
+  {
+   "id": "chinatown_fl",
+   "path": "districts/queens_west/chinatown_fl/city.bin",
+   "v": 1,
+   "size": 3862549,
+   "sha": "95385002c747ca19f8d1460b2ab886ef1b409c84093c452eadd555c0aa6e5155"
+  },
+  {
+   "id": "college_pt_e",
+   "path": "districts/queens_west/college_pt_e/city.bin",
+   "v": 1,
+   "size": 1323588,
+   "sha": "d177354de9250d1fa7b6215b7ce8d410543926fba72e857a9fb08443de5d804d"
+  },
+  {
+   "id": "corona",
+   "path": "districts/queens_west/corona/city.bin",
+   "v": 1,
+   "size": 1051463,
+   "sha": "aa94f04b81c04d5830717f2877616aafb3aafa5879809807b6dcb3dd7f001c09"
+  },
+  {
+   "id": "corona_s",
+   "path": "districts/queens_west/corona_s/city.bin",
+   "v": 1,
+   "size": 2255851,
+   "sha": "18bcadb88c69e9daed67c9aa9e7ee9d69d3f53029446734e2bd7291334ad1ad0"
+  },
+  {
+   "id": "ditmars",
+   "path": "districts/queens_west/ditmars/city.bin",
+   "v": 1,
+   "size": 4364756,
+   "sha": "fe5b06427e278ce04b09d2f281b125d5cdca9a3347b5dfed8efc8032eeef0a7c"
+  },
+  {
+   "id": "e_elmhurst",
+   "path": "districts/queens_west/e_elmhurst/city.bin",
+   "v": 1,
+   "size": 3059652,
+   "sha": "8d1f2734a9194a5e6cd8fb538e33dcd8bcc3a4c54947dcba5d3379791249614d"
+  },
+  {
+   "id": "e_elmhurst_e",
+   "path": "districts/queens_west/e_elmhurst_e/city.bin",
+   "v": 1,
+   "size": 4963668,
+   "sha": "c3695a3b366ffa179919be2ffe2b5edb9de83e6ae11254f60a06e99e791561b3"
+  },
+  {
+   "id": "elmhurst",
+   "path": "districts/queens_west/elmhurst/city.bin",
+   "v": 1,
+   "size": 5507348,
+   "sha": "04ff2141e9a563dedd934b0ba0305b5d7721606f25cc92bf51d050bc5b95a7c3"
+  },
+  {
+   "id": "fh_gardens",
+   "path": "districts/queens_west/fh_gardens/city.bin",
+   "v": 1,
+   "size": 3344627,
+   "sha": "fd3553a9691b805dec86e3594f05be64b7878c26597d2cc00a6967ef9c41778e"
+  },
+  {
+   "id": "flushing_meadows",
+   "path": "districts/queens_west/flushing_meadows/city.bin",
+   "v": 1,
+   "size": 2494331,
+   "sha": "0e3a1090ee532e95b3a60d101745a475c881765bb8d64230f1c4bc0950eaf54f"
+  },
+  {
+   "id": "forest_hills",
+   "path": "districts/queens_west/forest_hills/city.bin",
+   "v": 1,
+   "size": 2597204,
+   "sha": "6534c8b5d372898f7d3211de57f91b7c51dd9036e1d3a68db61876aa08a6c964"
+  },
+  {
+   "id": "forest_park",
+   "path": "districts/queens_west/forest_park/city.bin",
+   "v": 1,
+   "size": 887644,
+   "sha": "3dbf934107560ccbfc03b7a3aa5a7df2df188a3d3c876d35b14ad8801729310a"
+  },
+  {
+   "id": "glendale",
+   "path": "districts/queens_west/glendale/city.bin",
+   "v": 1,
+   "size": 3214149,
+   "sha": "ba35b0615f0e76424fa8ee21c13f325588f0340811d7904cfb6089a81ca68748"
+  },
+  {
+   "id": "hunters_pt",
+   "path": "districts/queens_west/hunters_pt/city.bin",
+   "v": 1,
+   "size": 1419584,
+   "sha": "b5f5db337d271f76fba95c830db4fefdd28b5a7f4ef306ec46d5e92123318410"
+  },
+  {
+   "id": "jackson_hts",
+   "path": "districts/queens_west/jackson_hts/city.bin",
+   "v": 1,
+   "size": 7281523,
+   "sha": "b0fa296586a5baf3678866adb6f8f43f63533181f4f520776b359a8a0296fe7e"
+  },
+  {
+   "id": "kew_gardens",
+   "path": "districts/queens_west/kew_gardens/city.bin",
+   "v": 1,
+   "size": 1587001,
+   "sha": "8eef1819aa285a70635eef327423f4c2b5bc00980427844206f71fa7ac90f3cb"
+  },
+  {
+   "id": "laguardia",
+   "path": "districts/queens_west/laguardia/city.bin",
+   "v": 1,
+   "size": 821914,
+   "sha": "5f9d3eab8aac829b25b0fb869ab4a38b260598a5827c44a7cdb9f28f1cf04c41"
+  },
+  {
+   "id": "lefrak",
+   "path": "districts/queens_west/lefrak/city.bin",
+   "v": 1,
+   "size": 3241768,
+   "sha": "980501eb469ff5fd7f431b867a2e60fba7b3331d6f261c04fcb7ca675d259286"
+  },
+  {
+   "id": "lic",
+   "path": "districts/queens_west/lic/city.bin",
+   "v": 1,
+   "size": 1466650,
+   "sha": "869ede88b03411dc27b782017f6b77aafa2dfd94c398a83703de50db9e94eccd"
+  },
+  {
+   "id": "maspeth",
+   "path": "districts/queens_west/maspeth/city.bin",
+   "v": 1,
+   "size": 2782419,
+   "sha": "7297c436b05481cb41f9430f08c30d9871c5d0f693f3e8c395cc44f110210d7b"
+  },
+  {
+   "id": "middle_village",
+   "path": "districts/queens_west/middle_village/city.bin",
+   "v": 1,
+   "size": 5307402,
+   "sha": "7b34f57999a036f6bf5a4bb6c589cd2834506f19f07601fe2be37e5a8329f086"
+  },
+  {
+   "id": "middle_vlg_e",
+   "path": "districts/queens_west/middle_vlg_e/city.bin",
+   "v": 1,
+   "size": 4100257,
+   "sha": "6415660a7361a679575e563f05d23bb7bfdab60835570ac4d550f03913beb557"
+  },
+  {
+   "id": "queensboro_hill",
+   "path": "districts/queens_west/queensboro_hill/city.bin",
+   "v": 1,
+   "size": 3155355,
+   "sha": "909d03626aaf42052f4521910c36c36d1f93656ca070340d105247300d8d4f2f"
+  },
+  {
+   "id": "queensbridge",
+   "path": "districts/queens_west/queensbridge/city.bin",
+   "v": 1,
+   "size": 2098818,
+   "sha": "dedf473a5b843f47238008370e82759c1c1e8eb0968301220b91485a73e16bb5"
+  },
+  {
+   "id": "ravenswood",
+   "path": "districts/queens_west/ravenswood/city.bin",
+   "v": 1,
+   "size": 2690313,
+   "sha": "aba97ef7c9933e3744c740d48318b3fbdccaf41398ad83bf086ca9ff60893b05"
+  },
+  {
+   "id": "rego_park",
+   "path": "districts/queens_west/rego_park/city.bin",
+   "v": 1,
+   "size": 4490297,
+   "sha": "30b2f59c0641eceb8cc6cb3106da8096333d03106ff9c0e34c90a475375ea253"
+  },
+  {
+   "id": "ridgewood",
+   "path": "districts/queens_west/ridgewood/city.bin",
+   "v": 1,
+   "size": 5052861,
+   "sha": "6b02ba4c62d12bdd2aab8e4bbe96701ba2dd256fe192ce1e77d5f596b066cc8c"
+  },
+  {
+   "id": "ridgewood_e",
+   "path": "districts/queens_west/ridgewood_e/city.bin",
+   "v": 1,
+   "size": 1844524,
+   "sha": "3eb7b8c297594161e1123fb9b8de3b85b2c66385b2bef514d3c6f98f09ca0e70"
+  },
+  {
+   "id": "sunnyside",
+   "path": "districts/queens_west/sunnyside/city.bin",
+   "v": 1,
+   "size": 1639005,
+   "sha": "9718fd172c548f051d68b73f40aad161043d3597e99528719bf7f39cb3104df7"
+  },
+  {
+   "id": "sunnyside_g",
+   "path": "districts/queens_west/sunnyside_g/city.bin",
+   "v": 1,
+   "size": 2799758,
+   "sha": "5e72f7f1946fe567067569311c062ea623121f512301fc194b988c51d75a2ca1"
+  },
+  {
+   "id": "willets_pt",
+   "path": "districts/queens_west/willets_pt/city.bin",
+   "v": 1,
+   "size": 966008,
+   "sha": "5d9995c6e0630433d3dba6f0568998b7f2b3ea3873895d1a49f52c876db65a26"
+  },
+  {
+   "id": "woodside",
+   "path": "districts/queens_west/woodside/city.bin",
+   "v": 1,
+   "size": 3943645,
+   "sha": "129d448502b2c19aa0e884c7683e6134f1a3dbaf3750eed5a9e880176ffc6976"
+  },
+  {
+   "id": "si_arrochar",
+   "path": "districts/staten_island_central/si_arrochar/city.bin",
+   "v": 1,
+   "size": 1997312,
+   "sha": "ee9112bc58cb15ba0e8d1ffe29ad9d805eab139c9430f09a3243ddf5408a9427"
+  },
+  {
+   "id": "si_bulls",
+   "path": "districts/staten_island_central/si_bulls/city.bin",
+   "v": 1,
+   "size": 2551337,
+   "sha": "0645de673a9673f9df79d8d22d413c9285e29fadca6fc06e2a1af78faf93e654"
+  },
+  {
+   "id": "si_chelsea",
+   "path": "districts/staten_island_central/si_chelsea/city.bin",
+   "v": 1,
+   "size": 355411,
+   "sha": "4a0a49d4034e5ea49f25a3ebc4e5fbbbb378bb7bd6d4acdbff51c47d9ae9b467"
+  },
+  {
+   "id": "si_concord",
+   "path": "districts/staten_island_central/si_concord/city.bin",
+   "v": 1,
+   "size": 1112743,
+   "sha": "e4f5dd9ce0ddc91a816869037173c38ca96b092bfb483c7b7edbe28abbad1695"
+  },
+  {
+   "id": "si_dongan",
+   "path": "districts/staten_island_central/si_dongan/city.bin",
+   "v": 1,
+   "size": 1482998,
+   "sha": "8f69896a94847971c8e27cfb060e5fcac2282f66659643c4aa20b5fb02a1d51c"
+  },
+  {
+   "id": "si_egbert",
+   "path": "districts/staten_island_central/si_egbert/city.bin",
+   "v": 1,
+   "size": 1277142,
+   "sha": "6d9d04d3c81b05e5526e52a8ca17407d337e0d03f450fd2babf7fb7ecb9b974e"
+  },
+  {
+   "id": "si_emerson",
+   "path": "districts/staten_island_central/si_emerson/city.bin",
+   "v": 1,
+   "size": 1657070,
+   "sha": "96baaeb3e4a0fe10a4fcb823964ea8895ddcc13756f0c24a336336d831a820a0"
+  },
+  {
+   "id": "si_fort",
+   "path": "districts/staten_island_central/si_fort/city.bin",
+   "v": 1,
+   "size": 557441,
+   "sha": "ba4ca5685865860b780acd0b7e0f129d1651e863bfcf370cf7abb31806602fb5"
+  },
+  {
+   "id": "si_grant",
+   "path": "districts/staten_island_central/si_grant/city.bin",
+   "v": 1,
+   "size": 2107430,
+   "sha": "59b26bb060fa2cb1edb2f9eebb32bc5e6ce7b3424f52886cc2ae260bae42681b"
+  },
+  {
+   "id": "si_grasmere",
+   "path": "districts/staten_island_central/si_grasmere/city.bin",
+   "v": 1,
+   "size": 1163804,
+   "sha": "9cc98cdf2cb82704519af81ce6fbd2fc1c4be077ad7e670510c0e58bf1ce4efc"
+  },
+  {
+   "id": "si_heartland",
+   "path": "districts/staten_island_central/si_heartland/city.bin",
+   "v": 1,
+   "size": 3519134,
+   "sha": "7b447cf3f8ac55a27be31c88ec58a5006a04225d7be2591b4c7c6432b8a6d542"
+  },
+  {
+   "id": "si_latourette",
+   "path": "districts/staten_island_central/si_latourette/city.bin",
+   "v": 1,
+   "size": 542559,
+   "sha": "9cc6549e223def997d2ea795105a012280bfe2ae564140adc9b28448453ae8fe"
+  },
+  {
+   "id": "si_lighthouse",
+   "path": "districts/staten_island_central/si_lighthouse/city.bin",
+   "v": 1,
+   "size": 629986,
+   "sha": "34c7acfa043d91a81c8aacc03dcae3d906b669b18f78d6a173d2d95473c2c4d0"
+  },
+  {
+   "id": "si_manor",
+   "path": "districts/staten_island_central/si_manor/city.bin",
+   "v": 1,
+   "size": 2016321,
+   "sha": "fde2537b22fda3da927b380fdc62db1bed94ee1b30020118d03a74b4812d5805"
+  },
+  {
+   "id": "si_midland",
+   "path": "districts/staten_island_central/si_midland/city.bin",
+   "v": 1,
+   "size": 1442539,
+   "sha": "0a82ceb445ba5bbe7f29e6ed13d194a16a83b6b6b192bab6760f97467b84c9ef"
+  },
+  {
+   "id": "si_moravian",
+   "path": "districts/staten_island_central/si_moravian/city.bin",
+   "v": 1,
+   "size": 126888,
+   "sha": "0ad381012a1ed8989c6cde8926134a6f4a222c8544c6f4cb06bc2bc548fdc734"
+  },
+  {
+   "id": "si_newdorp",
+   "path": "districts/staten_island_central/si_newdorp/city.bin",
+   "v": 1,
+   "size": 1899480,
+   "sha": "ef1d2cc295449acee4efb59e02f9ba651f0a4df3451d0641adb6cca4bae0d067"
+  },
+  {
+   "id": "si_oceanbreeze",
+   "path": "districts/staten_island_central/si_oceanbreeze/city.bin",
+   "v": 1,
+   "size": 694181,
+   "sha": "b490b09cf120f5a2f88f63ad96b27ee28a1a036479beb1809923aac94d355c8f"
+  },
+  {
+   "id": "si_oldtown",
+   "path": "districts/staten_island_central/si_oldtown/city.bin",
+   "v": 1,
+   "size": 1668322,
+   "sha": "838ee7a1fd61762d60941e5bb64d824326bd04a25b86bda51d300dbd6022cc52"
+  },
+  {
+   "id": "si_southbeach",
+   "path": "districts/staten_island_central/si_southbeach/city.bin",
+   "v": 1,
+   "size": 1232112,
+   "sha": "b4dc4e618935a0a54d5f72f9962a8b5aa78e5b3b312970b075a01f93b1fb3403"
+  },
+  {
+   "id": "si_springville",
+   "path": "districts/staten_island_central/si_springville/city.bin",
+   "v": 1,
+   "size": 660340,
+   "sha": "9cfcde4a788debc1ccdebf3e2754a34ae31dd4232cb3d7ffb19554cd5d73c687"
+  },
+  {
+   "id": "si_sunnyside",
+   "path": "districts/staten_island_central/si_sunnyside/city.bin",
+   "v": 1,
+   "size": 1066322,
+   "sha": "73936892372646405a3e067ebc74a8573b7402538c8d9d49847306c3c8874d5c"
+  },
+  {
+   "id": "si_todt",
+   "path": "districts/staten_island_central/si_todt/city.bin",
+   "v": 1,
+   "size": 2224949,
+   "sha": "c06bef4ef4f26fbf853864a68a48ba6d4ca299c785ec9c38ed9fdae1b24ffb0e"
+  },
+  {
+   "id": "si_travis",
+   "path": "districts/staten_island_central/si_travis/city.bin",
+   "v": 1,
+   "size": 1322510,
+   "sha": "3f4bf35029e6524d5ed89e2a311c9f9198973c71973c56d00fa332bb49511228"
+  },
+  {
+   "id": "si_wadsworth",
+   "path": "districts/staten_island_central/si_wadsworth/city.bin",
+   "v": 1,
+   "size": 848858,
+   "sha": "c9cfe1a5a1a3b97cea5dd8145c7149cea8469cb09cd452753f7b7c1c3bd85eff"
+  },
+  {
+   "id": "si_willow",
+   "path": "districts/staten_island_central/si_willow/city.bin",
+   "v": 1,
+   "size": 2931313,
+   "sha": "ac9c61506d5719ae700f5335105639a8f2b8a8ad1dd6aa25f06a41052f372095"
+  },
+  {
+   "id": "si_willowpk",
+   "path": "districts/staten_island_central/si_willowpk/city.bin",
+   "v": 1,
+   "size": 485956,
+   "sha": "c35c713aebcb0e494b0aa4e1a315d7fdb86b386dc29e4c876f2f42c16ce52095"
+  },
+  {
+   "id": "si_arlington",
+   "path": "districts/staten_island_north/si_arlington/city.bin",
+   "v": 1,
+   "size": 1279946,
+   "sha": "c5ebfcf752728b956256e9da5e231632facec4c08170f5658437d73c9ed71cca"
+  },
+  {
+   "id": "si_bloomfield",
+   "path": "districts/staten_island_north/si_bloomfield/city.bin",
+   "v": 1,
+   "size": 731246,
+   "sha": "133aee0ed28b1e19a9a371b6481e2a3fae8b883d7f2f95ab34d16ec8851f8e13"
+  },
+  {
+   "id": "si_castleton",
+   "path": "districts/staten_island_north/si_castleton/city.bin",
+   "v": 1,
+   "size": 2637834,
+   "sha": "d5b5bf8c7d054ef0fa4c6fc1485ecf01ffff13e852380da504277f79da472fcc"
+  },
+  {
+   "id": "si_clifton",
+   "path": "districts/staten_island_north/si_clifton/city.bin",
+   "v": 1,
+   "size": 970112,
+   "sha": "854a6fe6cbf78f490d0b22dece089bfa503feccd94fb979d0a9d1a7f74c8e473"
+  },
+  {
+   "id": "si_clove",
+   "path": "districts/staten_island_north/si_clove/city.bin",
+   "v": 1,
+   "size": 357249,
+   "sha": "27e81348701ad5a9332083bc7d4694e9c28da5c69ae5e590e951fdb99e50291a"
+  },
+  {
+   "id": "si_elm",
+   "path": "districts/staten_island_north/si_elm/city.bin",
+   "v": 1,
+   "size": 1651990,
+   "sha": "68ae20a6deb97dec5b57113567708a5f6c12fbaf63ea121568da13132f3f08ed"
+  },
+  {
+   "id": "si_foxhills",
+   "path": "districts/staten_island_north/si_foxhills/city.bin",
+   "v": 1,
+   "size": 1382686,
+   "sha": "a777563864958d08b43ecc24090a42fa2fe6d19d650975dcc6ebfe4dea8053c3"
+  },
+  {
+   "id": "si_graniteville",
+   "path": "districts/staten_island_north/si_graniteville/city.bin",
+   "v": 1,
+   "size": 4159728,
+   "sha": "98f930ac0cd8436f3a8fe016e0c668b8c34e03d311ba87182528c2f9fa62cc35"
+  },
+  {
+   "id": "si_grymes",
+   "path": "districts/staten_island_north/si_grymes/city.bin",
+   "v": 1,
+   "size": 1141009,
+   "sha": "d9e3d7b9074ec72a5d88fd6e278f6af95d6b290f4aa71e642f955e60f1a1ec22"
+  },
+  {
+   "id": "si_gulfport",
+   "path": "districts/staten_island_north/si_gulfport/city.bin",
+   "v": 1,
+   "size": 272141,
+   "sha": "e9c90cb668245e1fb58a41c7ab5af7d26ba886d76d92474efb1216eaa40fefd4"
+  },
+  {
+   "id": "si_hamilton",
+   "path": "districts/staten_island_north/si_hamilton/city.bin",
+   "v": 1,
+   "size": 724691,
+   "sha": "fa8c7c4dece9b45d76678bac4324964b1d6ed34f6ed9bc7428d61495d826cf5f"
+  },
+  {
+   "id": "si_livingston",
+   "path": "districts/staten_island_north/si_livingston/city.bin",
+   "v": 1,
+   "size": 1284674,
+   "sha": "d017044db9449995d9fe1d5bd09d9c669f7344f36b46625620e61a7f1b4cc125"
+  },
+  {
+   "id": "si_mariners",
+   "path": "districts/staten_island_north/si_mariners/city.bin",
+   "v": 1,
+   "size": 1192205,
+   "sha": "ec44d3c4663af48e797cb65b6156c104b9f93798603b4439da68efec7bca18e1"
+  },
+  {
+   "id": "si_newbrighton",
+   "path": "districts/staten_island_north/si_newbrighton/city.bin",
+   "v": 1,
+   "size": 1154995,
+   "sha": "86ab84a0e26dc973de9ba4b56b54a8177ab029f469ff340d9847de94b1de2dfc"
+  },
+  {
+   "id": "si_oldplace",
+   "path": "districts/staten_island_north/si_oldplace/city.bin",
+   "v": 1,
+   "size": 371527,
+   "sha": "76b3e8434769f55a58ee2652242fa22898b4944669ca5073d996d97d8d23981b"
+  },
+  {
+   "id": "si_portivory",
+   "path": "districts/staten_island_north/si_portivory/city.bin",
+   "v": 1,
+   "size": 215695,
+   "sha": "52b739d0b7c7b4e22a4dc9d409ad1c61b1911fc16f51e82d1014ef151b12f6b1"
+  },
+  {
+   "id": "si_portrich",
+   "path": "districts/staten_island_north/si_portrich/city.bin",
+   "v": 1,
+   "size": 3350962,
+   "sha": "7db984f2b5a63ba084227b1690564e63729e3d3929702bf33b5c59510d2e43d5"
+  },
+  {
+   "id": "si_rosebank",
+   "path": "districts/staten_island_north/si_rosebank/city.bin",
+   "v": 1,
+   "size": 1330333,
+   "sha": "94c850b65c5ea0804b360212ab0ced9f4dfd7902705c9589baa0a14b02da1ab2"
+  },
+  {
+   "id": "si_shore",
+   "path": "districts/staten_island_north/si_shore/city.bin",
+   "v": 1,
+   "size": 206935,
+   "sha": "4ce739461f7b3f7cb1c36dd46789fb8e23bf46e21ff0cae0ca4e0bce1334428c"
+  },
+  {
+   "id": "si_silver",
+   "path": "districts/staten_island_north/si_silver/city.bin",
+   "v": 1,
+   "size": 327494,
+   "sha": "03914b69262ea41de068fc71b02ad606c90f131f7ba13d52807c86b3979b716c"
+  },
+  {
+   "id": "si_stapleton",
+   "path": "districts/staten_island_north/si_stapleton/city.bin",
+   "v": 1,
+   "size": 1495817,
+   "sha": "a6a0c8203e53188402cb2c5174144891ded83a0a5385132e1f454cc506b40635"
+  },
+  {
+   "id": "si_stgeorge",
+   "path": "districts/staten_island_north/si_stgeorge/city.bin",
+   "v": 1,
+   "size": 966102,
+   "sha": "b7cd532c015a916663ccaad405d62fea57ee3b73d9c69b6d07d86cbaa1e6995b"
+  },
+  {
+   "id": "si_sunset",
+   "path": "districts/staten_island_north/si_sunset/city.bin",
+   "v": 1,
+   "size": 2614262,
+   "sha": "e2d8f2daa37d8c5c1e344a2519635f0b7fac42fc5441e48318b8c5130d6d62c5"
+  },
+  {
+   "id": "si_tompkins",
+   "path": "districts/staten_island_north/si_tompkins/city.bin",
+   "v": 1,
+   "size": 2132759,
+   "sha": "90789ebb9d68c9a79d923131a2498fbb58e7bfc99143ab279f7d18e99ef7916b"
+  },
+  {
+   "id": "si_westerleigh",
+   "path": "districts/staten_island_north/si_westerleigh/city.bin",
+   "v": 1,
+   "size": 3481806,
+   "sha": "fcb7796e476f1226d7218ba5f07a4e56c14ddc541a0eafa10b96e78c6a2c2b1d"
+  },
+  {
+   "id": "si_wnb",
+   "path": "districts/staten_island_north/si_wnb/city.bin",
+   "v": 1,
+   "size": 2536991,
+   "sha": "5a468863b9cc967a2cd49ba7d7ad81fcbc5598c31eaa14af2754c3e36e211e57"
+  },
+  {
+   "id": "si_annadale",
+   "path": "districts/staten_island_south/si_annadale/city.bin",
+   "v": 1,
+   "size": 2187308,
+   "sha": "beff8f2967c1b034c2720d0c0fa3458df43364a9375e2f16865087f2b83b67e4"
+  },
+  {
+   "id": "si_arden",
+   "path": "districts/staten_island_south/si_arden/city.bin",
+   "v": 1,
+   "size": 3028768,
+   "sha": "ab4b44e464de07f7a13cb1a5277a1889c8aa583b3cf4dec5b4d9e6618bb6c61b"
+  },
+  {
+   "id": "si_ardenhts",
+   "path": "districts/staten_island_south/si_ardenhts/city.bin",
+   "v": 1,
+   "size": 2265337,
+   "sha": "0da87b073c243110b8ca66924e381683503b6a48614e500ef9a70213f83500ac"
+  },
+  {
+   "id": "si_bayterrace",
+   "path": "districts/staten_island_south/si_bayterrace/city.bin",
+   "v": 1,
+   "size": 2248231,
+   "sha": "9d7e1b45e260037819d551dd029d368ff83141f142a2457e1bd41fa466788cae"
+  },
+  {
+   "id": "si_charleston",
+   "path": "districts/staten_island_south/si_charleston/city.bin",
+   "v": 1,
+   "size": 882873,
+   "sha": "b1391e395f36a6dd5e1fa5eab7454d5d8b0162df11b554da454d074f1d247c79"
+  },
+  {
+   "id": "si_claypit",
+   "path": "districts/staten_island_south/si_claypit/city.bin",
+   "v": 1,
+   "size": 269468,
+   "sha": "248fc15c22970fb1300c3a71a3fd247009f63c6204ea9cbb6ed87dfcff8856cf"
+  },
+  {
+   "id": "si_conf",
+   "path": "districts/staten_island_south/si_conf/city.bin",
+   "v": 1,
+   "size": 289373,
+   "sha": "2c24b7a132fa1b63c6171eaf57e3a452c8786bd63140b82f0c4a67039197b380"
+  },
+  {
+   "id": "si_eltingville",
+   "path": "districts/staten_island_south/si_eltingville/city.bin",
+   "v": 1,
+   "size": 2073281,
+   "sha": "367e8f7b9823dfa24cf01233984058489e6944e9a54c0bef9e713f5b69bd2ed6"
+  },
+  {
+   "id": "si_freshkills",
+   "path": "districts/staten_island_south/si_freshkills/city.bin",
+   "v": 1,
+   "size": 1979837,
+   "sha": "fea6040b6cdb2d5794eaf78f6cbc59089b54e67f1b97b8cac62fab4bf01909ca"
+  },
+  {
+   "id": "si_gkpark",
+   "path": "districts/staten_island_south/si_gkpark/city.bin",
+   "v": 1,
+   "size": 690910,
+   "sha": "88469db8d1b5f74489cde925023ce89e050ff2a914bd74ffe35ac10f1582b978"
+  },
+  {
+   "id": "si_greatkills",
+   "path": "districts/staten_island_south/si_greatkills/city.bin",
+   "v": 1,
+   "size": 5121250,
+   "sha": "9738e6450c914aa62e813297aba2fbd61070a9813869efff391f5b4bccd0cfe7"
+  },
+  {
+   "id": "si_greenridge",
+   "path": "districts/staten_island_south/si_greenridge/city.bin",
+   "v": 1,
+   "size": 3670995,
+   "sha": "2bdb56f0c096e61b2eb13b436b6036a20d09174cdf57ef2c748d6a227a72d9c5"
+  },
+  {
+   "id": "si_heron",
+   "path": "districts/staten_island_south/si_heron/city.bin",
+   "v": 1,
+   "size": 611539,
+   "sha": "6dbd2bb1f864afa3fe97409474ebd6bdcac38d2a72ba72367edb970e3c7fcc1a"
+  },
+  {
+   "id": "si_huguenot",
+   "path": "districts/staten_island_south/si_huguenot/city.bin",
+   "v": 1,
+   "size": 1699338,
+   "sha": "79ccb83d6dc402a290612f4c5600515080e85f7f52ce096de35f7765aedf0ea9"
+  },
+  {
+   "id": "si_loretto",
+   "path": "districts/staten_island_south/si_loretto/city.bin",
+   "v": 1,
+   "size": 178733,
+   "sha": "e0f65fe470d9da8ba9b1d096553612267c49b5014d04bd7e888beb9a993b73cf"
+  },
+  {
+   "id": "si_miller",
+   "path": "districts/staten_island_south/si_miller/city.bin",
+   "v": 1,
+   "size": 290668,
+   "sha": "ffc95c59c937fe7393b1e0e0fc211e9c7e78cf643955b8318fbc0282e8e54cb2"
+  },
+  {
+   "id": "si_newdorpb",
+   "path": "districts/staten_island_south/si_newdorpb/city.bin",
+   "v": 1,
+   "size": 1518962,
+   "sha": "4be0cfa42d76e0f61b051bca2acb570d69d88ce52f5346e59e678c8bd167faf7"
+  },
+  {
+   "id": "si_oakwood",
+   "path": "districts/staten_island_south/si_oakwood/city.bin",
+   "v": 1,
+   "size": 1911478,
+   "sha": "3d10b7858dc8170ddad7947c35fac1f9dbc0487a46beee053a8d54c7afd4e897"
+  },
+  {
+   "id": "si_oakwoodb",
+   "path": "districts/staten_island_south/si_oakwoodb/city.bin",
+   "v": 1,
+   "size": 267433,
+   "sha": "569909cfd4559bd9a32d90814a1bae825439b4525b81a4793fa7b261cd852c5a"
+  },
+  {
+   "id": "si_pleasant",
+   "path": "districts/staten_island_south/si_pleasant/city.bin",
+   "v": 1,
+   "size": 2050513,
+   "sha": "f2f0c8acbbf223398573260cc1952f68f8353a82f476ce2e0aa2f78e134d7e3b"
+  },
+  {
+   "id": "si_princes",
+   "path": "districts/staten_island_south/si_princes/city.bin",
+   "v": 1,
+   "size": 2805238,
+   "sha": "70da4a8bc923460651b4b65549fe371322e535a1dd09f4189e920e87e9484b7e"
+  },
+  {
+   "id": "si_richmond",
+   "path": "districts/staten_island_south/si_richmond/city.bin",
+   "v": 1,
+   "size": 2171054,
+   "sha": "378f9c2a048cee400dadfe1509b9ae808c7bf5de0258187a6923d67fce1d1482"
+  },
+  {
+   "id": "si_richvalley",
+   "path": "districts/staten_island_south/si_richvalley/city.bin",
+   "v": 1,
+   "size": 1130950,
+   "sha": "631f27c0a47b4d06e786fb68fa16b994b2326ec2427798341bbee5d2417aeedd"
+  },
+  {
+   "id": "si_rossville",
+   "path": "districts/staten_island_south/si_rossville/city.bin",
+   "v": 1,
+   "size": 3116628,
+   "sha": "958e43292625eea8dd990fe727bba63782c0829dd7da41cba36fe221b2520a33"
+  },
+  {
+   "id": "si_tottenville",
+   "path": "districts/staten_island_south/si_tottenville/city.bin",
+   "v": 1,
+   "size": 3790577,
+   "sha": "c7dd67ea0972cc76813264866f47c13ca6e78cad7c77f43253b30b8c44ae21cc"
+  },
+  {
+   "id": "si_wolfe",
+   "path": "districts/staten_island_south/si_wolfe/city.bin",
+   "v": 1,
+   "size": 268484,
+   "sha": "6711702acdea6bb0ad3436f7b3d5660b7cd92fd7b9f144f643a7c8f1409cb649"
+  },
+  {
+   "id": "si_woodrow",
+   "path": "districts/staten_island_south/si_woodrow/city.bin",
+   "v": 1,
+   "size": 2629405,
+   "sha": "bf756b8fb6c30d10ea7035719daacad79b354aabf21ad899994a24ac2213cbd7"
   }
  ]
 }
